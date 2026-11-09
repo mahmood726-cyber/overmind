@@ -1,34 +1,31 @@
-# NMA
+# nma
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (4/4 witnesses agree PASS)
-**Bundle hash:** 8adb0de74c624a80 | **Risk:** high | **Math:** 11
+**Last verified:** 2026-11-09 03:35 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke, numerical FAIL)
+**Bundle hash:** e29925769bb10b34 | **Risk:** high | **Math:** 18
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 3.1s | ✔ | F W  S  OK | Context
-
-⠏ |          0 | basic                                 |
-| smoke | SKIP | 0.0s | skipped |
-| semgrep | PASS | 15.9s | semgrep findings: ERROR=0 WARNING=0 INFO=0; engine errors=0 |
+| test_suite | PASS | 1.6s | ..                                                                       [100%]
+ |
+| smoke | FAIL | 17.2s | py:LANE_HARNESS.refine: mode, buffering, encoding, errors, newline) |
+| semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
-| numerical | PASS | 1.7s | 9 values within tolerance |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| numerical | FAIL | 4.0s | Command failed:  |
+| numerical_continuity | SKIP | 0.0s | skipped |
 
 ## Project
 
-- **Path:** C:\Projects\NMA
-- **Type:** r_project
-- **Stack:** r
-- **Test command:** `Rscript -e "testthat::test_dir('tests/testthat')"`
+- **Path:** C:\Projects\allmeta-wt\nma
+- **Type:** browser_app
+- **Stack:** html, javascript
+- **Test command:** `python -m pytest tests/test_ipd_meta_pro_tau2_parity.py -q`
 
 ## Verification History
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-05-04 | CERTIFIED | 4/6 | 19.1s | 02f11aebde791dfe |
-| 2026-05-04 | CERTIFIED | 4/6 | 24.1s | 8170c6e73e699019 |
 | 2026-05-09 | CERTIFIED | 4/6 | 19.7s | 49a7346e234fc187 |
 | 2026-05-10 | CERTIFIED | 4/6 | 13.6s | 9065aeb643112861 |
 | 2026-05-12 | CERTIFIED | 4/6 | 17.3s | e4cb08ea7e95f7eb |
@@ -37,3 +34,15 @@
 | 2026-05-15 | CERTIFIED | 4/6 | 19.6s | c212d08e973692be |
 | 2026-05-16 | CERTIFIED | 4/6 | 38.6s | 15a1e1cb4f3b7d78 |
 | 2026-05-17 | CERTIFIED | 4/6 | 20.7s | 8adb0de74c624a80 |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | 1427fca6aabdcdbe |
+| 2026-11-09 | REJECT | 3/6 | 22.9s | e29925769bb10b34 |
+
+## Notes
+
+Witnesses disagree: test_suite PASS vs smoke, numerical FAIL
+
+**smoke:** py:LANE_HARNESS.refine: mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'LANE_H
+
+**numerical:** Command failed: 

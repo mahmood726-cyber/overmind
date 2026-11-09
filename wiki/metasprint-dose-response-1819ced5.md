@@ -1,19 +1,13 @@
 # metasprint-dose-response
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (4/4 witnesses agree PASS)
-**Bundle hash:** b91235937d04fb78 | **Risk:** high | **Math:** 12
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** FAIL (Preflight failed: missing_path)
+**Bundle hash:** a0a80319a97fc139 | **Risk:** high | **Math:** 12
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 12.2s | st_svg_has_role_img PASSED [ 81%]
-test_dose_response_models.py::TestAccessibilit |
-| smoke | SKIP | 0.0s | skipped |
-| semgrep | PASS | 14.4s | semgrep findings: ERROR=0 WARNING=0 INFO=0; engine errors=0 |
-| pip_audit | SKIP | 0.0s | skipped |
-| numerical | PASS | 0.2s | 7 values within tolerance |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| preflight | FAIL | 0.0s | preflight: missing_path |
 
 ## Project
 
@@ -26,7 +20,6 @@ test_dose_response_models.py::TestAccessibilit |
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-05-04 | UNVERIFIED | 3/6 | 24.5s | 9e50ae56550714b0 |
 | 2026-05-05 | CERTIFIED | 4/6 | 26.0s | 4496e0b966463bdb |
 | 2026-05-09 | CERTIFIED | 4/6 | 28.3s | c1d64e232d1df192 |
 | 2026-05-10 | CERTIFIED | 4/6 | 21.7s | 2228f961e9e57ece |
@@ -36,3 +29,11 @@ test_dose_response_models.py::TestAccessibilit |
 | 2026-05-15 | CERTIFIED | 4/6 | 29.7s | 1e68727b4cfb9b24 |
 | 2026-05-16 | CERTIFIED | 4/6 | 26.5s | db1934fd2e3d8cb4 |
 | 2026-05-17 | CERTIFIED | 4/6 | 26.7s | b91235937d04fb78 |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | a0a80319a97fc139 |
+
+## Notes
+
+Preflight failed: missing_path
+
+**preflight:** preflight: missing_path
+  - root_path does not exist: C:\Projects\metasprint-dose-response

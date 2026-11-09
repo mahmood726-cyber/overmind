@@ -1,0 +1,29 @@
+# allmeta-est-v3
+
+**Last verified:** 2026-11-09 03:35 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** 2c1dea8963e4cde5 | **Risk:** high | **Math:** 15
+
+## Health
+
+| Witness | Verdict | Time | Detail |
+|---------|---------|------|--------|
+| test_suite | PASS | 2.4s | ..                                                                       [100%]
+ |
+| smoke | PASS | 9.3s | 40 modules imported OK |
+| semgrep | SKIP | 0.0s | skipped |
+| pip_audit | SKIP | 0.0s | skipped |
+| numerical | SKIP | 0.0s | skipped |
+| numerical_continuity | SKIP | 0.0s | skipped |
+
+## Project
+
+- **Path:** C:\Projects\allmeta-est-v3
+- **Type:** browser_app
+- **Stack:** css, html, javascript
+- **Test command:** `python -m pytest tests/test_ipd_meta_pro_tau2_parity.py -q`
+
+## Verification History
+
+| Date | Verdict | Witnesses | Time | Hash |
+|------|---------|-----------|------|------|
+| 2026-11-09 | UNVERIFIED | 2/6 | 11.8s | 2c1dea8963e4cde5 |

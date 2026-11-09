@@ -1,20 +1,13 @@
 # EvidenceForecast
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (5/5 witnesses agree PASS)
-**Bundle hash:** 158822374af697f7 | **Risk:** high | **Math:** 14
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** FAIL (Preflight failed: missing_path)
+**Bundle hash:** a9ab340cacd0344a | **Risk:** high | **Math:** 14
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 7.8s | ...                                                                      [100%]
- |
-| smoke | PASS | 11.6s | 14 modules imported OK |
-| semgrep | PASS | 13.3s | semgrep findings: ERROR=0 WARNING=7 INFO=0; engine errors=0
-7 advisory WARNING f |
-| pip_audit | SKIP | 0.0s | skipped |
-| numerical | PASS | 0.1s | 12 values within tolerance |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| preflight | FAIL | 0.0s | preflight: missing_path |
 
 ## Project
 
@@ -27,7 +20,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-05-04 | UNVERIFIED | 4/6 | 30.8s | a6537b0dade2fd4f |
 | 2026-05-05 | CERTIFIED | 5/6 | 26.3s | ee19da0a25f2cb4f |
 | 2026-05-09 | CERTIFIED | 5/6 | 42.1s | 5280abd38170e29c |
 | 2026-05-10 | CERTIFIED | 5/6 | 31.0s | e388d6832a8a8a64 |
@@ -37,3 +29,11 @@
 | 2026-05-15 | CERTIFIED | 5/6 | 37.9s | e1a4ed6ba2309c6a |
 | 2026-05-16 | CERTIFIED | 5/6 | 37.2s | 3340c801c3e5cb5b |
 | 2026-05-17 | CERTIFIED | 5/6 | 32.8s | 158822374af697f7 |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | a9ab340cacd0344a |
+
+## Notes
+
+Preflight failed: missing_path
+
+**preflight:** preflight: missing_path
+  - root_path does not exist: C:\Models\EvidenceForecast

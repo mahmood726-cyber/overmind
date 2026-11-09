@@ -1,5 +1,123 @@
 # Overmind Wiki Changelog
 
+## 2026-11-09
+
+**Verified:** 50 | **Certified:** 7 | **Rejected:** 13 | **Failed:** 11
+
+### Changes from last night
+- allmeta: FAIL -> REJECT
+- nma: FAIL -> REJECT
+- llm-meta-analysis: FAIL -> REJECT
+- MetaAudit: FAIL -> REJECT
+
+### New projects verified
+- advanced-evidence-lab
+- allmeta-work
+- int
+- overmind
+- PrognosticMeta
+- rapidmeta-finerenone
+- _rmf-live-fix
+- clone-verify
+- allmeta-est-v3
+- E156
+- e156-ecosystem-starter
+- e1b
+- verify-089
+- 786-MIII-Meta-analysis
+- c1
+- c2
+- cardiosynth
+- gate-overmind
+- overmind-hardening-wt
+- overmind-memrecall-wt
+- overmind-quorum-wt
+- overmind-treekill-wt
+- _premerge-verify
+- e84
+- RMSTmeta
+- NMABayesianalltypes-
+- captain3
+- forest
+- meta-harness
+- mh210
+- Pairwise70
+- e1a
+- e1c
+- e156-student-starter
+- Fatiha
+- MissionCritical
+- captain2
+- Living metas
+- Metadta
+- mh-sign
+- AlBurhan
+- fix-eol
+- gate-sentinel
+- s1
+- s2
+- Sentinel
+
+
+## 2026-11-09
+
+**Verified:** 50 | **Certified:** 0 | **Rejected:** 1 | **Failed:** 49
+
+### Changes from last night
+- advanced-nma-pooling: CERTIFIED -> FAIL
+- allmeta: UNVERIFIED -> FAIL
+- esc-acs-living-meta: CERTIFIED -> FAIL
+- Finrenone: REJECT -> FAIL
+- idea12: CERTIFIED -> FAIL
+- ipd-meta-pro-link: CERTIFIED -> FAIL
+- KMcurve: CERTIFIED -> FAIL
+- overmind: CERTIFIED -> REJECT
+- prognostic-meta: CERTIFIED -> FAIL
+- superapp: CERTIFIED -> FAIL
+- Dataextractor: CERTIFIED -> FAIL
+- rmstnma: CERTIFIED -> FAIL
+- DTA70: CERTIFIED -> FAIL
+- SheafNMA: UNVERIFIED -> FAIL
+- lec_phase0_project: CERTIFIED -> FAIL
+- metasprint-autopilot: CERTIFIED -> FAIL
+- ipd_qma_project: CERTIFIED -> FAIL
+- EvidenceForecast: CERTIFIED -> FAIL
+- EvidenceOracle: CERTIFIED -> FAIL
+- globalst: CERTIFIED -> FAIL
+- hfpef_registry_synth: CERTIFIED -> FAIL
+- mupirocin-decolonization: UNVERIFIED -> FAIL
+- repo300-ENMA-SNMA: CERTIFIED -> FAIL
+- BayesianMA: CERTIFIED -> FAIL
+- asreview_5star: CERTIFIED -> FAIL
+- metasprint-dose-response: CERTIFIED -> FAIL
+- new-app: CERTIFIED -> FAIL
+- experimental-meta-analysis: CERTIFIED -> FAIL
+- FATIHA_Project: CERTIFIED -> FAIL
+- moonshot-evidence-lab: CERTIFIED -> FAIL
+- NMA: CERTIFIED -> FAIL
+- Transcendent-Meta-Analysis-Lab: CERTIFIED -> FAIL
+- ubcma: CERTIFIED -> FAIL
+- allmeta-pilot: REJECT -> FAIL
+- cardio-ctgov-living-meta-portfolio: CERTIFIED -> FAIL
+- HTA_Evidence_Integrity_Suite: CERTIFIED -> FAIL
+- llm-meta-analysis: CERTIFIED -> FAIL
+- MetaAudit: CERTIFIED -> FAIL
+- metasprintnma: CERTIFIED -> FAIL
+- truthcert-denominator-phase1: CERTIFIED -> FAIL
+- africa-tb-atlas: CERTIFIED -> FAIL
+- metasprint-cardio-universe: CERTIFIED -> FAIL
+- Denominator_Calibrated_Living_NMA: CERTIFIED -> FAIL
+- truthcert-meta2-prototype: CERTIFIED -> FAIL
+- arac: CERTIFIED -> FAIL
+- cora: CERTIFIED -> FAIL
+- ctgov-search-strategies: CERTIFIED -> FAIL
+- GRMA_paper: CERTIFIED -> FAIL
+- GuidelineLag: CERTIFIED -> FAIL
+
+### New projects verified
+- CardioOracle
+
+
 ## 2026-05-17
 
 **Verified:** 50 | **Certified:** 45 | **Rejected:** 2 | **Failed:** 0
@@ -248,18 +366,4 @@
 - rmstnma: UNVERIFIED -> CERTIFIED
 - metasprint-autopilot: REJECT -> CERTIFIED
 - FATIHA_Project: UNVERIFIED -> REJECT
-
-
-## 2026-05-04
-
-**Verified:** 2 | **Certified:** 2 | **Rejected:** 0 | **Failed:** 0
-
-### Changes from last night
-- NMA: UNVERIFIED -> CERTIFIED
-- pub-bias-simulation: FAIL -> CERTIFIED
-
-
-## 2026-05-04
-
-**Verified:** 1 | **Certified:** 0 | **Rejected:** 1 | **Failed:** 0
 

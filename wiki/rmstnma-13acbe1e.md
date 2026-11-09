@@ -1,19 +1,13 @@
 # rmstnma
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (4/4 witnesses agree PASS)
-**Bundle hash:** be63cf9234136a1b | **Risk:** high | **Math:** 18
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** FAIL (Preflight failed: missing_path)
+**Bundle hash:** c9d0f911db01819e | **Risk:** high | **Math:** 18
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.5s | ....                                                                     [100%]
- |
-| smoke | SKIP | 0.0s | skipped |
-| semgrep | PASS | 12.9s | semgrep findings: ERROR=0 WARNING=0 INFO=0; engine errors=0 |
-| pip_audit | SKIP | 0.0s | skipped |
-| numerical | PASS | 5.2s | 8 values within tolerance |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| preflight | FAIL | 0.0s | preflight: missing_path |
 
 ## Project
 
@@ -26,7 +20,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-05-04 | UNVERIFIED | 3/6 | 13.7s | e8a64528f682d5af |
 | 2026-05-04 | CERTIFIED | 4/6 | 18.3s | 33ff44e431c592ec |
 | 2026-05-09 | CERTIFIED | 4/6 | 27.4s | dfaa79ef0dc3136f |
 | 2026-05-10 | CERTIFIED | 4/6 | 18.8s | ba88300b3df13b66 |
@@ -36,3 +29,11 @@
 | 2026-05-15 | CERTIFIED | 4/6 | 25.7s | ec01ea249e49695d |
 | 2026-05-16 | CERTIFIED | 4/6 | 27.0s | 4447a1d87ba7d2b7 |
 | 2026-05-17 | CERTIFIED | 4/6 | 20.6s | be63cf9234136a1b |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | c9d0f911db01819e |
+
+## Notes
+
+Preflight failed: missing_path
+
+**preflight:** preflight: missing_path
+  - root_path does not exist: C:\Projects\rmstnma

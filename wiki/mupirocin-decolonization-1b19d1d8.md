@@ -1,19 +1,13 @@
 # mupirocin-decolonization
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** UNVERIFIED (4/4 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** bc47a7e815b715af | **Risk:** high | **Math:** 14
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** FAIL (Preflight failed: missing_path)
+**Bundle hash:** db5c6d0754574e1e | **Risk:** high | **Math:** 14
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.8s | ...                                                                      [100%]
- |
-| smoke | PASS | 17.9s | 5 modules imported OK |
-| semgrep | PASS | 12.5s | semgrep findings: ERROR=0 WARNING=0 INFO=0; engine errors=0 |
-| pip_audit | SKIP | 0.0s | skipped |
-| numerical | SKIP | 0.0s | skipped |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| preflight | FAIL | 0.0s | preflight: missing_path |
 
 ## Project
 
@@ -28,3 +22,11 @@
 |------|---------|-----------|------|------|
 | 2026-05-16 | UNVERIFIED | 4/6 | 21.7s | cde1a941d07c8633 |
 | 2026-05-17 | UNVERIFIED | 4/6 | 33.2s | bc47a7e815b715af |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | db5c6d0754574e1e |
+
+## Notes
+
+Preflight failed: missing_path
+
+**preflight:** preflight: missing_path
+  - root_path does not exist: C:\Projects\mupirocin-decolonization

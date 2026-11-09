@@ -1,19 +1,13 @@
 # superapp
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (5/5 witnesses agree PASS)
-**Bundle hash:** 12379fe881671400 | **Risk:** high | **Math:** 20
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** FAIL (Preflight failed: missing_path)
+**Bundle hash:** db44a17e2d87f9c5 | **Risk:** high | **Math:** 20
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 28.1s | ...                                                                      [100%]
- |
-| smoke | PASS | 2.8s | 40 modules imported OK |
-| semgrep | PASS | 19.1s | semgrep findings: ERROR=0 WARNING=0 INFO=0; engine errors=1 |
-| pip_audit | SKIP | 0.0s | skipped |
-| numerical | PASS | 0.1s | 5 values within tolerance |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| preflight | FAIL | 0.0s | preflight: missing_path |
 
 ## Project
 
@@ -26,7 +20,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-05-06 | UNVERIFIED | 4/6 | 725.2s | 220d70e7f416dffa |
 | 2026-05-06 | CERTIFIED | 5/6 | 743.1s | 8009e400ebffd90d |
 | 2026-05-09 | CERTIFIED | 5/6 | 108.1s | fcb7b657df30d0fb |
 | 2026-05-10 | CERTIFIED | 5/6 | 75.5s | b0f7cae352ff044c |
@@ -36,3 +29,11 @@
 | 2026-05-15 | CERTIFIED | 5/6 | 124.2s | 50fc0fd5e186d472 |
 | 2026-05-16 | CERTIFIED | 5/6 | 55.6s | 6e79d06c3f1b9ffc |
 | 2026-05-17 | CERTIFIED | 5/6 | 50.1s | 12379fe881671400 |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | db44a17e2d87f9c5 |
+
+## Notes
+
+Preflight failed: missing_path
+
+**preflight:** preflight: missing_path
+  - root_path does not exist: C:\Projects\superapp

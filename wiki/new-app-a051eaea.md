@@ -1,19 +1,13 @@
 # new-app
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (5/5 witnesses agree PASS)
-**Bundle hash:** e1f466fe9efec8c1 | **Risk:** high | **Math:** 12
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** FAIL (Preflight failed: missing_path)
+**Bundle hash:** f866093fd26b698d | **Risk:** high | **Math:** 12
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 11.3s | ...                                                                      [100%]
- |
-| smoke | PASS | 2.6s | 37 modules imported OK |
-| semgrep | PASS | 20.0s | semgrep findings: ERROR=0 WARNING=0 INFO=0; engine errors=3 |
-| pip_audit | SKIP | 0.0s | skipped |
-| numerical | PASS | 0.1s | 9 values within tolerance |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| preflight | FAIL | 0.0s | preflight: missing_path |
 
 ## Project
 
@@ -26,7 +20,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-04-13 | FAIL | 1/3 | 120.0s | 3a7a648c94f1948b |
 | 2026-05-05 | CERTIFIED | 5/6 | 37.3s | 7f6ab2ed8ee4b6ee |
 | 2026-05-09 | CERTIFIED | 5/6 | 33.1s | 67735b9eeb816377 |
 | 2026-05-10 | CERTIFIED | 5/6 | 38.3s | 876beb93017777f4 |
@@ -36,3 +29,11 @@
 | 2026-05-15 | CERTIFIED | 5/6 | 37.9s | 9c116bd904576751 |
 | 2026-05-16 | CERTIFIED | 5/6 | 61.9s | 68a28500e285a892 |
 | 2026-05-17 | CERTIFIED | 5/6 | 34.0s | e1f466fe9efec8c1 |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | f866093fd26b698d |
+
+## Notes
+
+Preflight failed: missing_path
+
+**preflight:** preflight: missing_path
+  - root_path does not exist: C:\Projects\new-app

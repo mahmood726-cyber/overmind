@@ -1,20 +1,13 @@
 # cardio-ctgov-living-meta-portfolio
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (4/4 witnesses agree PASS)
-**Bundle hash:** 9283d20fcaae5ce2 | **Risk:** high | **Math:** 10
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** FAIL (Preflight failed: missing_path)
+**Bundle hash:** f3f016688bf2d2e9 | **Risk:** high | **Math:** 10
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.6s | .                                                                        [100%]
- |
-| smoke | SKIP | 0.0s | skipped |
-| semgrep | PASS | 24.3s | semgrep findings: ERROR=0 WARNING=1 INFO=0; engine errors=1
-1 advisory WARNING f |
-| pip_audit | SKIP | 0.0s | skipped |
-| numerical | PASS | 0.1s | 6 values within tolerance |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| preflight | FAIL | 0.0s | preflight: missing_path |
 
 ## Project
 
@@ -27,7 +20,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-05-04 | UNVERIFIED | 3/6 | 26.9s | baf8e55f911cfe4c |
 | 2026-05-05 | CERTIFIED | 4/6 | 19.0s | 29a981aa2a8c4950 |
 | 2026-05-09 | CERTIFIED | 4/6 | 23.9s | 4a0971a0a02409f8 |
 | 2026-05-10 | CERTIFIED | 4/6 | 14.9s | f202ce9e78dc24f1 |
@@ -37,3 +29,11 @@
 | 2026-05-15 | CERTIFIED | 4/6 | 26.5s | 036ea21684e3917a |
 | 2026-05-16 | CERTIFIED | 4/6 | 17.5s | 0952998bd8a45c5b |
 | 2026-05-17 | CERTIFIED | 4/6 | 27.1s | 9283d20fcaae5ce2 |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | f3f016688bf2d2e9 |
+
+## Notes
+
+Preflight failed: missing_path
+
+**preflight:** preflight: missing_path
+  - root_path does not exist: C:\Projects\cardio-ctgov-living-meta-portfolio

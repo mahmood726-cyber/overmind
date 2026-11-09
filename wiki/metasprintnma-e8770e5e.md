@@ -1,19 +1,13 @@
 # metasprintnma
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (5/5 witnesses agree PASS)
-**Bundle hash:** f9c1acde30d13c0a | **Risk:** high | **Math:** 10
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** FAIL (Preflight failed: missing_path)
+**Bundle hash:** 445f6d2ce19625cc | **Risk:** high | **Math:** 10
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.6s | ....                                                                     [100%]
- |
-| smoke | SKIP | 0.0s | skipped |
-| semgrep | PASS | 18.1s | semgrep findings: ERROR=0 WARNING=0 INFO=0; engine errors=0 |
-| pip_audit | PASS | 34.4s | pip-audit findings: 0 vulnerabilities across 17 dep(s); scope: requirements file |
-| numerical | PASS | 0.2s | 8 values within tolerance |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| preflight | FAIL | 0.0s | preflight: missing_path |
 
 ## Project
 
@@ -26,7 +20,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-05-04 | UNVERIFIED | 4/6 | 72.2s | df90dee0fc30aeaf |
 | 2026-05-05 | CERTIFIED | 5/6 | 72.8s | 8de4bd00dc61de0b |
 | 2026-05-09 | CERTIFIED | 5/6 | 70.4s | 6e85f39f1b6e96f6 |
 | 2026-05-10 | CERTIFIED | 5/6 | 49.1s | 7138a66473c6ca15 |
@@ -36,3 +29,11 @@
 | 2026-05-15 | CERTIFIED | 5/6 | 66.9s | e8669fb7e8655412 |
 | 2026-05-16 | CERTIFIED | 5/6 | 46.4s | 0a854294e24d7a56 |
 | 2026-05-17 | CERTIFIED | 5/6 | 55.2s | f9c1acde30d13c0a |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | 445f6d2ce19625cc |
+
+## Notes
+
+Preflight failed: missing_path
+
+**preflight:** preflight: missing_path
+  - root_path does not exist: C:\Projects\metasprintnma

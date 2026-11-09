@@ -1,20 +1,13 @@
 # lec_phase0_project
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (5/5 witnesses agree PASS)
-**Bundle hash:** af45a60d13fb80ce | **Risk:** high | **Math:** 16
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** FAIL (Preflight failed: missing_path)
+**Bundle hash:** 9edc04302de4e18b | **Risk:** high | **Math:** 16
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 6.2s | ...                                                                      [100%]
- |
-| smoke | PASS | 93.0s | 40 modules imported OK |
-| semgrep | PASS | 20.0s | semgrep findings: ERROR=0 WARNING=1 INFO=0; engine errors=0
-1 advisory WARNING f |
-| pip_audit | SKIP | 0.0s | skipped |
-| numerical | PASS | 2.4s | 12 values within tolerance |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| preflight | FAIL | 0.0s | preflight: missing_path |
 
 ## Project
 
@@ -27,7 +20,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-04-28 | UNVERIFIED | 3/4 | 101.1s | d4bb118b1677b877 |
 | 2026-05-04 | UNVERIFIED | 4/6 | 119.1s | 7fd9bca9f0fb2a36 |
 | 2026-05-09 | CERTIFIED | 5/6 | 159.4s | 15e3f4186b3f9ad0 |
 | 2026-05-10 | CERTIFIED | 5/6 | 113.6s | 0d525675e083c8ab |
@@ -37,3 +29,11 @@
 | 2026-05-15 | CERTIFIED | 5/6 | 135.0s | 2b61b29e00f1789b |
 | 2026-05-16 | CERTIFIED | 5/6 | 190.3s | 7d182b9c9b47c39d |
 | 2026-05-17 | CERTIFIED | 5/6 | 121.6s | af45a60d13fb80ce |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | 9edc04302de4e18b |
+
+## Notes
+
+Preflight failed: missing_path
+
+**preflight:** preflight: missing_path
+  - root_path does not exist: C:\Projects\lec_phase0_project

@@ -1,0 +1,29 @@
+# RMSTmeta
+
+**Last verified:** 2026-11-09 03:35 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 0bd632ee53ce9009 | **Risk:** high | **Math:** 12
+
+## Health
+
+| Witness | Verdict | Time | Detail |
+|---------|---------|------|--------|
+| test_suite | PASS | 2.2s | .                                                                        [100%]
+ |
+| smoke | SKIP | 0.0s | skipped |
+| semgrep | SKIP | 0.0s | skipped |
+| pip_audit | SKIP | 0.0s | skipped |
+| numerical | SKIP | 0.0s | skipped |
+| numerical_continuity | SKIP | 0.0s | skipped |
+
+## Project
+
+- **Path:** F:\RMSTmeta
+- **Type:** hybrid_browser_analytics_app
+- **Stack:** css, html, javascript, python
+- **Test command:** `python -m pytest tests/test_smoke.py -q`
+
+## Verification History
+
+| Date | Verdict | Witnesses | Time | Hash |
+|------|---------|-----------|------|------|
+| 2026-11-09 | PASS | 1/6 | 2.2s | 0bd632ee53ce9009 |

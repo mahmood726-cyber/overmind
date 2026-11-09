@@ -1,20 +1,19 @@
 # overmind
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (5/5 witnesses agree PASS)
-**Bundle hash:** 24c2f8e75644a927 | **Risk:** high | **Math:** 20
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke, numerical FAIL)
+**Bundle hash:** 6d5504dde7dd84ea | **Risk:** high | **Math:** 20
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 4.0s | .....                                                                    [100%]
+| test_suite | PASS | 100.2s | .....                                                                    [100%]
  |
-| smoke | PASS | 8.5s | 40 modules imported OK |
-| semgrep | PASS | 85.2s | semgrep findings: ERROR=0 WARNING=5 INFO=0; engine errors=0
-5 advisory WARNING f |
+| smoke | FAIL | 26.2s | py:mkpayload:             output=stdout, stderr=stderr) |
+| semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
-| numerical | PASS | 0.2s | 11 values within tolerance |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| numerical | FAIL | 0.0s | Failed to start: [WinError 2] The system cannot find the file specified |
+| numerical_continuity | SKIP | 0.0s | skipped |
 
 ## Project
 
@@ -27,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-04-28 | UNVERIFIED | 3/4 | 10.7s | 75ad0fbf98aa7d76 |
 | 2026-05-05 | CERTIFIED | 5/6 | 47.4s | 9733c1652bc60c41 |
 | 2026-05-09 | CERTIFIED | 5/6 | 70.6s | 2fe2e134a1f37d04 |
 | 2026-05-10 | CERTIFIED | 5/6 | 50.3s | 81e0c357e415f430 |
@@ -37,3 +35,13 @@
 | 2026-05-15 | CERTIFIED | 5/6 | 201.3s | c64581e48754edfb |
 | 2026-05-16 | CERTIFIED | 5/6 | 94.3s | 6d92f7c303458eb5 |
 | 2026-05-17 | CERTIFIED | 5/6 | 97.9s | 24c2f8e75644a927 |
+| 2026-11-09 | REJECT | 3/6 | 126.4s | 6d5504dde7dd84ea |
+
+## Notes
+
+Witnesses disagree: test_suite PASS vs smoke, numerical FAIL
+
+**smoke:** py:mkpayload:             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['git', '-C', 'C:\\Users\\User\\f1000-p19\\allmeta', 'cat-file', 'commit', 'HEAD']' returned non-zero ex
+
+**numerical:** Failed to start: [WinError 2] The system cannot find the file specified

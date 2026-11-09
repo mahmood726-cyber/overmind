@@ -1,17 +1,13 @@
 # cora
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (3/3 witnesses agree PASS)
-**Bundle hash:** 70830f38fbf576b6 | **Risk:** high | **Math:** 7
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** FAIL (Preflight failed: missing_path)
+**Bundle hash:** b4e499552c1da3b9 | **Risk:** high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.9s | .                                                                        [100%]
- |
-| smoke | PASS | 24.0s | 22 modules imported OK |
-| semgrep | PASS | 9.9s | semgrep findings: ERROR=0 WARNING=0 INFO=0; engine errors=0 |
-| pip_audit | SKIP | 0.0s | skipped |
+| preflight | FAIL | 0.0s | preflight: missing_path |
 
 ## Project
 
@@ -32,3 +28,11 @@
 | 2026-05-15 | CERTIFIED | 3/4 | 30.5s | b674882ddcbb4122 |
 | 2026-05-16 | CERTIFIED | 3/4 | 39.2s | 6fa87b52e0a2e38e |
 | 2026-05-17 | CERTIFIED | 3/4 | 35.8s | 70830f38fbf576b6 |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | b4e499552c1da3b9 |
+
+## Notes
+
+Preflight failed: missing_path
+
+**preflight:** preflight: missing_path
+  - root_path does not exist: C:\Projects\cora

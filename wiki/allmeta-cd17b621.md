@@ -1,27 +1,26 @@
 # allmeta
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** UNVERIFIED (4/4 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** cfc9c07f1f99841d | **Risk:** high | **Math:** 20
+**Last verified:** 2026-11-09 03:35 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 6044ac52c58fc156 | **Risk:** high | **Math:** 19
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.5s | .                                                                        [100%]
+| test_suite | PASS | 3.0s | ..                                                                       [100%]
  |
-| smoke | PASS | 8.8s | 40 modules imported OK |
-| semgrep | PASS | 180.3s | semgrep findings: ERROR=0 WARNING=2 INFO=0; engine errors=43
-2 advisory WARNING  |
+| smoke | FAIL | 8.2s | py:oa68k.adjbatch: t): |
+| semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| numerical_continuity | SKIP | 0.0s | skipped |
 
 ## Project
 
-- **Path:** C:\Projects\allmeta
+- **Path:** F:\allmeta
 - **Type:** browser_app
 - **Stack:** css, html, javascript
-- **Test command:** `python -m pytest tests/test_hub_category_icons.py -q`
+- **Test command:** `python -m pytest tests/test_ipd_meta_pro_tau2_parity.py -q`
 
 ## Verification History
 
@@ -29,3 +28,16 @@
 |------|---------|-----------|------|------|
 | 2026-05-16 | UNVERIFIED | 4/6 | 199.0s | 454d756e7171e1fb |
 | 2026-05-17 | UNVERIFIED | 4/6 | 191.6s | cfc9c07f1f99841d |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | f7b7ca60fb83eb4f |
+| 2026-11-09 | REJECT | 2/6 | 11.2s | 6044ac52c58fc156 |
+
+## Notes
+
+Witnesses disagree: test_suite PASS vs smoke FAIL
+
+**smoke:** py:oa68k.adjbatch: t):
+  File "<string>", line 1, in <module>
+    import oa68k.adjbatch
+  File "F:\allmeta\oa68k\adjbatch.py", line 24, in <module>
+    import refjoin as RJ
+ModuleNotFoundError: No mod

@@ -1,19 +1,13 @@
 # HTA_Evidence_Integrity_Suite
 
-**Last verified:** 2026-05-17 03:13 UTC | **Verdict:** CERTIFIED (4/4 witnesses agree PASS)
-**Bundle hash:** 8c6fdc15a0813a71 | **Risk:** high | **Math:** 10
+**Last verified:** 2026-11-09 00:05 UTC | **Verdict:** FAIL (Preflight failed: missing_path)
+**Bundle hash:** 58540c5400a4e748 | **Risk:** high | **Math:** 10
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.5s | .                                                                        [100%]
- |
-| smoke | SKIP | 0.0s | skipped |
-| semgrep | PASS | 93.0s | semgrep findings: ERROR=0 WARNING=0 INFO=0; engine errors=0 |
-| pip_audit | SKIP | 0.0s | skipped |
-| numerical | PASS | 0.1s | 9 values within tolerance |
-| numerical_continuity | PASS | 0.0s | numerical continuity: baseline + provenance checks OK |
+| preflight | FAIL | 0.0s | preflight: missing_path |
 
 ## Project
 
@@ -35,3 +29,11 @@
 | 2026-05-15 | CERTIFIED | 4/6 | 90.3s | ba6e81f9e63eb54a |
 | 2026-05-16 | CERTIFIED | 4/6 | 105.6s | 7d029d489bea7b1b |
 | 2026-05-17 | CERTIFIED | 4/6 | 95.6s | 8c6fdc15a0813a71 |
+| 2026-11-09 | FAIL | 1/1 | 0.0s | 58540c5400a4e748 |
+
+## Notes
+
+Preflight failed: missing_path
+
+**preflight:** preflight: missing_path
+  - root_path does not exist: C:\Models\HTA_Evidence_Integrity_Suite
