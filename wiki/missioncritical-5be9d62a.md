@@ -1,15 +1,15 @@
 # MissionCritical
 
-**Last verified:** 2026-11-09 03:35 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** c177f9f622d380cc | **Risk:** high | **Math:** 8
+**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS (upgraded after retry))
+**Bundle hash:** 1747766d2f41a6ac | **Risk:** high | **Math:** 8
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 8.6s | ============================= test session starts =============================
+| test_suite | PASS | 63.5s | ============================= test session starts =============================
  |
-| smoke | PASS | 4.8s | 11 modules imported OK |
+| smoke | PASS | 4.6s | 11 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -25,3 +25,4 @@
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
 | 2026-11-09 | CERTIFIED | 2/4 | 13.4s | c177f9f622d380cc |
+| 2026-11-10 | CERTIFIED | 2/4 | 68.1s | 1747766d2f41a6ac |

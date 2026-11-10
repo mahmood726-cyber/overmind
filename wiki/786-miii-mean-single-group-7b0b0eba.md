@@ -1,0 +1,27 @@
+# 786-MIII-Mean-single-group
+
+**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 7e41debc200a42fe | **Risk:** medium_high | **Math:** 6
+
+## Health
+
+| Witness | Verdict | Time | Detail |
+|---------|---------|------|--------|
+| test_suite | PASS | 2.6s | ..                                                                       [100%]
+ |
+| smoke | SKIP | 0.0s | skipped |
+| semgrep | SKIP | 0.0s | skipped |
+| pip_audit | SKIP | 0.0s | skipped |
+
+## Project
+
+- **Path:** F:\Projects\mahmood789\786-MIII-Mean-single-group
+- **Type:** r_project
+- **Stack:** r
+- **Test command:** `python -m pytest tests/test_static_contract.py -q`
+
+## Verification History
+
+| Date | Verdict | Witnesses | Time | Hash |
+|------|---------|-----------|------|------|
+| 2026-11-10 | PASS | 1/4 | 2.6s | 7e41debc200a42fe |

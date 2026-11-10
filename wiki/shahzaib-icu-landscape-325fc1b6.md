@@ -1,0 +1,37 @@
+# shahzaib-icu-landscape
+
+**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 21ac53f70e8360d5 | **Risk:** high | **Math:** 3
+
+## Health
+
+| Witness | Verdict | Time | Detail |
+|---------|---------|------|--------|
+| test_suite | PASS | 1.8s | ..                                                                       [100%]
+ |
+| smoke | FAIL | 7.6s | py:fetch_ctgov_icu_placebo: F:\shahzaib-icu-landscape\fetch_ctgov_icu_placebo.py |
+| semgrep | SKIP | 0.0s | skipped |
+| pip_audit | SKIP | 0.0s | skipped |
+
+## Project
+
+- **Path:** F:\shahzaib-icu-landscape
+- **Type:** hybrid_browser_analytics_app
+- **Stack:** css, html, javascript, python
+- **Test command:** `python -m pytest tests/test_submission_contracts.py -q`
+
+## Verification History
+
+| Date | Verdict | Witnesses | Time | Hash |
+|------|---------|-----------|------|------|
+| 2026-11-10 | REJECT | 2/4 | 9.4s | 21ac53f70e8360d5 |
+
+## Notes
+
+Witnesses disagree: test_suite PASS vs smoke FAIL
+
+**smoke:** py:fetch_ctgov_icu_placebo: F:\shahzaib-icu-landscape\fetch_ctgov_icu_placebo.py", line 34, in <module>
+    from ctgov_config import (  # type: ignore
+    ...<4 lines>...
+    )
+ModuleNotFoundError: No

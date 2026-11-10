@@ -1,0 +1,27 @@
+# PredictionGap
+
+**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 4fb61054168dba76 | **Risk:** medium_high | **Math:** 4
+
+## Health
+
+| Witness | Verdict | Time | Detail |
+|---------|---------|------|--------|
+| test_suite | PASS | 8.7s | ......................                                                   [100%]
+ |
+| smoke | PASS | 25.7s | 8 modules imported OK |
+| semgrep | SKIP | 0.2s | skipped |
+| pip_audit | SKIP | 0.1s | skipped |
+
+## Project
+
+- **Path:** F:\PredictionGap
+- **Type:** hybrid_browser_analytics_app
+- **Stack:** css, html, javascript, python
+- **Test command:** `python -m pytest tests/test_pipeline.py -q`
+
+## Verification History
+
+| Date | Verdict | Witnesses | Time | Hash |
+|------|---------|-----------|------|------|
+| 2026-11-10 | CERTIFIED | 2/4 | 34.8s | 4fb61054168dba76 |

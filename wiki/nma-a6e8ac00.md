@@ -1,18 +1,18 @@
 # nma
 
-**Last verified:** 2026-11-09 03:35 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke, numerical FAIL)
-**Bundle hash:** e29925769bb10b34 | **Risk:** high | **Math:** 18
+**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke, numerical FAIL)
+**Bundle hash:** 9c72dcdf4a133942 | **Risk:** high | **Math:** 18
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.6s | ..                                                                       [100%]
+| test_suite | PASS | 1.8s | ..                                                                       [100%]
  |
-| smoke | FAIL | 17.2s | py:LANE_HARNESS.refine: mode, buffering, encoding, errors, newline) |
+| smoke | FAIL | 21.9s | py:LANE_HARNESS.refine: mode, buffering, encoding, errors, newline) |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
-| numerical | FAIL | 4.0s | Command failed:  |
+| numerical | FAIL | 5.3s | Command failed:  |
 | numerical_continuity | SKIP | 0.0s | skipped |
 
 ## Project
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-05-09 | CERTIFIED | 4/6 | 19.7s | 49a7346e234fc187 |
 | 2026-05-10 | CERTIFIED | 4/6 | 13.6s | 9065aeb643112861 |
 | 2026-05-12 | CERTIFIED | 4/6 | 17.3s | e4cb08ea7e95f7eb |
 | 2026-05-13 | CERTIFIED | 4/6 | 17.2s | 0f2f2abfbc67a86a |
@@ -36,6 +35,7 @@
 | 2026-05-17 | CERTIFIED | 4/6 | 20.7s | 8adb0de74c624a80 |
 | 2026-11-09 | FAIL | 1/1 | 0.0s | 1427fca6aabdcdbe |
 | 2026-11-09 | REJECT | 3/6 | 22.9s | e29925769bb10b34 |
+| 2026-11-10 | REJECT | 3/6 | 29.0s | 9c72dcdf4a133942 |
 
 ## Notes
 

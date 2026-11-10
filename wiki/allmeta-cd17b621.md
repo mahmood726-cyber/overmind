@@ -1,15 +1,15 @@
 # allmeta
 
-**Last verified:** 2026-11-09 03:35 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 6044ac52c58fc156 | **Risk:** high | **Math:** 19
+**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 628a9f5d575736b0 | **Risk:** high | **Math:** 19
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 3.0s | ..                                                                       [100%]
+| test_suite | PASS | 2.4s | ..                                                                       [100%]
  |
-| smoke | FAIL | 8.2s | py:oa68k.adjbatch: t): |
+| smoke | FAIL | 6.6s | py:oa68k.adjbatch: t): |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -30,6 +30,7 @@
 | 2026-05-17 | UNVERIFIED | 4/6 | 191.6s | cfc9c07f1f99841d |
 | 2026-11-09 | FAIL | 1/1 | 0.0s | f7b7ca60fb83eb4f |
 | 2026-11-09 | REJECT | 2/6 | 11.2s | 6044ac52c58fc156 |
+| 2026-11-10 | REJECT | 2/6 | 9.0s | 628a9f5d575736b0 |
 
 ## Notes
 

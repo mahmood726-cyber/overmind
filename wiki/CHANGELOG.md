@@ -1,5 +1,32 @@
 # Overmind Wiki Changelog
 
+## 2026-11-10
+
+**Verified:** 50 | **Certified:** 6 | **Rejected:** 13 | **Failed:** 6
+
+### Changes from last night
+- E156: REJECT -> FAIL
+
+### New projects verified
+- shahzaib-icu-landscape
+- Tower
+- e156-ecosystem-starter
+- 786-NMA
+- LivingNMA
+- NMAfreq
+- 786-MIII-Mean-single-group
+- MendelianMR
+- retraction-gravity
+- SafetyMA
+- KMextract
+- PredModelMA
+- Bayesian-LLM
+- FragilityAtlas
+- NICECardiology
+- PredictionGap
+- trial-transportability-atlas
+
+
 ## 2026-11-09
 
 **Verified:** 50 | **Certified:** 7 | **Rejected:** 13 | **Failed:** 11
@@ -355,15 +382,4 @@
 
 ### Changes from last night
 - FATIHA_Project: REJECT -> CERTIFIED
-
-
-## 2026-05-04
-
-**Verified:** 5 | **Certified:** 4 | **Rejected:** 1 | **Failed:** 0
-
-### Changes from last night
-- DTA70: UNVERIFIED -> CERTIFIED
-- rmstnma: UNVERIFIED -> CERTIFIED
-- metasprint-autopilot: REJECT -> CERTIFIED
-- FATIHA_Project: UNVERIFIED -> REJECT
 
