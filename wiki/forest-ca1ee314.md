@@ -1,19 +1,19 @@
 # forest
 
-**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 76ddf475541f0d99 | **Risk:** high | **Math:** 10
+**Last verified:** 2026-11-12 03:25 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 318ab349b22dc2a7 | **Risk:** high | **Math:** 10
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 99.0s | ....................                                                     [100%]
+| test_suite | PASS | 4.0s | ....................                                                     [100%]
  |
-| smoke | FAIL | 108.4s | py:evidence.glp1_adjudication.build_decisions: import timed out |
-| semgrep | SKIP | 0.1s | skipped |
-| pip_audit | SKIP | 0.3s | skipped |
+| smoke | FAIL | 25.6s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
+| semgrep | SKIP | 0.0s | skipped |
+| pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
-| numerical_continuity | SKIP | 0.2s | skipped |
+| numerical_continuity | SKIP | 0.0s | skipped |
 
 ## Project
 
@@ -28,11 +28,12 @@
 |------|---------|-----------|------|------|
 | 2026-11-09 | REJECT | 2/6 | 30.4s | 50c7735d7ee48d74 |
 | 2026-11-10 | REJECT | 2/6 | 208.0s | 76ddf475541f0d99 |
+| 2026-11-12 | REJECT | 2/6 | 29.6s | 318ab349b22dc2a7 |
 
 ## Notes
 
 Witnesses disagree: test_suite PASS vs smoke FAIL
 
-**smoke:** py:evidence.glp1_adjudication.build_decisions: import timed out
-py:evidence.glp1_adjudication.compute_before_after: import timed out
-py:evidence.ordered_contrast.blind_reading.orient_compare: dered_co
+**smoke:** py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_reading\orient_compare.py", line 7, in <module>
+    import contrast_order as co  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^

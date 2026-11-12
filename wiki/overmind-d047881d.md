@@ -1,15 +1,15 @@
 # overmind
 
-**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 3fc9cf5b84762d8f | **Risk:** high | **Math:** 20
+**Last verified:** 2026-11-12 03:25 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** a637f483c22d5b5a | **Risk:** high | **Math:** 20
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 13.1s | .....                                                                    [100%]
+| test_suite | PASS | 14.7s | .....                                                                    [100%]
  |
-| smoke | FAIL | 10.7s | py:mkpayload:             output=stdout, stderr=stderr) |
+| smoke | FAIL | 7.2s | py:mkpayload:             output=stdout, stderr=stderr) |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -28,6 +28,7 @@
 |------|---------|-----------|------|------|
 | 2026-11-09 | REJECT | 2/6 | 29.5s | b64ae5da1e409e05 |
 | 2026-11-10 | REJECT | 2/6 | 23.8s | 3fc9cf5b84762d8f |
+| 2026-11-12 | REJECT | 2/6 | 21.9s | a637f483c22d5b5a |
 
 ## Notes
 

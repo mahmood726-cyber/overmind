@@ -1,15 +1,15 @@
 # captain2
 
-**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 5460f6d8bb848917 | **Risk:** high | **Math:** 7
+**Last verified:** 2026-11-12 03:25 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** ee54d70a71f78e2c | **Risk:** high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 8.0s | ....................                                                     [100%]
+| test_suite | PASS | 3.7s | ....................                                                     [100%]
  |
-| smoke | FAIL | 27.5s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
+| smoke | FAIL | 21.7s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -26,6 +26,7 @@
 |------|---------|-----------|------|------|
 | 2026-11-09 | REJECT | 2/4 | 30.3s | 051ea41977cccafb |
 | 2026-11-10 | REJECT | 2/4 | 35.5s | 5460f6d8bb848917 |
+| 2026-11-12 | REJECT | 2/4 | 25.5s | ee54d70a71f78e2c |
 
 ## Notes
 

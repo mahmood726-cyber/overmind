@@ -1,5 +1,14 @@
 # Overmind Wiki Changelog
 
+## 2026-11-12
+
+**Verified:** 50 | **Certified:** 7 | **Rejected:** 13 | **Failed:** 5
+
+### Changes from last night
+- E156: FAIL -> REJECT
+- retraction-gravity: REJECT -> CERTIFIED
+
+
 ## 2026-11-10
 
 **Verified:** 50 | **Certified:** 6 | **Rejected:** 13 | **Failed:** 6
@@ -374,12 +383,4 @@
 - experimental-meta-analysis: UNVERIFIED -> CERTIFIED
 - moonshot-evidence-lab: UNVERIFIED -> CERTIFIED
 - Transcendent-Meta-Analysis-Lab: UNVERIFIED -> CERTIFIED
-
-
-## 2026-05-04
-
-**Verified:** 1 | **Certified:** 1 | **Rejected:** 0 | **Failed:** 0
-
-### Changes from last night
-- FATIHA_Project: REJECT -> CERTIFIED
 

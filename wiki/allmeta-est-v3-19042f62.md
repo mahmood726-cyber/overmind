@@ -1,15 +1,15 @@
 # allmeta-est-v3
 
-**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** 6bc6f279d01160bf | **Risk:** high | **Math:** 15
+**Last verified:** 2026-11-12 03:25 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** 394065c20af2e2db | **Risk:** high | **Math:** 15
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.6s | ..                                                                       [100%]
+| test_suite | PASS | 2.0s | ..                                                                       [100%]
  |
-| smoke | PASS | 10.8s | 40 modules imported OK |
+| smoke | PASS | 7.4s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -28,3 +28,4 @@
 |------|---------|-----------|------|------|
 | 2026-11-09 | UNVERIFIED | 2/6 | 11.8s | 2c1dea8963e4cde5 |
 | 2026-11-10 | UNVERIFIED | 2/6 | 13.5s | 6bc6f279d01160bf |
+| 2026-11-12 | UNVERIFIED | 2/6 | 9.4s | 394065c20af2e2db |

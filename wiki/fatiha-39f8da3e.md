@@ -1,13 +1,13 @@
 # Fatiha
 
-**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** FAIL (Single witness: test_suite FAIL)
-**Bundle hash:** aeb33b3fafa8ffb2 | **Risk:** high | **Math:** 8
+**Last verified:** 2026-11-12 03:25 UTC | **Verdict:** FAIL (Single witness: test_suite FAIL)
+**Bundle hash:** d3df5811a03bc32f | **Risk:** high | **Math:** 8
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | FAIL | 21.5s | Error in loadNamespace(x) : there is no package called 'testthat' |
+| test_suite | FAIL | 1.0s | Error in loadNamespace(x) : there is no package called 'testthat' |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
@@ -25,6 +25,7 @@
 |------|---------|-----------|------|------|
 | 2026-11-09 | FAIL | 1/4 | 1.2s | bd49e13e5d95b80c |
 | 2026-11-10 | FAIL | 1/4 | 21.5s | aeb33b3fafa8ffb2 |
+| 2026-11-12 | FAIL | 1/4 | 1.0s | d3df5811a03bc32f |
 
 ## Notes
 

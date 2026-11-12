@@ -1,14 +1,14 @@
 # _rmf-live-fix
 
-**Last verified:** 2026-11-10 04:23 UTC | **Verdict:** FAIL (Single witness: smoke FAIL)
-**Bundle hash:** 2ebcee47b3ff0f3a | **Risk:** high | **Math:** 20
+**Last verified:** 2026-11-12 03:25 UTC | **Verdict:** FAIL (Single witness: smoke FAIL)
+**Bundle hash:** 5e2922b4b68c6b89 | **Risk:** high | **Math:** 20
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | SKIP | 2.2s | skipped |
-| smoke | FAIL | 25.3s | py:generate_portfolio: on'))) |
+| test_suite | SKIP | 2.4s | skipped |
+| smoke | FAIL | 26.0s | py:generate_portfolio: on'))) |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -27,6 +27,7 @@
 |------|---------|-----------|------|------|
 | 2026-11-09 | FAIL | 1/6 | 27.3s | 182280ef3aaaa428 |
 | 2026-11-10 | FAIL | 1/6 | 27.5s | 2ebcee47b3ff0f3a |
+| 2026-11-12 | FAIL | 1/6 | 28.4s | 5e2922b4b68c6b89 |
 
 ## Notes
 
