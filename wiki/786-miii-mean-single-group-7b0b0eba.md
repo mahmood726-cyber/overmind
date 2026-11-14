@@ -1,13 +1,13 @@
 # 786-MIII-Mean-single-group
 
-**Last verified:** 2026-11-12 03:25 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 71cf3d119d1ad23c | **Risk:** medium_high | **Math:** 6
+**Last verified:** 2026-11-14 03:13 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** da211d112a8f0f12 | **Risk:** medium_high | **Math:** 6
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.7s | ..                                                                       [100%]
+| test_suite | PASS | 2.0s | ..                                                                       [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -26,3 +26,4 @@
 |------|---------|-----------|------|------|
 | 2026-11-10 | PASS | 1/4 | 2.6s | 7e41debc200a42fe |
 | 2026-11-12 | PASS | 1/4 | 1.7s | 71cf3d119d1ad23c |
+| 2026-11-14 | PASS | 1/4 | 2.0s | da211d112a8f0f12 |

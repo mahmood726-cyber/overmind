@@ -1,15 +1,15 @@
 # overmind-quorum-wt
 
-**Last verified:** 2026-11-12 03:25 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** ce54ccd07bb845c3 | **Risk:** high | **Math:** 13
+**Last verified:** 2026-11-14 03:13 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** 76ccb51e9d0dd643 | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 10.3s | .....                                                                    [100%]
+| test_suite | PASS | 10.1s | .....                                                                    [100%]
  |
-| smoke | PASS | 6.2s | 40 modules imported OK |
+| smoke | PASS | 6.6s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -29,3 +29,4 @@
 | 2026-11-09 | UNVERIFIED | 2/6 | 18.1s | fa0e548d6ef75fa8 |
 | 2026-11-10 | UNVERIFIED | 2/6 | 17.4s | 35fe63170e27b005 |
 | 2026-11-12 | UNVERIFIED | 2/6 | 16.6s | ce54ccd07bb845c3 |
+| 2026-11-14 | UNVERIFIED | 2/6 | 16.7s | 76ccb51e9d0dd643 |

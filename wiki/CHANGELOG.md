@@ -1,5 +1,10 @@
 # Overmind Wiki Changelog
 
+## 2026-11-14
+
+**Verified:** 37 | **Certified:** 7 | **Rejected:** 5 | **Failed:** 0
+
+
 ## 2026-11-12
 
 **Verified:** 50 | **Certified:** 7 | **Rejected:** 13 | **Failed:** 5
@@ -370,17 +375,4 @@
 ### Changes from last night
 - ipd_qma_project: UNVERIFIED -> CERTIFIED
 - hfpef_registry_synth: REJECT -> CERTIFIED
-
-
-## 2026-05-05
-
-**Verified:** 6 | **Certified:** 5 | **Rejected:** 1 | **Failed:** 0
-
-### Changes from last night
-- idea12: REJECT -> CERTIFIED
-- hfpef_registry_synth: UNVERIFIED -> REJECT
-- asreview_5star: UNVERIFIED -> CERTIFIED
-- experimental-meta-analysis: UNVERIFIED -> CERTIFIED
-- moonshot-evidence-lab: UNVERIFIED -> CERTIFIED
-- Transcendent-Meta-Analysis-Lab: UNVERIFIED -> CERTIFIED
 

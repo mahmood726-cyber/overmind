@@ -1,15 +1,15 @@
 # shahzaib-icu-landscape
 
-**Last verified:** 2026-11-12 03:25 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 383ea3df3dbb1ace | **Risk:** high | **Math:** 3
+**Last verified:** 2026-11-14 03:13 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** dd1917391a17a1fd | **Risk:** high | **Math:** 3
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.8s | ..                                                                       [100%]
+| test_suite | PASS | 1.7s | ..                                                                       [100%]
  |
-| smoke | FAIL | 5.6s | py:fetch_ctgov_icu_placebo: F:\shahzaib-icu-landscape\fetch_ctgov_icu_placebo.py |
+| smoke | FAIL | 5.3s | py:fetch_ctgov_icu_placebo: F:\shahzaib-icu-landscape\fetch_ctgov_icu_placebo.py |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -26,6 +26,7 @@
 |------|---------|-----------|------|------|
 | 2026-11-10 | REJECT | 2/4 | 9.4s | 21ac53f70e8360d5 |
 | 2026-11-12 | REJECT | 2/4 | 7.4s | 383ea3df3dbb1ace |
+| 2026-11-14 | REJECT | 2/4 | 7.0s | dd1917391a17a1fd |
 
 ## Notes
 

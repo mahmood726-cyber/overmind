@@ -1,7 +1,7 @@
 # mh-sign
 
-**Last verified:** 2026-11-12 03:25 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** cf6ba9e895b29784 | **Risk:** high | **Math:** 7
+**Last verified:** 2026-11-14 03:13 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 008b9c4fa432829b | **Risk:** high | **Math:** 7
 
 ## Health
 
@@ -9,7 +9,7 @@
 |---------|---------|------|--------|
 | test_suite | PASS | 3.9s | ....................                                                     [100%]
  |
-| smoke | FAIL | 21.3s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
+| smoke | FAIL | 23.5s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -27,6 +27,7 @@
 | 2026-11-09 | REJECT | 2/4 | 30.2s | 93ef9a0afea9fdc8 |
 | 2026-11-10 | REJECT | 2/4 | 35.6s | c4b73db21f8048b6 |
 | 2026-11-12 | REJECT | 2/4 | 25.1s | cf6ba9e895b29784 |
+| 2026-11-14 | REJECT | 2/4 | 27.4s | 008b9c4fa432829b |
 
 ## Notes
 
