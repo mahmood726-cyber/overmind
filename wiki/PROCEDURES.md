@@ -7,7 +7,7 @@ Automatically discovered fix recipes from nightly verification outcomes.
 | Recipe | Pattern | Fix | Seen | Resolved | Confidence | Last Seen |
 |--------|---------|-----|------|----------|------------|-----------|
 | UNKNOWN:finrenone- | s\user\AppData\Local\Programs\ | Manual investigation needed | 6 | 1 | 17% | 2026-05-17 |
-| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 42 | 5 | 13% | 2026-11-12 |
+| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 43 | 5 | 12% | 2026-11-14 |
 
 ## Candidates (unproven)
 
@@ -19,12 +19,9 @@ Automatically discovered fix recipes from nightly verification outcomes.
 | CONFIGURATION:finrenone- | semgrep findings: ERROR=1 WARN | Replace stdlib xml parser with defusedxml in scripts/nct_dat | 2 | 0 | 2026-05-12 |
 | CONFIGURATION:idea12-592 | validation.run_quick_validatio | Verify column names in validation.run_quick_validation match | 2 | 0 | 2026-04-13 |
 | CONFIGURATION:overmind-d | py:mkpayload:             outp | Move mkpayload.py and the other untracked scratch scripts ou | 2 | 0 | 2026-11-12 |
-| DEPENDENCY_ROT:ctgov_config | ctgov_config | Check if ctgov_config is installed: pip install ctgov_config | 2 | 0 | 2026-11-12 |
-| DEPENDENCY_ROT:derive_counts | derive_counts | Check if derive_counts is installed: pip install derive_coun | 2 | 0 | 2026-11-12 |
 | DEPENDENCY_ROT:fatiha-39f | Error in loadNamespace(x) : th | Install testthat on the R library the verifier uses (Rscript | 2 | 0 | 2026-11-12 |
 | DEPENDENCY_ROT:rob2_excerpt | rob2_excerpt | Check if rob2_excerpt is installed: pip install rob2_excerpt | 2 | 0 | 2026-11-09 |
 | DEPENDENCY_ROT:statistical_framework | statistical_framework | Check if statistical_framework is installed: pip install sta | 2 | 0 | 2026-04-08 |
-| DEPENDENCY_ROT:tower-f2cd | py:addons.dagster.definitions: | Run the smoke witness with tower/.venv_addons after installi | 2 | 0 | 2026-11-12 |
 | MISSING_FIXTURE:pairwise70 | ck, subtests, tmp_path, tmp_pa | Check test for unregistered fixture parameters and ensure re | 2 | 0 | 2026-04-12 |
 | SYNTAX_ERROR:ipd-qma-pr | e 418
     """
@@ -39,6 +36,7 @@ SyntaxErro | Fix the syntax error in the reported file | 2 | 0 | 2026-04-13 |
 | DEPENDENCY_ROT:browser_runtime | browser_runtime | Check if browser_runtime is installed: pip install browser_r | 1 | 0 | 2026-05-04 |
 | DEPENDENCY_ROT:cardioorac | mal_cdf, load_data)
 ImportErro | Check if shared is installed: pip install shared | 1 | 0 | 2026-04-13 |
+| DEPENDENCY_ROT:contrast_order | contrast_order | Check if contrast_order is installed: pip install contrast_o | 1 | 0 | 2026-11-14 |
 | DEPENDENCY_ROT:denominato | py:src.dclnma.witnesses.base: | Break circular import by moving WitnessContext to a separate | 1 | 0 | 2026-04-20 |
 | DEPENDENCY_ROT:io | io.loaders | Check if io.loaders is installed: pip install io.loaders | 1 | 0 | 2026-04-28 |
 | DEPENDENCY_ROT:kmcurve-68 | import process_pdf
@@ -110,7 +108,6 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | TIMEOUT:llm-meta-a | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:meta-ecosy | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-10 |
 | TIMEOUT:metaaudit- | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
-| TIMEOUT:metaaudit- | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-12 |
 | TIMEOUT:metaoverfi | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
 | TIMEOUT:metasprint | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-09 |
 | TIMEOUT:mlmresearc | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
@@ -142,10 +139,6 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 
 | Recipe | Pattern | Seen | Resolved | Last Seen |
 |--------|---------|------|----------|-----------|
-| DEPENDENCY_ROT:contrast_order | contrast_order | 4 | 0 | 2026-11-12 |
-| DEPENDENCY_ROT:aact_kit | aact_kit | 3 | 0 | 2026-11-12 |
-| DEPENDENCY_ROT:clone-veri | DS, SOFTNESS_SCORES
-ImportErro | 3 | 0 | 2026-11-12 |
-| DEPENDENCY_ROT:nma_fit | nma_fit | 3 | 0 | 2026-11-12 |
-| DEPENDENCY_ROT:refjoin | refjoin | 3 | 0 | 2026-11-12 |
-| DEPENDENCY_ROT:registry-f | ============================= | 3 | 0 | 2026-11-12 |
+| DEPENDENCY_ROT:ctgov_config | ctgov_config | 3 | 0 | 2026-11-14 |
+| DEPENDENCY_ROT:derive_counts | derive_counts | 3 | 0 | 2026-11-14 |
+| DEPENDENCY_ROT:tower-f2cd | py:addons.dagster.definitions: | 3 | 0 | 2026-11-14 |

@@ -1,15 +1,15 @@
 # overmind-hardening-wt
 
-**Last verified:** 2026-11-14 03:13 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** 59e5b03a21529f87 | **Risk:** high | **Math:** 13
+**Last verified:** 2026-11-15 04:19 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** ad92d1f1e119379a | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 10.2s | .....                                                                    [100%]
+| test_suite | PASS | 11.3s | .....                                                                    [100%]
  |
-| smoke | PASS | 6.4s | 40 modules imported OK |
+| smoke | PASS | 6.9s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -30,3 +30,4 @@
 | 2026-11-10 | UNVERIFIED | 2/6 | 21.3s | 75da246916254f36 |
 | 2026-11-12 | UNVERIFIED | 2/6 | 18.7s | 1d9bb87b7b0c1b72 |
 | 2026-11-14 | UNVERIFIED | 2/6 | 16.7s | 59e5b03a21529f87 |
+| 2026-11-15 | UNVERIFIED | 2/6 | 18.2s | ad92d1f1e119379a |

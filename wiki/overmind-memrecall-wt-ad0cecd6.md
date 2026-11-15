@@ -1,15 +1,15 @@
 # overmind-memrecall-wt
 
-**Last verified:** 2026-11-14 03:13 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** a699c9eead87e0ac | **Risk:** high | **Math:** 13
+**Last verified:** 2026-11-15 04:19 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** df6edd46a87418cc | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 10.3s | .....                                                                    [100%]
+| test_suite | PASS | 10.6s | .....                                                                    [100%]
  |
-| smoke | PASS | 14.2s | 40 modules imported OK |
+| smoke | PASS | 15.2s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -30,3 +30,4 @@
 | 2026-11-10 | UNVERIFIED | 2/6 | 24.4s | 2aebe5f49d7bbac0 |
 | 2026-11-12 | UNVERIFIED | 2/6 | 23.9s | d2582e4e5a22a77c |
 | 2026-11-14 | UNVERIFIED | 2/6 | 24.5s | a699c9eead87e0ac |
+| 2026-11-15 | UNVERIFIED | 2/6 | 25.7s | df6edd46a87418cc |
