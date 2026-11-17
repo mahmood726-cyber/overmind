@@ -1,15 +1,15 @@
 # allmeta-work
 
-**Last verified:** 2026-11-16 03:09 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** 8272ffee56986ca8 | **Risk:** high | **Math:** 20
+**Last verified:** 2026-11-17 03:09 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** d4f3a2d62b94adc7 | **Risk:** high | **Math:** 20
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.2s | ..                                                                       [100%]
+| test_suite | PASS | 6.8s | ..                                                                       [100%]
  |
-| smoke | PASS | 9.6s | 40 modules imported OK |
+| smoke | PASS | 12.6s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -32,3 +32,4 @@
 | 2026-11-14 | UNVERIFIED | 2/6 | 19.0s | 1dda172cd9095f99 |
 | 2026-11-15 | UNVERIFIED | 2/6 | 51.9s | 55408787584108f6 |
 | 2026-11-16 | UNVERIFIED | 2/6 | 11.9s | 8272ffee56986ca8 |
+| 2026-11-17 | UNVERIFIED | 2/6 | 19.4s | d4f3a2d62b94adc7 |

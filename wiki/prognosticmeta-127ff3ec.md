@@ -1,15 +1,15 @@
 # PrognosticMeta
 
-**Last verified:** 2026-11-16 03:09 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** cdc0fbfd9498236f | **Risk:** high | **Math:** 20
+**Last verified:** 2026-11-17 03:09 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** f065a42092934728 | **Risk:** high | **Math:** 20
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.6s | .                                                                        [100%]
+| test_suite | PASS | 2.1s | .                                                                        [100%]
  |
-| smoke | PASS | 2.0s | 17 modules imported OK |
+| smoke | PASS | 2.2s | 17 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -32,3 +32,4 @@
 | 2026-11-14 | UNVERIFIED | 2/6 | 3.6s | 657e62c99a32caaf |
 | 2026-11-15 | UNVERIFIED | 2/6 | 5.6s | 43b7404160bc9d06 |
 | 2026-11-16 | UNVERIFIED | 2/6 | 3.7s | cdc0fbfd9498236f |
+| 2026-11-17 | UNVERIFIED | 2/6 | 4.3s | f065a42092934728 |

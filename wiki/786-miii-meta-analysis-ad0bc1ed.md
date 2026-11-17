@@ -1,13 +1,13 @@
 # 786-MIII-Meta-analysis
 
-**Last verified:** 2026-11-16 03:09 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** aa7a6ff6f88451e7 | **Risk:** high | **Math:** 13
+**Last verified:** 2026-11-17 03:09 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 79ee096296741b41 | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.5s | ..                                                                       [100%]
+| test_suite | PASS | 2.7s | ..                                                                       [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -32,3 +32,4 @@
 | 2026-11-14 | PASS | 1/6 | 2.0s | 2cded3490000fb04 |
 | 2026-11-15 | PASS | 1/6 | 1.8s | 76fcd750aecc1765 |
 | 2026-11-16 | PASS | 1/6 | 1.5s | aa7a6ff6f88451e7 |
+| 2026-11-17 | PASS | 1/6 | 2.7s | 79ee096296741b41 |

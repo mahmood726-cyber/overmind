@@ -1,5 +1,10 @@
 # Overmind Wiki Changelog
 
+## 2026-11-17
+
+**Verified:** 33 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
+
+
 ## 2026-11-16
 
 **Verified:** 33 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
@@ -362,15 +367,4 @@
 
 ### Changes from last night
 - CardioOracle: UNVERIFIED -> CERTIFIED
-
-
-## 2026-05-05
-
-**Verified:** 4 | **Certified:** 4 | **Rejected:** 0 | **Failed:** 0
-
-### Changes from last night
-- esc-acs-living-meta: UNVERIFIED -> CERTIFIED
-- ipd-meta-pro-link: UNVERIFIED -> CERTIFIED
-- overmind: UNVERIFIED -> CERTIFIED
-- new-app: FAIL -> CERTIFIED
 
