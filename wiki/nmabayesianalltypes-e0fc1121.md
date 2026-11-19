@@ -1,13 +1,13 @@
 # NMABayesianalltypes-
 
-**Last verified:** 2026-11-17 03:09 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 11bd8dca2a68772b | **Risk:** high | **Math:** 11
+**Last verified:** 2026-11-19 03:46 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 5edfbd9947f4385b | **Risk:** high | **Math:** 11
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 14.1s | test_nma.R: all netmeta smoke-test checks PASSED
+| test_suite | PASS | 13.3s | test_nma.R: all netmeta smoke-test checks PASSED
   treatments=3 comparisons=6
    |
 | smoke | SKIP | 0.0s | skipped |
@@ -34,3 +34,5 @@
 | 2026-11-15 | PASS | 1/6 | 17.7s | 16fd96377365b312 |
 | 2026-11-16 | PASS | 1/6 | 8.8s | bf860818d49ba297 |
 | 2026-11-17 | PASS | 1/6 | 14.1s | 11bd8dca2a68772b |
+| 2026-11-18 | FAIL | 1/6 | 12.5s | ec801d1a4d758222 |
+| 2026-11-19 | PASS | 1/6 | 13.3s | 5edfbd9947f4385b |

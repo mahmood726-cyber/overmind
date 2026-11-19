@@ -1,13 +1,13 @@
 # Bayesian-LLM
 
-**Last verified:** 2026-11-17 03:09 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 5782bfb4b9b229f5 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-11-19 03:46 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 3dae7f4fb0a3e3be | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.7s | ...                                                                      [100%]
+| test_suite | PASS | 1.4s | ...                                                                      [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -30,3 +30,5 @@
 | 2026-11-15 | PASS | 1/4 | 2.9s | d9e2a3cf2bc389a5 |
 | 2026-11-16 | PASS | 1/4 | 1.7s | 6adc57258594d469 |
 | 2026-11-17 | PASS | 1/4 | 1.7s | 5782bfb4b9b229f5 |
+| 2026-11-18 | PASS | 1/4 | 1.8s | e7e11dc8cc8327d6 |
+| 2026-11-19 | PASS | 1/4 | 1.4s | 3dae7f4fb0a3e3be |

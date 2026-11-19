@@ -1,5 +1,26 @@
 # Overmind Wiki Changelog
 
+## 2026-11-19
+
+**Verified:** 40 | **Certified:** 7 | **Rejected:** 5 | **Failed:** 3
+
+### Changes from last night
+- allmeta-work: REJECT -> UNVERIFIED
+- NMABayesianalltypes-: FAIL -> PASS
+- NMAfreq: FAIL -> PASS
+
+
+## 2026-11-18
+
+**Verified:** 33 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 3
+
+### Changes from last night
+- allmeta-work: UNVERIFIED -> REJECT
+- E156: REJECT -> FAIL
+- NMABayesianalltypes-: PASS -> FAIL
+- NMAfreq: PASS -> FAIL
+
+
 ## 2026-11-17
 
 **Verified:** 33 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
@@ -345,26 +366,4 @@
 - metasprint-dose-response: UNVERIFIED -> CERTIFIED
 - cardio-ctgov-living-meta-portfolio: UNVERIFIED -> CERTIFIED
 - metasprintnma: UNVERIFIED -> CERTIFIED
-
-
-## 2026-05-05
-
-**Verified:** 5 | **Certified:** 5 | **Rejected:** 0 | **Failed:** 0
-
-### Changes from last night
-- EvidenceForecast: UNVERIFIED -> CERTIFIED
-- EvidenceOracle: UNVERIFIED -> CERTIFIED
-- globalst: UNVERIFIED -> CERTIFIED
-- llm-meta-analysis: UNVERIFIED -> CERTIFIED
-
-### New projects verified
-- HTA_Evidence_Integrity_Suite
-
-
-## 2026-05-05
-
-**Verified:** 1 | **Certified:** 1 | **Rejected:** 0 | **Failed:** 0
-
-### Changes from last night
-- CardioOracle: UNVERIFIED -> CERTIFIED
 

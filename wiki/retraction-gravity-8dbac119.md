@@ -1,15 +1,15 @@
 # retraction-gravity
 
-**Last verified:** 2026-11-17 03:09 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** cbb81864a53a4820 | **Risk:** medium_high | **Math:** 6
+**Last verified:** 2026-11-19 03:46 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 0deb229fae849983 | **Risk:** medium_high | **Math:** 6
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.5s | .                                                                        [100%]
+| test_suite | PASS | 1.8s | .                                                                        [100%]
  |
-| smoke | PASS | 0.8s | 3 modules imported OK |
+| smoke | PASS | 1.2s | 3 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -30,3 +30,5 @@
 | 2026-11-15 | CERTIFIED | 2/4 | 3.2s | 51577d19cf53b2f4 |
 | 2026-11-16 | CERTIFIED | 2/4 | 2.7s | de7ed36f041edd88 |
 | 2026-11-17 | CERTIFIED | 2/4 | 2.3s | cbb81864a53a4820 |
+| 2026-11-18 | CERTIFIED | 2/4 | 7.1s | e6564c4cfe39dd8f |
+| 2026-11-19 | CERTIFIED | 2/4 | 3.0s | 0deb229fae849983 |
