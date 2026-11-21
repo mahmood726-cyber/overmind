@@ -1,5 +1,10 @@
 # Overmind Wiki Changelog
 
+## 2026-11-21
+
+**Verified:** 41 | **Certified:** 7 | **Rejected:** 6 | **Failed:** 4
+
+
 ## 2026-11-19
 
 **Verified:** 40 | **Certified:** 7 | **Rejected:** 5 | **Failed:** 3
@@ -354,16 +359,4 @@
 
 ### Changes from last night
 - KMcurve: REJECT -> CERTIFIED
-
-
-## 2026-05-05
-
-**Verified:** 5 | **Certified:** 3 | **Rejected:** 1 | **Failed:** 0
-
-### Changes from last night
-- KMcurve: UNVERIFIED -> REJECT
-- BayesianMA: REJECT -> UNVERIFIED
-- metasprint-dose-response: UNVERIFIED -> CERTIFIED
-- cardio-ctgov-living-meta-portfolio: UNVERIFIED -> CERTIFIED
-- metasprintnma: UNVERIFIED -> CERTIFIED
 

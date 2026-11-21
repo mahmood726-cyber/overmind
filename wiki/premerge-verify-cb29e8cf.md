@@ -1,15 +1,15 @@
 # _premerge-verify
 
-**Last verified:** 2026-11-19 03:46 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** de5ddf3791a43c5a | **Risk:** high | **Math:** 13
+**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** e37a98a218c67643 | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 10.6s | .....                                                                    [100%]
+| test_suite | PASS | 12.3s | .....                                                                    [100%]
  |
-| smoke | PASS | 13.0s | 40 modules imported OK |
+| smoke | PASS | 16.0s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -35,3 +35,4 @@
 | 2026-11-17 | UNVERIFIED | 2/6 | 19.6s | c4fb855e860b86f1 |
 | 2026-11-18 | UNVERIFIED | 2/6 | 45.9s | 1e8e97308bb71365 |
 | 2026-11-19 | UNVERIFIED | 2/6 | 23.7s | de5ddf3791a43c5a |
+| 2026-11-21 | UNVERIFIED | 2/6 | 28.3s | e37a98a218c67643 |

@@ -1,15 +1,15 @@
 # trial-transportability-atlas
 
-**Last verified:** 2026-11-19 03:46 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** 72a5efe29b7113c0 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 8bd01d2bbe0da79a | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 3.5s | .......                                                                  [100%]
+| test_suite | PASS | 4.1s | .......                                                                  [100%]
  |
-| smoke | PASS | 41.9s | 40 modules imported OK |
+| smoke | PASS | 63.2s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -32,3 +32,4 @@
 | 2026-11-17 | CERTIFIED | 2/4 | 45.5s | 5ed716afa9dc156e |
 | 2026-11-18 | CERTIFIED | 2/4 | 66.1s | 405765fe7f424f7f |
 | 2026-11-19 | CERTIFIED | 2/4 | 45.5s | 72a5efe29b7113c0 |
+| 2026-11-21 | CERTIFIED | 2/4 | 67.4s | 8bd01d2bbe0da79a |

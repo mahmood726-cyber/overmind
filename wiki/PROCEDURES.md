@@ -7,7 +7,7 @@ Automatically discovered fix recipes from nightly verification outcomes.
 | Recipe | Pattern | Fix | Seen | Resolved | Confidence | Last Seen |
 |--------|---------|-----|------|----------|------------|-----------|
 | UNKNOWN:finrenone- | s\user\AppData\Local\Programs\ | Manual investigation needed | 6 | 1 | 17% | 2026-05-17 |
-| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 44 | 5 | 12% | 2026-11-18 |
+| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 44 | 5 | 11% | 2026-11-18 |
 
 ## Candidates (unproven)
 
@@ -19,7 +19,6 @@ Automatically discovered fix recipes from nightly verification outcomes.
 | CONFIGURATION:finrenone- | semgrep findings: ERROR=1 WARN | Replace stdlib xml parser with defusedxml in scripts/nct_dat | 2 | 0 | 2026-05-12 |
 | CONFIGURATION:idea12-592 | validation.run_quick_validatio | Verify column names in validation.run_quick_validation match | 2 | 0 | 2026-04-13 |
 | CONFIGURATION:overmind-d | py:mkpayload:             outp | Move mkpayload.py and the other untracked scratch scripts ou | 2 | 0 | 2026-11-12 |
-| DEPENDENCY_ROT:contrast_order | contrast_order | Check if contrast_order is installed: pip install contrast_o | 2 | 0 | 2026-11-15 |
 | DEPENDENCY_ROT:derive_counts | derive_counts | Check if derive_counts is installed: pip install derive_coun | 2 | 0 | 2026-11-17 |
 | DEPENDENCY_ROT:fatiha-39f | Error in loadNamespace(x) : th | Install testthat on the R library the verifier uses (Rscript | 2 | 0 | 2026-11-12 |
 | DEPENDENCY_ROT:rob2_excerpt | rob2_excerpt | Check if rob2_excerpt is installed: pip install rob2_excerpt | 2 | 0 | 2026-11-09 |
@@ -32,9 +31,11 @@ SyntaxErro | Fix the syntax error in the reported file | 2 | 0 | 2026-04-08 |
 | SYNTAX_ERROR:repo300-en | ix
                ^
 SyntaxErro | Fix the syntax error in the reported file | 2 | 0 | 2026-04-13 |
+| UNKNOWN:fatiha-39f | Error in loadNamespace(x) : th | Manual investigation needed | 2 | 0 | 2026-11-19 |
 | UNKNOWN:overmind-b | py:mkpayload:             outp | Manual investigation needed | 2 | 0 | 2026-11-10 |
 | UNKNOWN:pairwise70 | ck, subtests, tmp_path, tmp_pa | Manual investigation needed | 2 | 0 | 2026-04-10 |
 | CONFIGURATION:fatiha-pro | Could not parse output as JSON | Inspect numerical witness script to ensure it emits valid JS | 1 | 0 | 2026-05-04 |
+| DEPENDENCY_ROT:aact_kit | aact_kit | Check if aact_kit is installed: pip install aact_kit | 1 | 0 | 2026-11-19 |
 | DEPENDENCY_ROT:browser_runtime | browser_runtime | Check if browser_runtime is installed: pip install browser_r | 1 | 0 | 2026-05-04 |
 | DEPENDENCY_ROT:cardioorac | mal_cdf, load_data)
 ImportErro | Check if shared is installed: pip install shared | 1 | 0 | 2026-04-13 |
@@ -87,7 +88,7 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | TIMEOUT:dta70-4451 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
 | TIMEOUT:dta70-4b17 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
 | TIMEOUT:e156-7d864 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-10 |
-| TIMEOUT:e156-7d864 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-18 |
+| TIMEOUT:e156-7d864 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-19 |
 | TIMEOUT:esc-acs-li | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:evidence-i | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:evidencefo | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
@@ -110,6 +111,7 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | TIMEOUT:llm-meta-a | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:meta-ecosy | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-10 |
 | TIMEOUT:metaaudit- | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
+| TIMEOUT:metaaudit- | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-19 |
 | TIMEOUT:metaoverfi | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
 | TIMEOUT:metasprint | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-09 |
 | TIMEOUT:mlmresearc | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
@@ -134,7 +136,13 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | TIMEOUT:ubcma-4230 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
 | TIMEOUT:user-ecc0a | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-17 |
 | UNKNOWN:denominato | py:src.dclnma.witnesses.base: | Manual investigation needed | 1 | 1 | 2026-04-25 |
-| UNKNOWN:fatiha-39f | Error in loadNamespace(x) : th | Manual investigation needed | 1 | 0 | 2026-11-10 |
 | UNKNOWN:hta-eviden | no tests ran in 2.35s | Manual investigation needed | 1 | 0 | 2026-04-09 |
-| UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 1 | 0 | 2026-11-18 |
-| UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 1 | 0 | 2026-11-18 |
+| UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 1 | 1 | 2026-11-18 |
+| UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 1 | 1 | 2026-11-18 |
+| UNKNOWN:pairwise70 | ============================= | Manual investigation needed | 1 | 0 | 2026-11-19 |
+
+## Anti-Recipes (never worked — do NOT retry)
+
+| Recipe | Pattern | Seen | Resolved | Last Seen |
+|--------|---------|------|----------|-----------|
+| DEPENDENCY_ROT:contrast_order | contrast_order | 5 | 0 | 2026-11-19 |

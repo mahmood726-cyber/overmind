@@ -1,15 +1,15 @@
 # PredictionGap
 
-**Last verified:** 2026-11-19 03:46 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** 55e5e09d15dbbe03 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 7df2cf5bf62781a8 | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 5.7s | ......................                                                   [100%]
+| test_suite | PASS | 5.9s | ......................                                                   [100%]
  |
-| smoke | PASS | 22.8s | 8 modules imported OK |
+| smoke | PASS | 17.7s | 8 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -32,3 +32,4 @@
 | 2026-11-17 | CERTIFIED | 2/4 | 22.3s | ec03e4990e86e6a8 |
 | 2026-11-18 | CERTIFIED | 2/4 | 28.8s | 54d804e35d4303a8 |
 | 2026-11-19 | CERTIFIED | 2/4 | 28.5s | 55e5e09d15dbbe03 |
+| 2026-11-21 | CERTIFIED | 2/4 | 23.6s | 7df2cf5bf62781a8 |

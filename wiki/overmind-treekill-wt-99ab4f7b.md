@@ -1,15 +1,15 @@
 # overmind-treekill-wt
 
-**Last verified:** 2026-11-19 03:46 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** 6ddf727c387aea5f | **Risk:** high | **Math:** 13
+**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** 6a885f577e4520ea | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 12.2s | .....                                                                    [100%]
+| test_suite | PASS | 12.8s | .....                                                                    [100%]
  |
-| smoke | PASS | 7.0s | 40 modules imported OK |
+| smoke | PASS | 9.3s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -35,3 +35,4 @@
 | 2026-11-17 | UNVERIFIED | 2/6 | 12.9s | 8b8636702add3599 |
 | 2026-11-18 | UNVERIFIED | 2/6 | 29.2s | 7ba6ea2dfad8325e |
 | 2026-11-19 | UNVERIFIED | 2/6 | 19.2s | 6ddf727c387aea5f |
+| 2026-11-21 | UNVERIFIED | 2/6 | 22.1s | 6a885f577e4520ea |

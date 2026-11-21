@@ -1,16 +1,16 @@
 # NICECardiology
 
-**Last verified:** 2026-11-19 03:46 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** b0b1d95f99eb6294 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** a6c5f79eca107a1c | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.3s | ...........                                                              [100%]
+| test_suite | PASS | 1.7s | ...........                                                              [100%]
  |
-| smoke | PASS | 1.4s | 9 modules imported OK |
-| semgrep | SKIP | 0.0s | skipped |
+| smoke | PASS | 2.1s | 9 modules imported OK |
+| semgrep | SKIP | 0.1s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
 ## Project
@@ -32,3 +32,4 @@
 | 2026-11-17 | CERTIFIED | 2/4 | 3.0s | 4ad542231381dc48 |
 | 2026-11-18 | CERTIFIED | 2/4 | 3.8s | 9b83ec31f42d83a4 |
 | 2026-11-19 | CERTIFIED | 2/4 | 3.7s | b0b1d95f99eb6294 |
+| 2026-11-21 | CERTIFIED | 2/4 | 3.9s | a6c5f79eca107a1c |

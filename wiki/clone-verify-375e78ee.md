@@ -1,14 +1,14 @@
 # clone-verify
 
-**Last verified:** 2026-11-12 03:25 UTC | **Verdict:** FAIL (Single witness: smoke FAIL)
-**Bundle hash:** ed179f4e1599409b | **Risk:** high | **Math:** 17
+**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** FAIL (Single witness: smoke FAIL)
+**Bundle hash:** e5ab7196cb85bc00 | **Risk:** high | **Math:** 17
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | SKIP | 2.0s | skipped |
-| smoke | FAIL | 24.5s | py:C09.grma.cross_validate: odule> |
+| test_suite | SKIP | 2.4s | skipped |
+| smoke | FAIL | 41.7s | py:C09.grma.cross_validate: odule> |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -28,6 +28,7 @@
 | 2026-11-09 | FAIL | 1/6 | 24.4s | 8875ead48ca7dd73 |
 | 2026-11-10 | FAIL | 1/6 | 33.7s | 21043b9132750dcb |
 | 2026-11-12 | FAIL | 1/6 | 26.5s | ed179f4e1599409b |
+| 2026-11-21 | FAIL | 1/6 | 44.1s | e5ab7196cb85bc00 |
 
 ## Notes
 
