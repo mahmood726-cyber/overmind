@@ -1,15 +1,15 @@
 # mh-sign
 
-**Last verified:** 2026-11-15 04:19 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 636f3cfe1f3dfbd2 | **Risk:** high | **Math:** 7
+**Last verified:** 2026-11-22 06:45 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** d3435966ada86604 | **Risk:** high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 3.9s | ....................                                                     [100%]
+| test_suite | PASS | 30.9s | ....................                                                     [100%]
  |
-| smoke | FAIL | 25.0s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
+| smoke | FAIL | 95.1s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -29,6 +29,7 @@
 | 2026-11-12 | REJECT | 2/4 | 25.1s | cf6ba9e895b29784 |
 | 2026-11-14 | REJECT | 2/4 | 27.4s | 008b9c4fa432829b |
 | 2026-11-15 | REJECT | 2/4 | 28.9s | 636f3cfe1f3dfbd2 |
+| 2026-11-22 | REJECT | 2/4 | 126.0s | d3435966ada86604 |
 
 ## Notes
 

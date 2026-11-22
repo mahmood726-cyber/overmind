@@ -1,19 +1,18 @@
 # overmind-hardening-wt
 
-**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** 5404f6e0858856d1 | **Risk:** high | **Math:** 13
+**Last verified:** 2026-11-22 06:45 UTC | **Verdict:** FAIL (All witnesses FAIL: test_suite, smoke)
+**Bundle hash:** 28c177a592cb0132 | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 12.9s | .....                                                                    [100%]
- |
-| smoke | PASS | 9.7s | 40 modules imported OK |
-| semgrep | SKIP | 0.0s | skipped |
-| pip_audit | SKIP | 0.0s | skipped |
+| test_suite | FAIL | 126.5s | Timed out after 120s |
+| smoke | FAIL | 566.7s | py:evals.common: import timed out |
+| semgrep | SKIP | 1.6s | skipped |
+| pip_audit | SKIP | 0.4s | skipped |
 | numerical | SKIP | 0.0s | skipped |
-| numerical_continuity | SKIP | 0.0s | skipped |
+| numerical_continuity | SKIP | 1.2s | skipped |
 
 ## Project
 
@@ -26,7 +25,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-09 | UNVERIFIED | 2/6 | 17.9s | c219d0cdee8aa13f |
 | 2026-11-10 | UNVERIFIED | 2/6 | 21.3s | 75da246916254f36 |
 | 2026-11-12 | UNVERIFIED | 2/6 | 18.7s | 1d9bb87b7b0c1b72 |
 | 2026-11-14 | UNVERIFIED | 2/6 | 16.7s | 59e5b03a21529f87 |
@@ -36,3 +34,16 @@
 | 2026-11-18 | UNVERIFIED | 2/6 | 28.9s | 7f0f7d32413b941b |
 | 2026-11-19 | UNVERIFIED | 2/6 | 17.6s | bfdf8ea2a5a4e170 |
 | 2026-11-21 | UNVERIFIED | 2/6 | 22.7s | 5404f6e0858856d1 |
+| 2026-11-22 | FAIL | 2/6 | 696.2s | 28c177a592cb0132 |
+
+## Notes
+
+All witnesses FAIL: test_suite, smoke
+
+**test_suite:** Timed out after 120s
+
+**smoke:** py:evals.common: import timed out
+py:evals.contract_impact: import timed out
+py:evals.memory_recall: import timed out
+py:evals.memory_retraction: import timed out
+py:evals.quorum_decorrelation: import

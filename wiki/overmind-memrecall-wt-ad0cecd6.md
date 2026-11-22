@@ -1,19 +1,18 @@
 # overmind-memrecall-wt
 
-**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** 034f871d4e6f2f91 | **Risk:** high | **Math:** 13
+**Last verified:** 2026-11-22 06:45 UTC | **Verdict:** FAIL (All witnesses FAIL: test_suite, smoke)
+**Bundle hash:** 28bf2ff2790c7c49 | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 11.9s | .....                                                                    [100%]
- |
-| smoke | PASS | 23.4s | 40 modules imported OK |
-| semgrep | SKIP | 0.0s | skipped |
+| test_suite | FAIL | 123.7s | Timed out after 120s |
+| smoke | FAIL | 625.6s | py:evals: import timed out |
+| semgrep | SKIP | 5.2s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
-| numerical_continuity | SKIP | 0.0s | skipped |
+| numerical_continuity | SKIP | 0.1s | skipped |
 
 ## Project
 
@@ -26,7 +25,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-09 | UNVERIFIED | 2/6 | 23.9s | c43c9097c45e6196 |
 | 2026-11-10 | UNVERIFIED | 2/6 | 24.4s | 2aebe5f49d7bbac0 |
 | 2026-11-12 | UNVERIFIED | 2/6 | 23.9s | d2582e4e5a22a77c |
 | 2026-11-14 | UNVERIFIED | 2/6 | 24.5s | a699c9eead87e0ac |
@@ -36,3 +34,16 @@
 | 2026-11-18 | UNVERIFIED | 2/6 | 37.5s | 0494b14ae646cc95 |
 | 2026-11-19 | UNVERIFIED | 2/6 | 29.9s | 41489e5d9a14faee |
 | 2026-11-21 | UNVERIFIED | 2/6 | 35.3s | 034f871d4e6f2f91 |
+| 2026-11-22 | FAIL | 2/6 | 754.6s | 28bf2ff2790c7c49 |
+
+## Notes
+
+All witnesses FAIL: test_suite, smoke
+
+**test_suite:** Timed out after 120s
+
+**smoke:** py:evals: import timed out
+py:evals.cluster_delta_skip: import timed out
+py:evals.cluster_dispatch: import timed out
+py:evals.engine_routing: import timed out
+py:evals.judge_cot_goldenset: import time

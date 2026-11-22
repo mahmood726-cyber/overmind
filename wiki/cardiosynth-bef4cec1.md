@@ -1,16 +1,15 @@
 # cardiosynth
 
-**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 395c4d74dda7a20e | **Risk:** high | **Math:** 13
+**Last verified:** 2026-11-22 06:45 UTC | **Verdict:** FAIL (Single witness: test_suite FAIL)
+**Bundle hash:** 5ade81e734f0eb13 | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.9s | ...........                                                              [100%]
- |
+| test_suite | FAIL | 126.8s | Timed out after 120s |
 | smoke | SKIP | 0.0s | skipped |
-| semgrep | SKIP | 0.0s | skipped |
+| semgrep | SKIP | 2.4s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
 | numerical_continuity | SKIP | 0.0s | skipped |
@@ -26,7 +25,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-09 | PASS | 1/6 | 1.6s | de84973acecead26 |
 | 2026-11-10 | PASS | 1/6 | 2.0s | 8c0fd3456f663508 |
 | 2026-11-12 | PASS | 1/6 | 1.9s | 6f390a4525ef6f82 |
 | 2026-11-14 | PASS | 1/6 | 1.9s | 7dcb0ce260ff5141 |
@@ -36,3 +34,10 @@
 | 2026-11-18 | PASS | 1/6 | 2.2s | 4396485c55c841b2 |
 | 2026-11-19 | PASS | 1/6 | 2.4s | b5927baa622977e9 |
 | 2026-11-21 | PASS | 1/6 | 1.9s | 395c4d74dda7a20e |
+| 2026-11-22 | FAIL | 1/6 | 129.2s | 5ade81e734f0eb13 |
+
+## Notes
+
+Single witness: test_suite FAIL
+
+**test_suite:** Timed out after 120s

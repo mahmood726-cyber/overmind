@@ -1,15 +1,14 @@
 # PrognosticMeta
 
-**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** 3a70eb6123d65c97 | **Risk:** high | **Math:** 20
+**Last verified:** 2026-11-22 06:45 UTC | **Verdict:** FAIL (All witnesses FAIL: test_suite, smoke)
+**Bundle hash:** 7c7084a1cabb9e5c | **Risk:** high | **Math:** 20
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.0s | .                                                                        [100%]
- |
-| smoke | PASS | 4.6s | 17 modules imported OK |
+| test_suite | FAIL | 122.3s | Timed out after 120s |
+| smoke | FAIL | 309.0s | js:js/advanced-methods.js: import timed out |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -26,7 +25,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-09 | UNVERIFIED | 2/6 | 4.0s | 3dbb0c93c93eec36 |
 | 2026-11-10 | UNVERIFIED | 2/6 | 4.8s | cbc72dd6a50af252 |
 | 2026-11-12 | UNVERIFIED | 2/6 | 3.6s | 112fd12b1279b21e |
 | 2026-11-14 | UNVERIFIED | 2/6 | 3.6s | 657e62c99a32caaf |
@@ -36,3 +34,17 @@
 | 2026-11-18 | UNVERIFIED | 2/6 | 43.9s | f1ab99fead3d6d3d |
 | 2026-11-19 | UNVERIFIED | 2/6 | 4.1s | 5ff6fd079421e5c0 |
 | 2026-11-21 | UNVERIFIED | 2/6 | 6.6s | 3a70eb6123d65c97 |
+| 2026-11-22 | FAIL | 2/6 | 431.3s | 7c7084a1cabb9e5c |
+
+## Notes
+
+All witnesses FAIL: test_suite, smoke
+
+**test_suite:** Timed out after 120s
+
+**smoke:** js:js/advanced-methods.js: import timed out
+js:js/advanced-viz.js: import timed out
+js:js/app.js: import timed out
+js:js/async-analysis.js: import timed out
+js:js/bayesian.js: import timed out
+js:js/c
