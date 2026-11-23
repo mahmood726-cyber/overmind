@@ -7,7 +7,7 @@ Automatically discovered fix recipes from nightly verification outcomes.
 | Recipe | Pattern | Fix | Seen | Resolved | Confidence | Last Seen |
 |--------|---------|-----|------|----------|------------|-----------|
 | UNKNOWN:finrenone- | s\user\AppData\Local\Programs\ | Manual investigation needed | 6 | 1 | 17% | 2026-05-17 |
-| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 47 | 5 | 11% | 2026-11-21 |
+| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 59 | 5 | 11% | 2026-11-22 |
 
 ## Candidates (unproven)
 
@@ -40,6 +40,7 @@ SyntaxErro | Fix the syntax error in the reported file | 2 | 0 | 2026-04-13 |
 ImportErro | Check if shared is installed: pip install shared | 1 | 0 | 2026-04-13 |
 | DEPENDENCY_ROT:clone-veri | DS, SOFTNESS_SCORES
 ImportErro | Check if grey_meta_v8 is installed: pip install grey_meta_v8 | 1 | 0 | 2026-11-21 |
+| DEPENDENCY_ROT:contrast_order | contrast_order | Check if contrast_order is installed: pip install contrast_o | 1 | 0 | 2026-11-22 |
 | DEPENDENCY_ROT:ctgov_config | ctgov_config | Check if ctgov_config is installed: pip install ctgov_config | 1 | 0 | 2026-11-21 |
 | DEPENDENCY_ROT:denominato | py:src.dclnma.witnesses.base: | Break circular import by moving WitnessContext to a separate | 1 | 0 | 2026-04-20 |
 | DEPENDENCY_ROT:io | io.loaders | Check if io.loaders is installed: pip install io.loaders | 1 | 0 | 2026-04-28 |
@@ -92,7 +93,6 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | TIMEOUT:dta70-4451 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
 | TIMEOUT:dta70-4b17 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
 | TIMEOUT:e156-7d864 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-10 |
-| TIMEOUT:e156-7d864 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-21 |
 | TIMEOUT:esc-acs-li | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:evidence-i | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:evidencefo | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
@@ -143,9 +143,3 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 1 | 1 | 2026-11-18 |
 | UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 1 | 1 | 2026-11-18 |
 | UNKNOWN:tower-f2cd | py:addons.dagster.definitions: | Manual investigation needed | 1 | 0 | 2026-11-21 |
-
-## Anti-Recipes (never worked — do NOT retry)
-
-| Recipe | Pattern | Seen | Resolved | Last Seen |
-|--------|---------|------|----------|-----------|
-| UNKNOWN:overmind-b | py:mkpayload:             outp | 3 | 0 | 2026-11-21 |

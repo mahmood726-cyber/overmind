@@ -1,38 +1,37 @@
 # Overmind Wiki Index
 
-**Last compiled:** 2026-11-22 06:45 UTC | **Projects:** 32 | **Certified:** 6 | **Rejected:** 1 | **Failed:** 12
+**Last compiled:** 2026-11-23 03:28 UTC | **Projects:** 31 | **Certified:** 6 | **Rejected:** 2 | **Failed:** 0
 
 | Project | Verdict | Risk | Math | Last Verified |
 |---------|---------|------|------|---------------|
-| [mh-sign](mh-sign-5d62fdfc.md) | REJECT | high | 7 | 2026-11-22 |
-| [int](int-8037cb84.md) | FAIL | high | 20 | 2026-11-22 |
-| [PrognosticMeta](prognosticmeta-127ff3ec.md) | FAIL | high | 20 | 2026-11-22 |
-| [allmeta-est-v3](allmeta-est-v3-19042f62.md) | FAIL | high | 15 | 2026-11-22 |
-| [786-MIII-Meta-analysis](786-miii-meta-analysis-ad0bc1ed.md) | FAIL | high | 13 | 2026-11-22 |
-| [cardiosynth](cardiosynth-bef4cec1.md) | FAIL | high | 13 | 2026-11-22 |
-| [overmind-hardening-wt](overmind-hardening-wt-4378c835.md) | FAIL | high | 13 | 2026-11-22 |
-| [overmind-memrecall-wt](overmind-memrecall-wt-ad0cecd6.md) | FAIL | high | 13 | 2026-11-22 |
-| [overmind-quorum-wt](overmind-quorum-wt-1b3ee746.md) | FAIL | high | 13 | 2026-11-22 |
-| [overmind-treekill-wt](overmind-treekill-wt-99ab4f7b.md) | FAIL | high | 13 | 2026-11-22 |
-| [_premerge-verify](premerge-verify-cb29e8cf.md) | FAIL | high | 13 | 2026-11-22 |
-| [e156-student-starter](e156-student-starter-d29c5dcf.md) | FAIL | high | 8 | 2026-11-22 |
-| [Sentinel](sentinel-cf4b8139.md) | FAIL | high | 3 | 2026-11-22 |
-| [MissionCritical](missioncritical-5be9d62a.md) | CERTIFIED | high | 8 | 2026-11-22 |
-| [Living metas](living-metas-76ece8ee.md) | CERTIFIED | high | 7 | 2026-11-22 |
-| [retraction-gravity](retraction-gravity-8dbac119.md) | CERTIFIED | medium_high | 6 | 2026-11-22 |
-| [NICECardiology](nicecardiology-d5f6dea6.md) | CERTIFIED | medium_high | 4 | 2026-11-22 |
-| [PredictionGap](predictiongap-141d2b96.md) | CERTIFIED | medium_high | 4 | 2026-11-22 |
-| [trial-transportability-atlas](trial-transportability-atlas-4d4a7abc.md) | CERTIFIED | medium_high | 4 | 2026-11-22 |
-| [RMSTmeta](rmstmeta-0909ab30.md) | PASS | high | 12 | 2026-11-22 |
-| [NMABayesianalltypes-](nmabayesianalltypes-e0fc1121.md) | PASS | high | 11 | 2026-11-22 |
-| [Metadta](metadta-1eb29dcd.md) | PASS | high | 7 | 2026-11-22 |
-| [e156-ecosystem-starter](e156-ecosystem-starter-7cd2fd0e.md) | PASS | medium_high | 8 | 2026-11-22 |
-| [786-NMA](786-nma-c15f578c.md) | PASS | medium_high | 7 | 2026-11-22 |
-| [LivingNMA](livingnma-7dfc0397.md) | PASS | medium_high | 7 | 2026-11-22 |
-| [NMAfreq](nmafreq-fd2aa088.md) | PASS | medium_high | 7 | 2026-11-22 |
-| [786-MIII-Mean-single-group](786-miii-mean-single-group-7b0b0eba.md) | PASS | medium_high | 6 | 2026-11-22 |
-| [MendelianMR](mendelianmr-e971a761.md) | PASS | medium_high | 6 | 2026-11-22 |
-| [SafetyMA](safetyma-4d2d8752.md) | PASS | medium_high | 6 | 2026-11-22 |
-| [KMextract](kmextract-4bb74c7f.md) | PASS | medium_high | 5 | 2026-11-22 |
-| [PredModelMA](predmodelma-7b4893aa.md) | PASS | medium_high | 5 | 2026-11-22 |
-| [Bayesian-LLM](bayesian-llm-166549da.md) | PASS | medium_high | 4 | 2026-11-22 |
+| [int](int-8037cb84.md) | REJECT | high | 20 | 2026-11-23 |
+| [trial-transportability-atlas](trial-transportability-atlas-4d4a7abc.md) | REJECT | medium_high | 4 | 2026-11-23 |
+| [MissionCritical](missioncritical-5be9d62a.md) | CERTIFIED | high | 8 | 2026-11-23 |
+| [Living metas](living-metas-76ece8ee.md) | CERTIFIED | high | 7 | 2026-11-23 |
+| [Sentinel](sentinel-cf4b8139.md) | CERTIFIED | high | 3 | 2026-11-23 |
+| [retraction-gravity](retraction-gravity-8dbac119.md) | CERTIFIED | medium_high | 6 | 2026-11-23 |
+| [NICECardiology](nicecardiology-d5f6dea6.md) | CERTIFIED | medium_high | 4 | 2026-11-23 |
+| [PredictionGap](predictiongap-141d2b96.md) | CERTIFIED | medium_high | 4 | 2026-11-23 |
+| [786-MIII-Meta-analysis](786-miii-meta-analysis-ad0bc1ed.md) | PASS | high | 13 | 2026-11-23 |
+| [cardiosynth](cardiosynth-bef4cec1.md) | PASS | high | 13 | 2026-11-23 |
+| [RMSTmeta](rmstmeta-0909ab30.md) | PASS | high | 12 | 2026-11-23 |
+| [NMABayesianalltypes-](nmabayesianalltypes-e0fc1121.md) | PASS | high | 11 | 2026-11-23 |
+| [e156-student-starter](e156-student-starter-d29c5dcf.md) | PASS | high | 8 | 2026-11-23 |
+| [Metadta](metadta-1eb29dcd.md) | PASS | high | 7 | 2026-11-23 |
+| [e156-ecosystem-starter](e156-ecosystem-starter-7cd2fd0e.md) | PASS | medium_high | 8 | 2026-11-23 |
+| [786-NMA](786-nma-c15f578c.md) | PASS | medium_high | 7 | 2026-11-23 |
+| [LivingNMA](livingnma-7dfc0397.md) | PASS | medium_high | 7 | 2026-11-23 |
+| [NMAfreq](nmafreq-fd2aa088.md) | PASS | medium_high | 7 | 2026-11-23 |
+| [786-MIII-Mean-single-group](786-miii-mean-single-group-7b0b0eba.md) | PASS | medium_high | 6 | 2026-11-23 |
+| [MendelianMR](mendelianmr-e971a761.md) | PASS | medium_high | 6 | 2026-11-23 |
+| [SafetyMA](safetyma-4d2d8752.md) | PASS | medium_high | 6 | 2026-11-23 |
+| [KMextract](kmextract-4bb74c7f.md) | PASS | medium_high | 5 | 2026-11-23 |
+| [PredModelMA](predmodelma-7b4893aa.md) | PASS | medium_high | 5 | 2026-11-23 |
+| [Bayesian-LLM](bayesian-llm-166549da.md) | PASS | medium_high | 4 | 2026-11-23 |
+| [PrognosticMeta](prognosticmeta-127ff3ec.md) | UNVERIFIED | high | 20 | 2026-11-23 |
+| [allmeta-est-v3](allmeta-est-v3-19042f62.md) | UNVERIFIED | high | 15 | 2026-11-23 |
+| [overmind-hardening-wt](overmind-hardening-wt-4378c835.md) | UNVERIFIED | high | 13 | 2026-11-23 |
+| [overmind-memrecall-wt](overmind-memrecall-wt-ad0cecd6.md) | UNVERIFIED | high | 13 | 2026-11-23 |
+| [overmind-quorum-wt](overmind-quorum-wt-1b3ee746.md) | UNVERIFIED | high | 13 | 2026-11-23 |
+| [overmind-treekill-wt](overmind-treekill-wt-99ab4f7b.md) | UNVERIFIED | high | 13 | 2026-11-23 |
+| [_premerge-verify](premerge-verify-cb29e8cf.md) | UNVERIFIED | high | 13 | 2026-11-23 |

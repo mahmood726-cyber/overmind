@@ -1,5 +1,25 @@
 # Overmind Wiki Changelog
 
+## 2026-11-23
+
+**Verified:** 31 | **Certified:** 6 | **Rejected:** 2 | **Failed:** 0
+
+### Changes from last night
+- int: FAIL -> REJECT
+- PrognosticMeta: FAIL -> UNVERIFIED
+- allmeta-est-v3: FAIL -> UNVERIFIED
+- 786-MIII-Meta-analysis: FAIL -> PASS
+- cardiosynth: FAIL -> PASS
+- overmind-hardening-wt: FAIL -> UNVERIFIED
+- overmind-memrecall-wt: FAIL -> UNVERIFIED
+- overmind-quorum-wt: FAIL -> UNVERIFIED
+- overmind-treekill-wt: FAIL -> UNVERIFIED
+- _premerge-verify: FAIL -> UNVERIFIED
+- e156-student-starter: FAIL -> PASS
+- Sentinel: FAIL -> CERTIFIED
+- trial-transportability-atlas: CERTIFIED -> REJECT
+
+
 ## 2026-11-22
 
 **Verified:** 32 | **Certified:** 6 | **Rejected:** 1 | **Failed:** 12
@@ -362,12 +382,4 @@
 
 ### Changes from last night
 - Finrenone: REJECT -> UNVERIFIED
-
-
-## 2026-05-05
-
-**Verified:** 1 | **Certified:** 1 | **Rejected:** 0 | **Failed:** 0
-
-### Changes from last night
-- BayesianMA: UNVERIFIED -> CERTIFIED
 

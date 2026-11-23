@@ -1,13 +1,13 @@
 # 786-MIII-Mean-single-group
 
-**Last verified:** 2026-11-22 06:45 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 9b958a4828ef9bc9 | **Risk:** medium_high | **Math:** 6
+**Last verified:** 2026-11-23 03:28 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 919c6ca76be1e3d5 | **Risk:** medium_high | **Math:** 6
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 8.5s | ..                                                                       [100%]
+| test_suite | PASS | 7.4s | ..                                                                       [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-10 | PASS | 1/4 | 2.6s | 7e41debc200a42fe |
 | 2026-11-12 | PASS | 1/4 | 1.7s | 71cf3d119d1ad23c |
 | 2026-11-14 | PASS | 1/4 | 2.0s | da211d112a8f0f12 |
 | 2026-11-15 | PASS | 1/4 | 2.4s | 7d1736fbed78459c |
@@ -34,3 +33,4 @@
 | 2026-11-19 | PASS | 1/4 | 2.4s | 952cb9ab5c880132 |
 | 2026-11-21 | PASS | 1/4 | 1.7s | df8bc9430f6720c0 |
 | 2026-11-22 | PASS | 1/4 | 8.5s | 9b958a4828ef9bc9 |
+| 2026-11-23 | PASS | 1/4 | 7.4s | 919c6ca76be1e3d5 |
