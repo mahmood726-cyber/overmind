@@ -1,16 +1,16 @@
 # trial-transportability-atlas
 
-**Last verified:** 2026-11-23 03:28 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 50a260f35337ea83 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-11-24 03:15 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** f5749454c32cbfb1 | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 16.0s | .......                                                                  [100%]
+| test_suite | PASS | 4.5s | .......                                                                  [100%]
  |
-| smoke | FAIL | 200.6s | py:src.trial_transportability_atlas.effect_derivation: import timed out |
-| semgrep | SKIP | 0.1s | skipped |
+| smoke | PASS | 85.5s | 40 modules imported OK |
+| semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
 ## Project
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-12 | CERTIFIED | 2/4 | 51.6s | 64ca5c359afc94f5 |
 | 2026-11-14 | CERTIFIED | 2/4 | 47.1s | 5c3e4f71a6c0288b |
 | 2026-11-15 | CERTIFIED | 2/4 | 54.7s | 65780b1157433e05 |
 | 2026-11-16 | CERTIFIED | 2/4 | 54.9s | 57eccb5106489ef7 |
@@ -34,10 +33,4 @@
 | 2026-11-21 | CERTIFIED | 2/4 | 67.4s | 8bd01d2bbe0da79a |
 | 2026-11-22 | CERTIFIED | 2/4 | 126.2s | 584caa814179c586 |
 | 2026-11-23 | REJECT | 2/4 | 216.7s | 50a260f35337ea83 |
-
-## Notes
-
-Witnesses disagree: test_suite PASS vs smoke FAIL
-
-**smoke:** py:src.trial_transportability_atlas.effect_derivation: import timed out
-py:src.trial_transportability_atlas.effect_normalization: import timed out
+| 2026-11-24 | CERTIFIED | 2/4 | 90.1s | f5749454c32cbfb1 |

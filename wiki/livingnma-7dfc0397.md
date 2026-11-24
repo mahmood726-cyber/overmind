@@ -1,13 +1,13 @@
 # LivingNMA
 
-**Last verified:** 2026-11-23 03:28 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 57a981feb91cf91f | **Risk:** medium_high | **Math:** 7
+**Last verified:** 2026-11-24 03:15 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 5761824c48126bce | **Risk:** medium_high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.3s | ...                                                                      [100%]
+| test_suite | PASS | 1.9s | ...                                                                      [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-12 | PASS | 1/4 | 1.7s | 54826e300150e0c6 |
 | 2026-11-14 | PASS | 1/4 | 1.9s | 242e223dbbe78daa |
 | 2026-11-15 | PASS | 1/4 | 2.1s | 269db36572180fdc |
 | 2026-11-16 | PASS | 1/4 | 1.9s | fea607585d10e16a |
@@ -34,3 +33,4 @@
 | 2026-11-21 | PASS | 1/4 | 2.4s | c99b4506023504e3 |
 | 2026-11-22 | PASS | 1/4 | 2.8s | c055a1a854f5c10a |
 | 2026-11-23 | PASS | 1/4 | 2.3s | 57a981feb91cf91f |
+| 2026-11-24 | PASS | 1/4 | 1.9s | 5761824c48126bce |
