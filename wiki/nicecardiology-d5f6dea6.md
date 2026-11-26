@@ -1,15 +1,15 @@
 # NICECardiology
 
-**Last verified:** 2026-11-24 03:15 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** c991266d6ff25102 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-11-26 03:12 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 4ddd6c1c9d1d1641 | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.6s | ...........                                                              [100%]
+| test_suite | PASS | 2.7s | ...........                                                              [100%]
  |
-| smoke | PASS | 1.9s | 9 modules imported OK |
+| smoke | PASS | 1.8s | 9 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-14 | CERTIFIED | 2/4 | 2.7s | 0176b35c2c4a2968 |
 | 2026-11-15 | CERTIFIED | 2/4 | 3.9s | 1b671a057f3088a6 |
 | 2026-11-16 | CERTIFIED | 2/4 | 3.0s | 35855a94a9a25487 |
 | 2026-11-17 | CERTIFIED | 2/4 | 3.0s | 4ad542231381dc48 |
@@ -34,3 +33,4 @@
 | 2026-11-22 | CERTIFIED | 2/4 | 18.9s | cad1afe350a9316e |
 | 2026-11-23 | CERTIFIED | 2/4 | 11.6s | 8d686f987b6df7f2 |
 | 2026-11-24 | CERTIFIED | 2/4 | 4.5s | c991266d6ff25102 |
+| 2026-11-26 | CERTIFIED | 2/4 | 4.5s | 4ddd6c1c9d1d1641 |

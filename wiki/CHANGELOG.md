@@ -1,5 +1,10 @@
 # Overmind Wiki Changelog
 
+## 2026-11-26
+
+**Verified:** 30 | **Certified:** 7 | **Rejected:** 0 | **Failed:** 0
+
+
 ## 2026-11-24
 
 **Verified:** 31 | **Certified:** 7 | **Rejected:** 0 | **Failed:** 0
@@ -375,12 +380,4 @@
 
 ### Changes from last night
 - Finrenone: CERTIFIED -> REJECT
-
-
-## 2026-05-05
-
-**Verified:** 1 | **Certified:** 1 | **Rejected:** 0 | **Failed:** 0
-
-### Changes from last night
-- Finrenone: UNVERIFIED -> CERTIFIED
 

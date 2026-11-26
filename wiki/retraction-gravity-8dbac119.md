@@ -1,15 +1,15 @@
 # retraction-gravity
 
-**Last verified:** 2026-11-24 03:15 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** b834ceea8941eec1 | **Risk:** medium_high | **Math:** 6
+**Last verified:** 2026-11-26 03:12 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 20d986810a50c7e7 | **Risk:** medium_high | **Math:** 6
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.6s | .                                                                        [100%]
+| test_suite | PASS | 2.5s | .                                                                        [100%]
  |
-| smoke | PASS | 1.9s | 3 modules imported OK |
+| smoke | PASS | 5.3s | 3 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-14 | CERTIFIED | 2/4 | 2.4s | 61ef86b6912d08a5 |
 | 2026-11-15 | CERTIFIED | 2/4 | 3.2s | 51577d19cf53b2f4 |
 | 2026-11-16 | CERTIFIED | 2/4 | 2.7s | de7ed36f041edd88 |
 | 2026-11-17 | CERTIFIED | 2/4 | 2.3s | cbb81864a53a4820 |
@@ -34,3 +33,4 @@
 | 2026-11-22 | CERTIFIED | 2/4 | 11.0s | 3cc353ffe456bd68 |
 | 2026-11-23 | CERTIFIED | 2/4 | 3.7s | 24971446a21b9606 |
 | 2026-11-24 | CERTIFIED | 2/4 | 4.4s | b834ceea8941eec1 |
+| 2026-11-26 | CERTIFIED | 2/4 | 7.8s | 20d986810a50c7e7 |

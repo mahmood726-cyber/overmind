@@ -1,16 +1,16 @@
 # MendelianMR
 
-**Last verified:** 2026-11-24 03:15 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 8f2b3cd92149a4bf | **Risk:** medium_high | **Math:** 6
+**Last verified:** 2026-11-26 03:12 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 3a37eb5633214978 | **Risk:** medium_high | **Math:** 6
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.8s | ...                                                                      [100%]
+| test_suite | PASS | 1.6s | ...                                                                      [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
-| semgrep | SKIP | 0.1s | skipped |
+| semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
 ## Project
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-14 | PASS | 1/4 | 1.8s | 41630964e34ce00a |
 | 2026-11-15 | PASS | 1/4 | 2.0s | 82054ad15dd7d3d8 |
 | 2026-11-16 | PASS | 1/4 | 1.8s | 71d82f4b0f5a95e2 |
 | 2026-11-17 | PASS | 1/4 | 1.9s | 7d18574512cc0c2b |
@@ -34,3 +33,4 @@
 | 2026-11-22 | PASS | 1/4 | 4.2s | 381d0c61f67736f5 |
 | 2026-11-23 | PASS | 1/4 | 3.8s | bf6521a69041dd05 |
 | 2026-11-24 | PASS | 1/4 | 2.9s | 8f2b3cd92149a4bf |
+| 2026-11-26 | PASS | 1/4 | 1.6s | 3a37eb5633214978 |

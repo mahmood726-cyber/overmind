@@ -1,13 +1,13 @@
 # LivingNMA
 
-**Last verified:** 2026-11-24 03:15 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 5761824c48126bce | **Risk:** medium_high | **Math:** 7
+**Last verified:** 2026-11-26 03:12 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 91fd2a05080ebf62 | **Risk:** medium_high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.9s | ...                                                                      [100%]
+| test_suite | PASS | 2.0s | ...                                                                      [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-14 | PASS | 1/4 | 1.9s | 242e223dbbe78daa |
 | 2026-11-15 | PASS | 1/4 | 2.1s | 269db36572180fdc |
 | 2026-11-16 | PASS | 1/4 | 1.9s | fea607585d10e16a |
 | 2026-11-17 | PASS | 1/4 | 1.9s | 3fb10701b830fad7 |
@@ -34,3 +33,4 @@
 | 2026-11-22 | PASS | 1/4 | 2.8s | c055a1a854f5c10a |
 | 2026-11-23 | PASS | 1/4 | 2.3s | 57a981feb91cf91f |
 | 2026-11-24 | PASS | 1/4 | 1.9s | 5761824c48126bce |
+| 2026-11-26 | PASS | 1/4 | 2.0s | 91fd2a05080ebf62 |
