@@ -1,15 +1,15 @@
 # PredictionGap
 
-**Last verified:** 2026-11-26 03:12 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** b21c84f83e765c25 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-11-27 03:26 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 905595d8ac4ffea3 | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 8.6s | ......................                                                   [100%]
+| test_suite | PASS | 6.8s | ......................                                                   [100%]
  |
-| smoke | PASS | 18.4s | 8 modules imported OK |
+| smoke | PASS | 22.0s | 8 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-15 | CERTIFIED | 2/4 | 21.6s | 63b10b48178d79f4 |
 | 2026-11-16 | CERTIFIED | 2/4 | 20.1s | 8aa55b3124e8532b |
 | 2026-11-17 | CERTIFIED | 2/4 | 22.3s | ec03e4990e86e6a8 |
 | 2026-11-18 | CERTIFIED | 2/4 | 28.8s | 54d804e35d4303a8 |
@@ -34,3 +33,4 @@
 | 2026-11-23 | CERTIFIED | 2/4 | 50.3s | e2ce6dfb0f32815a |
 | 2026-11-24 | CERTIFIED | 2/4 | 31.1s | 833bdae257a47f0a |
 | 2026-11-26 | CERTIFIED | 2/4 | 27.0s | b21c84f83e765c25 |
+| 2026-11-27 | CERTIFIED | 2/4 | 28.9s | 905595d8ac4ffea3 |

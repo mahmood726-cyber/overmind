@@ -1,15 +1,15 @@
 # MetaAudit
 
-**Last verified:** 2026-11-19 03:46 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite, smoke PASS vs numerical FAIL)
-**Bundle hash:** d3a236a42fa8e42d | **Risk:** high | **Math:** 10
+**Last verified:** 2026-11-27 03:26 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite, smoke PASS vs numerical FAIL)
+**Bundle hash:** bfc509e256b3fb67 | **Risk:** high | **Math:** 10
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 6.0s | ============================= test session starts =============================
+| test_suite | PASS | 8.4s | ============================= test session starts =============================
  |
-| smoke | PASS | 43.3s | 26 modules imported OK |
+| smoke | PASS | 62.0s | 26 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | FAIL | 0.0s | Failed to start: [WinError 2] The system cannot find the file specified |
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-05-13 | CERTIFIED | 6/6 | 122.1s | b98667b76af9a722 |
 | 2026-05-14 | CERTIFIED | 6/6 | 153.4s | 4baedc6c1116743f |
 | 2026-05-15 | CERTIFIED | 6/6 | 133.8s | 4d732d2c0b4ac216 |
 | 2026-05-16 | CERTIFIED | 6/6 | 116.8s | 2e6a7e9c90a92a06 |
@@ -36,6 +35,7 @@
 | 2026-11-10 | REJECT | 3/6 | 148.6s | c7e3e8d2331a42e9 |
 | 2026-11-12 | REJECT | 3/6 | 46.4s | 5622871149c9f75c |
 | 2026-11-19 | REJECT | 3/6 | 49.4s | d3a236a42fa8e42d |
+| 2026-11-27 | REJECT | 3/6 | 70.4s | bfc509e256b3fb67 |
 
 ## Notes
 

@@ -1,15 +1,15 @@
 # AlBurhan
 
-**Last verified:** 2026-11-19 03:46 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** fb8af81d223c1e98 | **Risk:** high | **Math:** 5
+**Last verified:** 2026-11-27 03:26 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 936ec64b03d81236 | **Risk:** high | **Math:** 5
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 3.8s | ......                                                                   [100%]
+| test_suite | PASS | 4.2s | ......                                                                   [100%]
  |
-| smoke | FAIL | 38.6s | py:alburhan.ingest.aact: port alburhan.ingest.aact |
+| smoke | FAIL | 45.4s | py:alburhan.ingest.aact: port alburhan.ingest.aact |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -28,6 +28,7 @@
 | 2026-11-10 | REJECT | 2/4 | 45.3s | 845a4fd2cf103af7 |
 | 2026-11-12 | REJECT | 2/4 | 32.0s | e59b2220d783dbde |
 | 2026-11-19 | REJECT | 2/4 | 42.5s | fb8af81d223c1e98 |
+| 2026-11-27 | REJECT | 2/4 | 49.6s | 936ec64b03d81236 |
 
 ## Notes
 

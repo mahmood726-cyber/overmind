@@ -1,15 +1,15 @@
 # MissionCritical
 
-**Last verified:** 2026-11-26 03:12 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** eb8d28029b02afc0 | **Risk:** high | **Math:** 8
+**Last verified:** 2026-11-27 03:26 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 5a8da88123a72ff7 | **Risk:** high | **Math:** 8
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 14.9s | ============================= test session starts =============================
+| test_suite | PASS | 17.6s | ============================= test session starts =============================
  |
-| smoke | PASS | 14.1s | 11 modules imported OK |
+| smoke | PASS | 18.2s | 11 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-15 | CERTIFIED | 2/4 | 17.7s | 1b8d937f4a018d16 |
 | 2026-11-16 | CERTIFIED | 2/4 | 15.2s | 6354eb8f2a038c3a |
 | 2026-11-17 | CERTIFIED | 2/4 | 16.2s | 8fe2f0c8ed1f3eea |
 | 2026-11-18 | CERTIFIED | 2/4 | 35.7s | 6b2a48c04605e96a |
@@ -34,3 +33,4 @@
 | 2026-11-23 | CERTIFIED | 2/4 | 38.2s | bda4f2131caffcfb |
 | 2026-11-24 | CERTIFIED | 2/4 | 21.2s | 29f42b7f6bf6b0c9 |
 | 2026-11-26 | CERTIFIED | 2/4 | 29.0s | eb8d28029b02afc0 |
+| 2026-11-27 | CERTIFIED | 2/4 | 35.8s | 5a8da88123a72ff7 |

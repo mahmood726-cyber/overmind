@@ -1,5 +1,10 @@
 # Overmind Wiki Changelog
 
+## 2026-11-27
+
+**Verified:** 37 | **Certified:** 7 | **Rejected:** 5 | **Failed:** 2
+
+
 ## 2026-11-26
 
 **Verified:** 30 | **Certified:** 7 | **Rejected:** 0 | **Failed:** 0
@@ -372,12 +377,4 @@
 
 ### New projects verified
 - superapp
-
-
-## 2026-05-05
-
-**Verified:** 3 | **Certified:** 0 | **Rejected:** 1 | **Failed:** 2
-
-### Changes from last night
-- Finrenone: CERTIFIED -> REJECT
 

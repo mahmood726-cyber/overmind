@@ -1,15 +1,15 @@
 # captain2
 
-**Last verified:** 2026-11-19 03:46 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 5acd50ff1cba9576 | **Risk:** high | **Math:** 7
+**Last verified:** 2026-11-27 03:26 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 4b16c136d254d9c3 | **Risk:** high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 4.1s | ....................                                                     [100%]
+| test_suite | PASS | 6.4s | ....................                                                     [100%]
  |
-| smoke | FAIL | 25.5s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
+| smoke | FAIL | 50.4s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -28,6 +28,7 @@
 | 2026-11-10 | REJECT | 2/4 | 35.5s | 5460f6d8bb848917 |
 | 2026-11-12 | REJECT | 2/4 | 25.5s | ee54d70a71f78e2c |
 | 2026-11-19 | REJECT | 2/4 | 29.7s | 5acd50ff1cba9576 |
+| 2026-11-27 | REJECT | 2/4 | 56.9s | 4b16c136d254d9c3 |
 
 ## Notes
 
