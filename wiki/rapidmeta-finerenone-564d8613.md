@@ -1,14 +1,14 @@
 # rapidmeta-finerenone
 
-**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** FAIL (Single witness: smoke FAIL)
-**Bundle hash:** 4d689278531a1de4 | **Risk:** high | **Math:** 20
+**Last verified:** 2026-11-30 03:15 UTC | **Verdict:** FAIL (Single witness: smoke FAIL)
+**Bundle hash:** 06665d16daba6d76 | **Risk:** high | **Math:** 20
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | SKIP | 2.1s | skipped |
-| smoke | FAIL | 36.2s | py:generate_portfolio: ventory.json'))) |
+| test_suite | SKIP | 2.2s | skipped |
+| smoke | FAIL | 30.0s | py:generate_portfolio: ventory.json'))) |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -29,6 +29,7 @@
 | 2026-11-10 | FAIL | 1/6 | 32.5s | a9fd4e3c1ed95403 |
 | 2026-11-12 | FAIL | 1/6 | 32.4s | 2a8fbb2a4cc0108b |
 | 2026-11-21 | FAIL | 1/6 | 38.3s | 4d689278531a1de4 |
+| 2026-11-30 | FAIL | 1/6 | 32.3s | 06665d16daba6d76 |
 
 ## Notes
 

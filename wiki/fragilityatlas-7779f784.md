@@ -1,15 +1,15 @@
 # FragilityAtlas
 
-**Last verified:** 2026-11-21 03:53 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 03adf13d8ab151be | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-11-30 03:15 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS (upgraded after retry))
+**Bundle hash:** a096c8ed8e6ced26 | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 4.0s | ...............                                                          [100%]
+| test_suite | PASS | 3.6s | ...............                                                          [100%]
  |
-| smoke | FAIL | 49.2s | py:generate_figures: import timed out |
+| smoke | PASS | 33.1s | 20 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -28,9 +28,4 @@
 | 2026-11-12 | REJECT | 2/4 | 43.4s | 1cabea50559e9b25 |
 | 2026-11-14 | REJECT | 2/4 | 45.6s | 0179c30635d329b4 |
 | 2026-11-21 | REJECT | 2/4 | 53.2s | 03adf13d8ab151be |
-
-## Notes
-
-Witnesses disagree: test_suite PASS vs smoke FAIL
-
-**smoke:** py:generate_figures: import timed out
+| 2026-11-30 | CERTIFIED | 2/4 | 36.7s | a096c8ed8e6ced26 |

@@ -1,15 +1,15 @@
 # overmind-hardening-wt
 
-**Last verified:** 2026-11-27 03:26 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** 9f275f2dea2ae51e | **Risk:** high | **Math:** 13
+**Last verified:** 2026-11-30 03:15 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** 4f2165eb34a437ab | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 14.2s | .....                                                                    [100%]
+| test_suite | PASS | 9.8s | .....                                                                    [100%]
  |
-| smoke | PASS | 23.4s | 40 modules imported OK |
+| smoke | PASS | 6.1s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-16 | UNVERIFIED | 2/6 | 16.7s | c7fe0eaa870ee811 |
 | 2026-11-17 | UNVERIFIED | 2/6 | 14.3s | ba22fe7625a5321c |
 | 2026-11-18 | UNVERIFIED | 2/6 | 28.9s | 7f0f7d32413b941b |
 | 2026-11-19 | UNVERIFIED | 2/6 | 17.6s | bfdf8ea2a5a4e170 |
@@ -36,3 +35,4 @@
 | 2026-11-24 | UNVERIFIED | 2/6 | 43.5s | dc47a8d478fa101f |
 | 2026-11-26 | UNVERIFIED | 2/6 | 32.2s | 737f6f1012ec0a4e |
 | 2026-11-27 | UNVERIFIED | 2/6 | 37.6s | 9f275f2dea2ae51e |
+| 2026-11-30 | UNVERIFIED | 2/6 | 16.0s | 4f2165eb34a437ab |
