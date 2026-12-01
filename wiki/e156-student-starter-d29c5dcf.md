@@ -1,14 +1,14 @@
 # e156-student-starter
 
-**Last verified:** 2026-11-30 03:15 UTC | **Verdict:** PASS (Single witness: smoke PASS)
-**Bundle hash:** 2b268ee49b7a529f | **Risk:** high | **Math:** 8
+**Last verified:** 2026-12-01 03:11 UTC | **Verdict:** PASS (Single witness: smoke PASS)
+**Bundle hash:** 5d14126f59eae608 | **Risk:** high | **Math:** 8
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
 | test_suite | SKIP | 1.7s | skipped |
-| smoke | PASS | 3.6s | 26 modules imported OK |
+| smoke | PASS | 5.1s | 26 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -23,7 +23,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-17 | PASS | 1/4 | 9.7s | 4ff7c808427d399a |
 | 2026-11-18 | PASS | 1/4 | 9.7s | 17eb75e73108efbb |
 | 2026-11-19 | PASS | 1/4 | 7.6s | 4c08bc12c7c45e7a |
 | 2026-11-21 | PASS | 1/4 | 7.5s | 85263d02b676f87c |
@@ -33,3 +32,4 @@
 | 2026-11-26 | PASS | 1/4 | 13.6s | f9ff91081dba871b |
 | 2026-11-27 | PASS | 1/4 | 18.9s | dd4e46ee37fd4d15 |
 | 2026-11-30 | PASS | 1/4 | 5.4s | 2b268ee49b7a529f |
+| 2026-12-01 | PASS | 1/4 | 6.8s | 5d14126f59eae608 |

@@ -1,13 +1,13 @@
 # PredModelMA
 
-**Last verified:** 2026-11-30 03:15 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 2268d71dc30e946d | **Risk:** medium_high | **Math:** 5
+**Last verified:** 2026-12-01 03:11 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** ea6f925190582eab | **Risk:** medium_high | **Math:** 5
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.4s | ...                                                                      [100%]
+| test_suite | PASS | 1.6s | ...                                                                      [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-17 | PASS | 1/4 | 1.5s | 184fde04a1e0bcc6 |
 | 2026-11-18 | PASS | 1/4 | 2.2s | 35c22564c9586c94 |
 | 2026-11-19 | PASS | 1/4 | 1.4s | c13e1440a4429eb9 |
 | 2026-11-21 | PASS | 1/4 | 1.8s | 79b533eb329b47fd |
@@ -34,3 +33,4 @@
 | 2026-11-26 | PASS | 1/4 | 1.9s | f99feecfbaab27ce |
 | 2026-11-27 | PASS | 1/4 | 1.7s | cd6049c993f533a4 |
 | 2026-11-30 | PASS | 1/4 | 1.4s | 2268d71dc30e946d |
+| 2026-12-01 | PASS | 1/4 | 1.6s | ea6f925190582eab |

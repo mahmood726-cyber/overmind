@@ -1,13 +1,13 @@
 # SafetyMA
 
-**Last verified:** 2026-11-30 03:15 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 0971057a47857977 | **Risk:** medium_high | **Math:** 6
+**Last verified:** 2026-12-01 03:11 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** b90d4de6857dbbe8 | **Risk:** medium_high | **Math:** 6
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.5s | ...                                                                      [100%]
+| test_suite | PASS | 1.6s | ...                                                                      [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-17 | PASS | 1/4 | 1.6s | 0940bfe4069c2661 |
 | 2026-11-18 | PASS | 1/4 | 1.9s | 6b3f1eeb30e4e0cd |
 | 2026-11-19 | PASS | 1/4 | 1.8s | fb1cc0750b1d05fb |
 | 2026-11-21 | PASS | 1/4 | 2.2s | a7891b5a31d1c612 |
@@ -34,3 +33,4 @@
 | 2026-11-26 | PASS | 1/4 | 2.0s | 4f137bd914111e93 |
 | 2026-11-27 | PASS | 1/4 | 2.0s | aa5695bccfb2181f |
 | 2026-11-30 | PASS | 1/4 | 1.5s | 0971057a47857977 |
+| 2026-12-01 | PASS | 1/4 | 1.6s | b90d4de6857dbbe8 |
