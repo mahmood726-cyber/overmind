@@ -141,9 +141,3 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | UNKNOWN:hta-eviden | no tests ran in 2.35s | Manual investigation needed | 1 | 0 | 2026-04-09 |
 | UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 1 | 1 | 2026-11-18 |
 | UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 1 | 1 | 2026-11-18 |
-
-## Anti-Recipes (never worked — do NOT retry)
-
-| Recipe | Pattern | Seen | Resolved | Last Seen |
-|--------|---------|------|----------|-----------|
-| DEPENDENCY_ROT:derive_counts | derive_counts | 3 | 0 | 2026-11-30 |

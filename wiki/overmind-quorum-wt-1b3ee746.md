@@ -1,15 +1,15 @@
 # overmind-quorum-wt
 
-**Last verified:** 2026-12-01 03:11 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** e81821fb1ba17963 | **Risk:** high | **Math:** 13
+**Last verified:** 2026-12-02 03:20 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** 5b12d22ba0b8a94f | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 11.4s | .....                                                                    [100%]
+| test_suite | PASS | 13.0s | .....                                                                    [100%]
  |
-| smoke | PASS | 8.2s | 40 modules imported OK |
+| smoke | PASS | 7.3s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-18 | UNVERIFIED | 2/6 | 34.4s | 6aa815fb0d0baeef |
 | 2026-11-19 | UNVERIFIED | 2/6 | 18.4s | 7eacc503c277bf72 |
 | 2026-11-21 | UNVERIFIED | 2/6 | 22.6s | 4055f6d7def89760 |
 | 2026-11-22 | FAIL | 2/6 | 809.6s | a2350b674bf53de6 |
@@ -36,3 +35,4 @@
 | 2026-11-27 | UNVERIFIED | 2/6 | 44.2s | 7583d79f9a20df40 |
 | 2026-11-30 | UNVERIFIED | 2/6 | 15.6s | 76420ce079af7ef4 |
 | 2026-12-01 | UNVERIFIED | 2/6 | 19.6s | e81821fb1ba17963 |
+| 2026-12-02 | UNVERIFIED | 2/6 | 20.3s | 5b12d22ba0b8a94f |
