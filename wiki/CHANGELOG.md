@@ -1,5 +1,10 @@
 # Overmind Wiki Changelog
 
+## 2026-12-03
+
+**Verified:** 32 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
+
+
 ## 2026-12-02
 
 **Verified:** 31 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
@@ -370,12 +375,4 @@
 
 ### Changes from last night
 - superapp: UNVERIFIED -> CERTIFIED
-
-
-## 2026-05-06
-
-**Verified:** 1 | **Certified:** 0 | **Rejected:** 0 | **Failed:** 0
-
-### Changes from last night
-- superapp: REJECT -> UNVERIFIED
 
