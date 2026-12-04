@@ -1,5 +1,15 @@
 # Overmind Wiki Changelog
 
+## 2026-12-04
+
+**Verified:** 39 | **Certified:** 6 | **Rejected:** 9 | **Failed:** 2
+
+### Changes from last night
+- int: UNVERIFIED -> REJECT
+- overmind-hardening-wt: UNVERIFIED -> REJECT
+- PredictionGap: CERTIFIED -> REJECT
+
+
 ## 2026-12-03
 
 **Verified:** 32 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
@@ -367,12 +377,4 @@
 ## 2026-05-06
 
 **Verified:** 1 | **Certified:** 0 | **Rejected:** 0 | **Failed:** 1
-
-
-## 2026-05-06
-
-**Verified:** 1 | **Certified:** 1 | **Rejected:** 0 | **Failed:** 0
-
-### Changes from last night
-- superapp: UNVERIFIED -> CERTIFIED
 
