@@ -1,15 +1,15 @@
 # allmeta-est-v3
 
-**Last verified:** 2026-12-04 05:04 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass (upgraded after retry))
-**Bundle hash:** 3eeaa44da333bece | **Risk:** high | **Math:** 15
+**Last verified:** 2026-12-07 03:14 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 6ad7ff31755a745e | **Risk:** high | **Math:** 15
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.9s | ..                                                                       [100%]
+| test_suite | PASS | 4.5s | ..                                                                       [100%]
  |
-| smoke | PASS | 18.7s | 40 modules imported OK |
+| smoke | FAIL | 22.1s | py:screen.tools.train_rct_classifier: import timed out |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-22 | FAIL | 2/6 | 677.8s | b376dc7b49356449 |
 | 2026-11-23 | UNVERIFIED | 2/6 | 61.5s | 63aa1d3ea2ce6a18 |
 | 2026-11-24 | UNVERIFIED | 2/6 | 34.9s | 6879f762c9139145 |
 | 2026-11-26 | UNVERIFIED | 2/6 | 21.5s | 8b78dba5f7586f0c |
@@ -36,3 +35,10 @@
 | 2026-12-02 | UNVERIFIED | 2/6 | 14.8s | 103908703a1ab37b |
 | 2026-12-03 | UNVERIFIED | 2/6 | 18.1s | 32ec08b7b6b1e621 |
 | 2026-12-04 | UNVERIFIED | 2/6 | 21.6s | 3eeaa44da333bece |
+| 2026-12-07 | REJECT | 2/6 | 26.6s | 6ad7ff31755a745e |
+
+## Notes
+
+Witnesses disagree: test_suite PASS vs smoke FAIL
+
+**smoke:** py:screen.tools.train_rct_classifier: import timed out

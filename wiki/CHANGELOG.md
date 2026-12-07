@@ -1,5 +1,14 @@
 # Overmind Wiki Changelog
 
+## 2026-12-07
+
+**Verified:** 29 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
+
+### Changes from last night
+- allmeta-est-v3: UNVERIFIED -> REJECT
+- PredictionGap: REJECT -> CERTIFIED
+
+
 ## 2026-12-04
 
 **Verified:** 39 | **Certified:** 6 | **Rejected:** 9 | **Failed:** 2
@@ -372,9 +381,4 @@
 ### New projects verified
 - cora
 - nur-cardiorenal-poc
-
-
-## 2026-05-06
-
-**Verified:** 1 | **Certified:** 0 | **Rejected:** 0 | **Failed:** 1
 

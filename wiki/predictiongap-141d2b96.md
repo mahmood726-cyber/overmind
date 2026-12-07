@@ -1,16 +1,16 @@
 # PredictionGap
 
-**Last verified:** 2026-12-04 05:04 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 91d4badb012ff927 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-12-07 03:14 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 175458ac61987ac0 | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 30.5s | ......................                                                   [100%]
+| test_suite | PASS | 9.8s | ......................                                                   [100%]
  |
-| smoke | FAIL | 28.6s | py:generate_figures: import timed out |
-| semgrep | SKIP | 0.0s | skipped |
+| smoke | PASS | 30.9s | 8 modules imported OK |
+| semgrep | SKIP | 0.1s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
 ## Project
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-22 | CERTIFIED | 2/4 | 42.9s | 6d9233b87bb09a02 |
 | 2026-11-23 | CERTIFIED | 2/4 | 50.3s | e2ce6dfb0f32815a |
 | 2026-11-24 | CERTIFIED | 2/4 | 31.1s | 833bdae257a47f0a |
 | 2026-11-26 | CERTIFIED | 2/4 | 27.0s | b21c84f83e765c25 |
@@ -34,9 +33,4 @@
 | 2026-12-02 | CERTIFIED | 2/4 | 29.4s | dbdcb4142e7e422f |
 | 2026-12-03 | CERTIFIED | 2/4 | 25.4s | e31e2ec0e1a4aaea |
 | 2026-12-04 | REJECT | 2/4 | 59.1s | 91d4badb012ff927 |
-
-## Notes
-
-Witnesses disagree: test_suite PASS vs smoke FAIL
-
-**smoke:** py:generate_figures: import timed out
+| 2026-12-07 | CERTIFIED | 2/4 | 40.8s | 175458ac61987ac0 |
