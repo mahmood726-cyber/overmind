@@ -1,16 +1,16 @@
 # clone-verify
 
-**Last verified:** 2026-11-30 03:15 UTC | **Verdict:** FAIL (Single witness: smoke FAIL)
-**Bundle hash:** cdd5c5405f1cea2d | **Risk:** high | **Math:** 17
+**Last verified:** 2026-12-08 04:07 UTC | **Verdict:** FAIL (Single witness: smoke FAIL)
+**Bundle hash:** 1e6c5d2a60b6eb94 | **Risk:** high | **Math:** 17
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | SKIP | 2.8s | skipped |
-| smoke | FAIL | 20.9s | py:C09.grma.cross_validate: odule> |
+| test_suite | SKIP | 3.3s | skipped |
+| smoke | FAIL | 58.9s | py:C09.grma.cross_validate: odule> |
 | semgrep | SKIP | 0.0s | skipped |
-| pip_audit | SKIP | 0.0s | skipped |
+| pip_audit | SKIP | 0.1s | skipped |
 | numerical | SKIP | 0.0s | skipped |
 | numerical_continuity | SKIP | 0.0s | skipped |
 
@@ -30,6 +30,7 @@
 | 2026-11-12 | FAIL | 1/6 | 26.5s | ed179f4e1599409b |
 | 2026-11-21 | FAIL | 1/6 | 44.1s | e5ab7196cb85bc00 |
 | 2026-11-30 | FAIL | 1/6 | 23.7s | cdd5c5405f1cea2d |
+| 2026-12-08 | FAIL | 1/6 | 62.4s | 1e6c5d2a60b6eb94 |
 
 ## Notes
 

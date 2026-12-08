@@ -7,7 +7,7 @@ Automatically discovered fix recipes from nightly verification outcomes.
 | Recipe | Pattern | Fix | Seen | Resolved | Confidence | Last Seen |
 |--------|---------|-----|------|----------|------------|-----------|
 | UNKNOWN:finrenone- | s\user\AppData\Local\Programs\ | Manual investigation needed | 6 | 1 | 17% | 2026-05-17 |
-| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 70 | 10 | 15% | 2026-12-04 |
+| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 71 | 10 | 14% | 2026-12-07 |
 
 ## Candidates (unproven)
 
@@ -140,11 +140,3 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | UNKNOWN:hta-eviden | no tests ran in 2.35s | Manual investigation needed | 1 | 0 | 2026-04-09 |
 | UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 1 | 1 | 2026-11-18 |
 | UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 1 | 1 | 2026-11-18 |
-| UNKNOWN:pairwise70 | ============================= | Manual investigation needed | 1 | 0 | 2026-12-04 |
-
-## Anti-Recipes (never worked — do NOT retry)
-
-| Recipe | Pattern | Seen | Resolved | Last Seen |
-|--------|---------|------|----------|-----------|
-| DEPENDENCY_ROT:contrast_order | contrast_order | 4 | 0 | 2026-12-04 |
-| DEPENDENCY_ROT:aact_kit | aact_kit | 3 | 0 | 2026-12-04 |

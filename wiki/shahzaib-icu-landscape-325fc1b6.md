@@ -1,17 +1,17 @@
 # shahzaib-icu-landscape
 
-**Last verified:** 2026-11-30 03:15 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 80a877188f788a08 | **Risk:** high | **Math:** 3
+**Last verified:** 2026-12-08 04:07 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** d92eb996368a338e | **Risk:** high | **Math:** 3
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.5s | ..                                                                       [100%]
+| test_suite | PASS | 9.4s | ..                                                                       [100%]
  |
-| smoke | FAIL | 4.3s | py:fetch_ctgov_icu_placebo: F:\shahzaib-icu-landscape\fetch_ctgov_icu_placebo.py |
-| semgrep | SKIP | 0.0s | skipped |
-| pip_audit | SKIP | 0.0s | skipped |
+| smoke | FAIL | 58.7s | py:fetch_ctgov_icu_placebo: F:\shahzaib-icu-landscape\fetch_ctgov_icu_placebo.py |
+| semgrep | SKIP | 0.8s | skipped |
+| pip_audit | SKIP | 0.7s | skipped |
 
 ## Project
 
@@ -29,6 +29,7 @@
 | 2026-11-14 | REJECT | 2/4 | 7.0s | dd1917391a17a1fd |
 | 2026-11-21 | REJECT | 2/4 | 9.2s | 840915945d9bab6c |
 | 2026-11-30 | REJECT | 2/4 | 5.7s | 80a877188f788a08 |
+| 2026-12-08 | REJECT | 2/4 | 69.5s | d92eb996368a338e |
 
 ## Notes
 

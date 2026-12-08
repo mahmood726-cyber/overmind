@@ -1,13 +1,13 @@
 # RMSTmeta
 
-**Last verified:** 2026-12-07 03:14 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 7e3f1620f8abadea | **Risk:** high | **Math:** 12
+**Last verified:** 2026-12-08 04:07 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** d26b79c652b90391 | **Risk:** high | **Math:** 12
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 5.8s | .                                                                        [100%]
+| test_suite | PASS | 2.3s | .                                                                        [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-23 | PASS | 1/6 | 5.1s | 24baa1b1bfe9b8aa |
 | 2026-11-24 | PASS | 1/6 | 4.4s | 81ece8d657435e02 |
 | 2026-11-26 | PASS | 1/6 | 2.3s | 1eacfc1ea70a2948 |
 | 2026-11-27 | PASS | 1/6 | 3.5s | 590899e6a72adf25 |
@@ -36,3 +35,4 @@
 | 2026-12-03 | PASS | 1/6 | 6.6s | 7b3ffedc6aa45bfc |
 | 2026-12-04 | PASS | 1/6 | 2.2s | 7714ae4c0105116e |
 | 2026-12-07 | PASS | 1/6 | 5.9s | 7e3f1620f8abadea |
+| 2026-12-08 | PASS | 1/6 | 2.4s | d26b79c652b90391 |

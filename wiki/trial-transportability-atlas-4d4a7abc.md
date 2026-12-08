@@ -1,15 +1,15 @@
 # trial-transportability-atlas
 
-**Last verified:** 2026-12-07 03:14 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** 34ae90d5f0808414 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-12-08 04:07 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 660ea639138b01ce | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 8.0s | .......                                                                  [100%]
+| test_suite | PASS | 4.0s | .......                                                                  [100%]
  |
-| smoke | PASS | 92.2s | 40 modules imported OK |
+| smoke | PASS | 99.7s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-23 | REJECT | 2/4 | 216.7s | 50a260f35337ea83 |
 | 2026-11-24 | CERTIFIED | 2/4 | 90.1s | f5749454c32cbfb1 |
 | 2026-11-26 | CERTIFIED | 2/4 | 63.1s | 59e5cf3e5167dd93 |
 | 2026-11-27 | CERTIFIED | 2/4 | 78.0s | 16b63457bc80f4c8 |
@@ -34,3 +33,4 @@
 | 2026-12-03 | CERTIFIED | 2/4 | 63.3s | 9c0fc899c51ae2e1 |
 | 2026-12-04 | CERTIFIED | 2/4 | 86.4s | cc5efa583d5452bf |
 | 2026-12-07 | CERTIFIED | 2/4 | 100.2s | 34ae90d5f0808414 |
+| 2026-12-08 | CERTIFIED | 2/4 | 103.7s | 660ea639138b01ce |

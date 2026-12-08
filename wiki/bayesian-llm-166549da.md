@@ -1,13 +1,13 @@
 # Bayesian-LLM
 
-**Last verified:** 2026-12-07 03:14 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** bab1c63f5e706763 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-12-08 04:07 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** dfe0eac5ddbbc86a | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.9s | ...                                                                      [100%]
+| test_suite | PASS | 2.3s | ...                                                                      [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-23 | PASS | 1/4 | 2.5s | 88257163c6a118ee |
 | 2026-11-24 | PASS | 1/4 | 1.9s | 20eb89cf174fbee1 |
 | 2026-11-26 | PASS | 1/4 | 2.4s | a43e0aef4b44d569 |
 | 2026-11-27 | PASS | 1/4 | 2.3s | 2b9dfc5cb0637320 |
@@ -34,3 +33,4 @@
 | 2026-12-03 | PASS | 1/4 | 1.9s | 919e1126641edf8b |
 | 2026-12-04 | PASS | 1/4 | 2.0s | d1e993e990e68cc1 |
 | 2026-12-07 | PASS | 1/4 | 1.9s | bab1c63f5e706763 |
+| 2026-12-08 | PASS | 1/4 | 2.3s | dfe0eac5ddbbc86a |
