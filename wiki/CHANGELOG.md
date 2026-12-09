@@ -1,5 +1,10 @@
 # Overmind Wiki Changelog
 
+## 2026-12-09
+
+**Verified:** 28 | **Certified:** 7 | **Rejected:** 0 | **Failed:** 0
+
+
 ## 2026-12-08
 
 **Verified:** 37 | **Certified:** 7 | **Rejected:** 5 | **Failed:** 4
@@ -369,11 +374,6 @@
 
 
 ## 2026-05-12
-
-**Verified:** 50 | **Certified:** 49 | **Rejected:** 1 | **Failed:** 0
-
-
-## 2026-05-10
 
 **Verified:** 50 | **Certified:** 49 | **Rejected:** 1 | **Failed:** 0
 
