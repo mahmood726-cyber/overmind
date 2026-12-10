@@ -85,7 +85,6 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | TIMEOUT:dta70-4451 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
 | TIMEOUT:dta70-4b17 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
 | TIMEOUT:e156-7d864 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-10 |
-| TIMEOUT:e156-7d864 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-12-08 |
 | TIMEOUT:esc-acs-li | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:evidence-i | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:evidencefo | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
@@ -136,14 +135,3 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | UNKNOWN:hta-eviden | no tests ran in 2.35s | Manual investigation needed | 1 | 0 | 2026-04-09 |
 | UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 1 | 1 | 2026-11-18 |
 | UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 1 | 1 | 2026-11-18 |
-
-## Anti-Recipes (never worked — do NOT retry)
-
-| Recipe | Pattern | Seen | Resolved | Last Seen |
-|--------|---------|------|----------|-----------|
-| DEPENDENCY_ROT:clone-veri | DS, SOFTNESS_SCORES
-ImportErro | 3 | 0 | 2026-12-08 |
-| DEPENDENCY_ROT:ctgov_config | ctgov_config | 3 | 0 | 2026-12-08 |
-| DEPENDENCY_ROT:nma_fit | nma_fit | 3 | 0 | 2026-12-08 |
-| DEPENDENCY_ROT:refjoin | refjoin | 3 | 0 | 2026-12-08 |
-| UNKNOWN:tower-f2cd | py:addons.dagster.definitions: | 3 | 0 | 2026-12-08 |

@@ -1,15 +1,15 @@
 # overmind-treekill-wt
 
-**Last verified:** 2026-12-09 03:27 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** 6e198815f9abb4d4 | **Risk:** high | **Math:** 13
+**Last verified:** 2026-12-10 03:05 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** 42d2f37b75019d51 | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 27.2s | .....                                                                    [100%]
+| test_suite | PASS | 10.9s | .....                                                                    [100%]
  |
-| smoke | PASS | 5.2s | 40 modules imported OK |
+| smoke | PASS | 5.0s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-26 | UNVERIFIED | 2/6 | 31.1s | 362d298fc5807bc3 |
 | 2026-11-27 | UNVERIFIED | 2/6 | 34.9s | c513d8113fc301e0 |
 | 2026-11-30 | UNVERIFIED | 2/6 | 15.9s | 3858deea72dd3db7 |
 | 2026-12-01 | UNVERIFIED | 2/6 | 38.7s | 14ec47ccf4c2e00f |
@@ -36,3 +35,4 @@
 | 2026-12-07 | UNVERIFIED | 2/6 | 41.6s | 48c675d49621aa8c |
 | 2026-12-08 | UNVERIFIED | 2/6 | 31.8s | 29c682f0c4800a77 |
 | 2026-12-09 | UNVERIFIED | 2/6 | 32.4s | 6e198815f9abb4d4 |
+| 2026-12-10 | UNVERIFIED | 2/6 | 15.9s | 42d2f37b75019d51 |
