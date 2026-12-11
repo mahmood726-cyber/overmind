@@ -1,5 +1,10 @@
 # Overmind Wiki Changelog
 
+## 2026-12-11
+
+**Verified:** 28 | **Certified:** 7 | **Rejected:** 0 | **Failed:** 0
+
+
 ## 2026-12-10
 
 **Verified:** 28 | **Certified:** 7 | **Rejected:** 0 | **Failed:** 0
@@ -371,9 +376,4 @@
 - ipd-meta-pro-link: CERTIFIED -> FAIL
 - llm-meta-analysis: CERTIFIED -> REJECT
 - nur-cardiorenal-poc: CERTIFIED -> REJECT
-
-
-## 2026-05-13
-
-**Verified:** 50 | **Certified:** 49 | **Rejected:** 1 | **Failed:** 0
 
