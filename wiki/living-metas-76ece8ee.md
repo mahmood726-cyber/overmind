@@ -1,7 +1,7 @@
 # Living metas
 
-**Last verified:** 2026-12-11 03:06 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** 1ce8e51869fbacd8 | **Risk:** high | **Math:** 7
+**Last verified:** 2026-12-12 03:12 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 63b93988429e9215 | **Risk:** high | **Math:** 7
 
 ## Health
 
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-30 | CERTIFIED | 2/4 | 1.6s | 48c9f8e6ae097170 |
 | 2026-12-01 | CERTIFIED | 2/4 | 1.8s | ab8143af76132f0b |
 | 2026-12-02 | CERTIFIED | 2/4 | 2.2s | ec76e3c890215092 |
 | 2026-12-03 | CERTIFIED | 2/4 | 1.8s | 49b1d516b2c24ee8 |
@@ -34,3 +33,4 @@
 | 2026-12-09 | CERTIFIED | 2/4 | 1.8s | bb720c7bf641c995 |
 | 2026-12-10 | CERTIFIED | 2/4 | 1.5s | 2ebbd2ff18d199e2 |
 | 2026-12-11 | CERTIFIED | 2/4 | 1.6s | 1ce8e51869fbacd8 |
+| 2026-12-12 | CERTIFIED | 2/4 | 1.6s | 63b93988429e9215 |

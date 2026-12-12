@@ -1,15 +1,15 @@
 # MetaAudit
 
-**Last verified:** 2026-12-04 05:04 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke, numerical FAIL)
-**Bundle hash:** b4d3662a7878a081 | **Risk:** high | **Math:** 10
+**Last verified:** 2026-12-12 03:12 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite, smoke PASS vs numerical FAIL)
+**Bundle hash:** c7b539c00456e71b | **Risk:** high | **Math:** 10
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 10.8s | ============================= test session starts =============================
+| test_suite | PASS | 4.5s | ============================= test session starts =============================
  |
-| smoke | FAIL | 53.7s | py:metaaudit.detectors: import timed out |
+| smoke | PASS | 32.9s | 26 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | FAIL | 0.0s | Failed to start: [WinError 2] The system cannot find the file specified |
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-05-15 | CERTIFIED | 6/6 | 133.8s | 4d732d2c0b4ac216 |
 | 2026-05-16 | CERTIFIED | 6/6 | 116.8s | 2e6a7e9c90a92a06 |
 | 2026-05-17 | CERTIFIED | 6/6 | 99.1s | 4a30313237615632 |
 | 2026-11-09 | FAIL | 1/1 | 0.0s | d817a37783bb5bf4 |
@@ -36,11 +35,10 @@
 | 2026-11-19 | REJECT | 3/6 | 49.4s | d3a236a42fa8e42d |
 | 2026-11-27 | REJECT | 3/6 | 70.4s | bfc509e256b3fb67 |
 | 2026-12-04 | REJECT | 3/6 | 64.6s | b4d3662a7878a081 |
+| 2026-12-12 | REJECT | 3/6 | 37.4s | c7b539c00456e71b |
 
 ## Notes
 
-Witnesses disagree: test_suite PASS vs smoke, numerical FAIL
-
-**smoke:** py:metaaudit.detectors: import timed out
+Witnesses disagree: test_suite, smoke PASS vs numerical FAIL
 
 **numerical:** Failed to start: [WinError 2] The system cannot find the file specified

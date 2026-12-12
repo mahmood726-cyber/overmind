@@ -1,15 +1,15 @@
 # forest
 
-**Last verified:** 2026-12-04 05:04 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 78d378353df7ccc0 | **Risk:** high | **Math:** 10
+**Last verified:** 2026-12-12 03:12 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 8ec573e6f39c9208 | **Risk:** high | **Math:** 10
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 8.6s | ....................                                                     [100%]
+| test_suite | PASS | 3.3s | ....................                                                     [100%]
  |
-| smoke | FAIL | 38.6s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
+| smoke | FAIL | 21.8s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -32,6 +32,7 @@
 | 2026-11-19 | REJECT | 2/6 | 42.3s | ae159bf36ec5f3a6 |
 | 2026-11-27 | REJECT | 2/6 | 54.2s | 780593d0d8ca2845 |
 | 2026-12-04 | REJECT | 2/6 | 47.2s | 78d378353df7ccc0 |
+| 2026-12-12 | REJECT | 2/6 | 25.1s | 8ec573e6f39c9208 |
 
 ## Notes
 

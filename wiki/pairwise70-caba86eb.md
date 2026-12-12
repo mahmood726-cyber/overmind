@@ -1,13 +1,13 @@
 # Pairwise70
 
-**Last verified:** 2026-12-04 05:04 UTC | **Verdict:** FAIL (Single witness: test_suite FAIL)
-**Bundle hash:** 2c479ae62d45925a | **Risk:** high | **Math:** 10
+**Last verified:** 2026-12-12 03:12 UTC | **Verdict:** FAIL (Single witness: test_suite FAIL)
+**Bundle hash:** 6c464dd637236beb | **Risk:** high | **Math:** 10
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | FAIL | 6.4s |  |
+| test_suite | FAIL | 1.9s |  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
@@ -31,6 +31,7 @@
 | 2026-11-19 | FAIL | 1/6 | 2.8s | 7af5f4eec471fcf3 |
 | 2026-11-27 | FAIL | 1/6 | 3.2s | 903499f48d752533 |
 | 2026-12-04 | FAIL | 1/6 | 6.4s | 2c479ae62d45925a |
+| 2026-12-12 | FAIL | 1/6 | 1.9s | 6c464dd637236beb |
 
 ## Notes
 

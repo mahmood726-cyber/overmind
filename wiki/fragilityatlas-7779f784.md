@@ -1,16 +1,16 @@
 # FragilityAtlas
 
-**Last verified:** 2026-12-04 05:04 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 1ef3af66f11031b4 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-12-12 03:12 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS (upgraded after retry))
+**Bundle hash:** 439f25934f4b7974 | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 17.8s | ...............                                                          [100%]
+| test_suite | PASS | 2.8s | ...............                                                          [100%]
  |
-| smoke | FAIL | 73.4s | py:generate_figures: import timed out |
-| semgrep | SKIP | 0.9s | skipped |
+| smoke | PASS | 31.6s | 20 modules imported OK |
+| semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
 ## Project
@@ -33,10 +33,4 @@
 | 2026-12-02 | REJECT | 2/4 | 59.4s | 59855699be06a19f |
 | 2026-12-03 | REJECT | 2/4 | 52.6s | 661aea2fbb97f20a |
 | 2026-12-04 | REJECT | 2/4 | 92.1s | 1ef3af66f11031b4 |
-
-## Notes
-
-Witnesses disagree: test_suite PASS vs smoke FAIL
-
-**smoke:** py:generate_figures: import timed out
-py:src.pipeline: import timed out
+| 2026-12-12 | CERTIFIED | 2/4 | 34.4s | 439f25934f4b7974 |

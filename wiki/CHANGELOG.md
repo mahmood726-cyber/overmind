@@ -1,5 +1,14 @@
 # Overmind Wiki Changelog
 
+## 2026-12-12
+
+**Verified:** 37 | **Certified:** 8 | **Rejected:** 5 | **Failed:** 2
+
+### Changes from last night
+- int: REJECT -> UNVERIFIED
+- FragilityAtlas: REJECT -> CERTIFIED
+
+
 ## 2026-12-11
 
 **Verified:** 28 | **Certified:** 7 | **Rejected:** 0 | **Failed:** 0
@@ -365,15 +374,4 @@
 ### Changes from last night
 - llm-meta-analysis: REJECT -> CERTIFIED
 - nur-cardiorenal-poc: REJECT -> CERTIFIED
-
-
-## 2026-05-14
-
-**Verified:** 50 | **Certified:** 45 | **Rejected:** 4 | **Failed:** 1
-
-### Changes from last night
-- idea12: CERTIFIED -> REJECT
-- ipd-meta-pro-link: CERTIFIED -> FAIL
-- llm-meta-analysis: CERTIFIED -> REJECT
-- nur-cardiorenal-poc: CERTIFIED -> REJECT
 

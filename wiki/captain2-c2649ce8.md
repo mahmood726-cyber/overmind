@@ -1,17 +1,17 @@
 # captain2
 
-**Last verified:** 2026-12-04 05:04 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** ff98f1606f50127d | **Risk:** high | **Math:** 7
+**Last verified:** 2026-12-12 03:12 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 7a9403f5e8e8518d | **Risk:** high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 16.4s | ....................                                                     [100%]
+| test_suite | PASS | 3.2s | ....................                                                     [100%]
  |
-| smoke | FAIL | 141.1s | py:evidence.glp1_adjudication.build_decisions: import timed out |
+| smoke | FAIL | 18.8s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
 | semgrep | SKIP | 0.0s | skipped |
-| pip_audit | SKIP | 0.8s | skipped |
+| pip_audit | SKIP | 0.0s | skipped |
 
 ## Project
 
@@ -30,11 +30,12 @@
 | 2026-11-19 | REJECT | 2/4 | 29.7s | 5acd50ff1cba9576 |
 | 2026-11-27 | REJECT | 2/4 | 56.9s | 4b16c136d254d9c3 |
 | 2026-12-04 | REJECT | 2/4 | 158.3s | ff98f1606f50127d |
+| 2026-12-12 | REJECT | 2/4 | 21.9s | 7a9403f5e8e8518d |
 
 ## Notes
 
 Witnesses disagree: test_suite PASS vs smoke FAIL
 
-**smoke:** py:evidence.glp1_adjudication.build_decisions: import timed out
-py:evidence.glp1_adjudication.compute_before_after: import timed out
-py:evidence.ordered_contrast.blind_reading.orient_compare: dered_co
+**smoke:** py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_reading\orient_compare.py", line 7, in <module>
+    import contrast_order as co  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^
