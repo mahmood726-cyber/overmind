@@ -1,5 +1,10 @@
 # Overmind Wiki Changelog
 
+## 2026-12-13
+
+**Verified:** 31 | **Certified:** 8 | **Rejected:** 0 | **Failed:** 0
+
+
 ## 2026-12-12
 
 **Verified:** 37 | **Certified:** 8 | **Rejected:** 5 | **Failed:** 2
@@ -365,13 +370,4 @@
 - mupirocin-decolonization
 - allmeta-pilot
 - africa-tb-atlas
-
-
-## 2026-05-15
-
-**Verified:** 45 | **Certified:** 44 | **Rejected:** 1 | **Failed:** 0
-
-### Changes from last night
-- llm-meta-analysis: REJECT -> CERTIFIED
-- nur-cardiorenal-poc: REJECT -> CERTIFIED
 

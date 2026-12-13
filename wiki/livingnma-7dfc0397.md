@@ -1,13 +1,13 @@
 # LivingNMA
 
-**Last verified:** 2026-12-12 03:12 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** bf7cdd460a651780 | **Risk:** medium_high | **Math:** 7
+**Last verified:** 2026-12-13 03:09 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 08743b6ed72de6b8 | **Risk:** medium_high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.3s | ...                                                                      [100%]
+| test_suite | PASS | 1.4s | ...                                                                      [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-01 | PASS | 1/4 | 1.6s | 8cf9c0592a0996f2 |
 | 2026-12-02 | PASS | 1/4 | 3.1s | fd8518a99a0936c9 |
 | 2026-12-03 | PASS | 1/4 | 1.6s | d50dc770edd5ef7e |
 | 2026-12-04 | PASS | 1/4 | 6.8s | edf7f08e25cd8d85 |
@@ -34,3 +33,4 @@
 | 2026-12-10 | PASS | 1/4 | 1.4s | 9d329fc57d294edc |
 | 2026-12-11 | PASS | 1/4 | 1.4s | 4d8eff599dfe9bcd |
 | 2026-12-12 | PASS | 1/4 | 1.3s | bf7cdd460a651780 |
+| 2026-12-13 | PASS | 1/4 | 1.4s | 08743b6ed72de6b8 |

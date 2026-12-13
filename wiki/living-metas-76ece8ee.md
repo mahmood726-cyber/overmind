@@ -1,13 +1,13 @@
 # Living metas
 
-**Last verified:** 2026-12-12 03:12 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** 63b93988429e9215 | **Risk:** high | **Math:** 7
+**Last verified:** 2026-12-13 03:09 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 7244f0fdf728b96c | **Risk:** high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.4s | ...                                                                      [100%]
+| test_suite | PASS | 1.6s | ...                                                                      [100%]
  |
 | smoke | PASS | 0.2s | 2 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-01 | CERTIFIED | 2/4 | 1.8s | ab8143af76132f0b |
 | 2026-12-02 | CERTIFIED | 2/4 | 2.2s | ec76e3c890215092 |
 | 2026-12-03 | CERTIFIED | 2/4 | 1.8s | 49b1d516b2c24ee8 |
 | 2026-12-04 | CERTIFIED | 2/4 | 2.4s | f6684f75ad688ad0 |
@@ -34,3 +33,4 @@
 | 2026-12-10 | CERTIFIED | 2/4 | 1.5s | 2ebbd2ff18d199e2 |
 | 2026-12-11 | CERTIFIED | 2/4 | 1.6s | 1ce8e51869fbacd8 |
 | 2026-12-12 | CERTIFIED | 2/4 | 1.6s | 63b93988429e9215 |
+| 2026-12-13 | CERTIFIED | 2/4 | 1.8s | 7244f0fdf728b96c |

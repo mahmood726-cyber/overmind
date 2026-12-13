@@ -19,7 +19,6 @@ Automatically discovered fix recipes from nightly verification outcomes.
 | CONFIGURATION:finrenone- | semgrep findings: ERROR=1 WARN | Replace stdlib xml parser with defusedxml in scripts/nct_dat | 2 | 0 | 2026-05-12 |
 | CONFIGURATION:idea12-592 | validation.run_quick_validatio | Verify column names in validation.run_quick_validation match | 2 | 0 | 2026-04-13 |
 | CONFIGURATION:overmind-d | py:mkpayload:             outp | Move mkpayload.py and the other untracked scratch scripts ou | 2 | 0 | 2026-11-12 |
-| DEPENDENCY_ROT:fatiha-39f | Error in loadNamespace(x) : th | Install testthat on the R library the verifier uses (Rscript | 2 | 0 | 2026-11-12 |
 | DEPENDENCY_ROT:rob2_excerpt | rob2_excerpt | Check if rob2_excerpt is installed: pip install rob2_excerpt | 2 | 0 | 2026-11-09 |
 | DEPENDENCY_ROT:statistical_framework | statistical_framework | Check if statistical_framework is installed: pip install sta | 2 | 0 | 2026-04-08 |
 | MISSING_FIXTURE:pairwise70 | ck, subtests, tmp_path, tmp_pa | Check test for unregistered fixture parameters and ensure re | 2 | 0 | 2026-04-12 |
@@ -32,14 +31,15 @@ SyntaxErro | Fix the syntax error in the reported file | 2 | 0 | 2026-04-08 |
 SyntaxErro | Fix the syntax error in the reported file | 2 | 0 | 2026-04-13 |
 | UNKNOWN:pairwise70 | ck, subtests, tmp_path, tmp_pa | Manual investigation needed | 2 | 0 | 2026-04-10 |
 | CONFIGURATION:fatiha-pro | Could not parse output as JSON | Inspect numerical witness script to ensure it emits valid JS | 1 | 0 | 2026-05-04 |
+| DEPENDENCY_ROT:aact_kit | aact_kit | Check if aact_kit is installed: pip install aact_kit | 1 | 0 | 2026-12-12 |
 | DEPENDENCY_ROT:browser_runtime | browser_runtime | Check if browser_runtime is installed: pip install browser_r | 1 | 0 | 2026-05-04 |
 | DEPENDENCY_ROT:cardioorac | mal_cdf, load_data)
 ImportErro | Check if shared is installed: pip install shared | 1 | 0 | 2026-04-13 |
-| DEPENDENCY_ROT:contrast_order | contrast_order | Check if contrast_order is installed: pip install contrast_o | 1 | 0 | 2026-12-08 |
 | DEPENDENCY_ROT:denominato | py:src.dclnma.witnesses.base: | Break circular import by moving WitnessContext to a separate | 1 | 0 | 2026-04-20 |
 | DEPENDENCY_ROT:io | io.loaders | Check if io.loaders is installed: pip install io.loaders | 1 | 0 | 2026-04-28 |
 | DEPENDENCY_ROT:kmcurve-68 | import process_pdf
 ImportErro | Check if the missing module is installed: pip install the mi | 1 | 0 | 2026-04-25 |
+| DEPENDENCY_ROT:pairwise70 | ============================= | Rerun with 'pytest tests/selenium_comprehensive_test.py' to  | 1 | 0 | 2026-12-12 |
 | DEPENDENCY_ROT:selenium_12_user_advanced_journal_review | selenium_12_user_advanced_journal_review | Check if selenium_12_user_advanced_journal_review is install | 1 | 0 | 2026-05-04 |
 | DEPENDENCY_ROT:user-ecc0a | <module>
     raise ImportErro | Check if the missing module is installed: pip install the mi | 1 | 0 | 2026-04-19 |
@@ -107,6 +107,7 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | TIMEOUT:llm-meta-a | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:meta-ecosy | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-10 |
 | TIMEOUT:metaaudit- | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
+| TIMEOUT:metaaudit- | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-12-12 |
 | TIMEOUT:metaoverfi | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
 | TIMEOUT:metasprint | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-09 |
 | TIMEOUT:mlmresearc | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
@@ -135,3 +136,10 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | UNKNOWN:hta-eviden | no tests ran in 2.35s | Manual investigation needed | 1 | 0 | 2026-04-09 |
 | UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 1 | 1 | 2026-11-18 |
 | UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 1 | 1 | 2026-11-18 |
+
+## Anti-Recipes (never worked — do NOT retry)
+
+| Recipe | Pattern | Seen | Resolved | Last Seen |
+|--------|---------|------|----------|-----------|
+| DEPENDENCY_ROT:contrast_order | contrast_order | 4 | 0 | 2026-12-12 |
+| DEPENDENCY_ROT:fatiha-39f | Error in loadNamespace(x) : th | 3 | 0 | 2026-12-12 |
