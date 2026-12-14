@@ -1,5 +1,14 @@
 # Overmind Wiki Changelog
 
+## 2026-12-14
+
+**Verified:** 34 | **Certified:** 8 | **Rejected:** 1 | **Failed:** 0
+
+### Changes from last night
+- allmeta-est-v3: REJECT -> UNVERIFIED
+- overmind-hardening-wt: REJECT -> UNVERIFIED
+
+
 ## 2026-12-13
 
 **Verified:** 31 | **Certified:** 8 | **Rejected:** 0 | **Failed:** 0
@@ -353,21 +362,4 @@
 
 ### Changes from last night
 - KMcurve: REJECT -> CERTIFIED
-
-
-## 2026-05-16
-
-**Verified:** 50 | **Certified:** 44 | **Rejected:** 3 | **Failed:** 0
-
-### Changes from last night
-- idea12: REJECT -> CERTIFIED
-- ipd-meta-pro-link: FAIL -> CERTIFIED
-- KMcurve: CERTIFIED -> REJECT
-
-### New projects verified
-- allmeta
-- SheafNMA
-- mupirocin-decolonization
-- allmeta-pilot
-- africa-tb-atlas
 

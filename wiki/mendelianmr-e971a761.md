@@ -1,7 +1,7 @@
 # MendelianMR
 
-**Last verified:** 2026-12-13 03:09 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** a0caabe60b28a22b | **Risk:** medium_high | **Math:** 6
+**Last verified:** 2026-12-14 03:08 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** eb01a4cf5f117c5d | **Risk:** medium_high | **Math:** 6
 
 ## Health
 
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-02 | PASS | 1/4 | 1.5s | 308ad5a95f691170 |
 | 2026-12-03 | PASS | 1/4 | 1.6s | cab24cbe45564b68 |
 | 2026-12-04 | PASS | 1/4 | 5.1s | e8e8815a958d3140 |
 | 2026-12-07 | PASS | 1/4 | 1.9s | 4a3aafc0c250d1ba |
@@ -34,3 +33,4 @@
 | 2026-12-11 | PASS | 1/4 | 1.4s | dae3198922ef1496 |
 | 2026-12-12 | PASS | 1/4 | 1.4s | a95bd2c119495eab |
 | 2026-12-13 | PASS | 1/4 | 1.4s | a0caabe60b28a22b |
+| 2026-12-14 | PASS | 1/4 | 1.5s | eb01a4cf5f117c5d |

@@ -39,7 +39,7 @@ ImportErro | Check if shared is installed: pip install shared | 1 | 0 | 2026-04-
 | DEPENDENCY_ROT:io | io.loaders | Check if io.loaders is installed: pip install io.loaders | 1 | 0 | 2026-04-28 |
 | DEPENDENCY_ROT:kmcurve-68 | import process_pdf
 ImportErro | Check if the missing module is installed: pip install the mi | 1 | 0 | 2026-04-25 |
-| DEPENDENCY_ROT:pairwise70 | ============================= | Rerun with 'pytest tests/selenium_comprehensive_test.py' to  | 1 | 0 | 2026-12-12 |
+| DEPENDENCY_ROT:pairwise70 | ============================= | Rerun with 'pytest tests/selenium_comprehensive_test.py' to | 1 | 0 | 2026-12-12 |
 | DEPENDENCY_ROT:selenium_12_user_advanced_journal_review | selenium_12_user_advanced_journal_review | Check if selenium_12_user_advanced_journal_review is install | 1 | 0 | 2026-05-04 |
 | DEPENDENCY_ROT:user-ecc0a | <module>
     raise ImportErro | Check if the missing module is installed: pip install the mi | 1 | 0 | 2026-04-19 |
@@ -107,7 +107,6 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | TIMEOUT:llm-meta-a | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:meta-ecosy | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-10 |
 | TIMEOUT:metaaudit- | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
-| TIMEOUT:metaaudit- | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-12-12 |
 | TIMEOUT:metaoverfi | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
 | TIMEOUT:metasprint | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-09 |
 | TIMEOUT:mlmresearc | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
@@ -136,10 +135,3 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | UNKNOWN:hta-eviden | no tests ran in 2.35s | Manual investigation needed | 1 | 0 | 2026-04-09 |
 | UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 1 | 1 | 2026-11-18 |
 | UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 1 | 1 | 2026-11-18 |
-
-## Anti-Recipes (never worked — do NOT retry)
-
-| Recipe | Pattern | Seen | Resolved | Last Seen |
-|--------|---------|------|----------|-----------|
-| DEPENDENCY_ROT:contrast_order | contrast_order | 4 | 0 | 2026-12-12 |
-| DEPENDENCY_ROT:fatiha-39f | Error in loadNamespace(x) : th | 3 | 0 | 2026-12-12 |
