@@ -1,7 +1,7 @@
 # NICECardiology
 
-**Last verified:** 2026-12-14 03:08 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** 9c8158f2c10720cb | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-12-15 03:21 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 630c3a4b5980efea | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-03 | CERTIFIED | 2/4 | 3.4s | fbf049b4ab3a01cf |
 | 2026-12-04 | CERTIFIED | 2/4 | 19.2s | e61e1b19f58781b1 |
 | 2026-12-07 | CERTIFIED | 2/4 | 3.2s | f9b950b17adaa136 |
 | 2026-12-08 | CERTIFIED | 2/4 | 3.1s | 6520efa087632042 |
@@ -34,3 +33,4 @@
 | 2026-12-12 | CERTIFIED | 2/4 | 2.2s | fff121cf3614ba55 |
 | 2026-12-13 | CERTIFIED | 2/4 | 2.1s | f4c7c2187d515cfb |
 | 2026-12-14 | CERTIFIED | 2/4 | 2.1s | 9c8158f2c10720cb |
+| 2026-12-15 | CERTIFIED | 2/4 | 2.1s | 630c3a4b5980efea |

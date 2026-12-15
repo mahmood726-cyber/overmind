@@ -1,15 +1,15 @@
 # allmeta-work
 
-**Last verified:** 2026-12-14 03:08 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** 1b9c59cc5884dc07 | **Risk:** high | **Math:** 20
+**Last verified:** 2026-12-15 03:21 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** 5e9bde365ad592d5 | **Risk:** high | **Math:** 20
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 3.4s | ..                                                                       [100%]
+| test_suite | PASS | 2.0s | ..                                                                       [100%]
  |
-| smoke | PASS | 12.9s | 40 modules imported OK |
+| smoke | PASS | 7.6s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-10 | UNVERIFIED | 2/6 | 28.9s | a4b789282910dfba |
 | 2026-11-12 | UNVERIFIED | 2/6 | 11.9s | 7693cd938831e1ba |
 | 2026-11-14 | UNVERIFIED | 2/6 | 19.0s | 1dda172cd9095f99 |
 | 2026-11-15 | UNVERIFIED | 2/6 | 51.9s | 55408787584108f6 |
@@ -36,3 +35,4 @@
 | 2026-11-19 | UNVERIFIED | 2/6 | 17.2s | a42576e55247d9bf |
 | 2026-12-13 | UNVERIFIED | 2/6 | 13.4s | 4e6b3044bec71901 |
 | 2026-12-14 | UNVERIFIED | 2/6 | 16.3s | 1b9c59cc5884dc07 |
+| 2026-12-15 | UNVERIFIED | 2/6 | 9.6s | 5e9bde365ad592d5 |

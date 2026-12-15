@@ -1,5 +1,15 @@
 # Overmind Wiki Changelog
 
+## 2026-12-15
+
+**Verified:** 33 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 2
+
+### Changes from last night
+- NMABayesianalltypes-: PASS -> FAIL
+- NMAfreq: PASS -> FAIL
+- FragilityAtlas: CERTIFIED -> REJECT
+
+
 ## 2026-12-14
 
 **Verified:** 34 | **Certified:** 8 | **Rejected:** 1 | **Failed:** 0
@@ -354,12 +364,4 @@
 
 ### New projects verified
 - CardioOracle
-
-
-## 2026-05-17
-
-**Verified:** 50 | **Certified:** 45 | **Rejected:** 2 | **Failed:** 0
-
-### Changes from last night
-- KMcurve: REJECT -> CERTIFIED
 

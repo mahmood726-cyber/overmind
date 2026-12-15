@@ -18,7 +18,6 @@ Automatically discovered fix recipes from nightly verification outcomes.
 | CONFIGURATION:evidence-i | no tests ran in 0.03s | Check pytest configuration (testpaths, test file naming, col | 2 | 0 | 2026-04-11 |
 | CONFIGURATION:finrenone- | semgrep findings: ERROR=1 WARN | Replace stdlib xml parser with defusedxml in scripts/nct_dat | 2 | 0 | 2026-05-12 |
 | CONFIGURATION:idea12-592 | validation.run_quick_validatio | Verify column names in validation.run_quick_validation match | 2 | 0 | 2026-04-13 |
-| CONFIGURATION:overmind-d | py:mkpayload:             outp | Move mkpayload.py and the other untracked scratch scripts ou | 2 | 0 | 2026-11-12 |
 | DEPENDENCY_ROT:rob2_excerpt | rob2_excerpt | Check if rob2_excerpt is installed: pip install rob2_excerpt | 2 | 0 | 2026-11-09 |
 | DEPENDENCY_ROT:statistical_framework | statistical_framework | Check if statistical_framework is installed: pip install sta | 2 | 0 | 2026-04-08 |
 | MISSING_FIXTURE:pairwise70 | ck, subtests, tmp_path, tmp_pa | Check test for unregistered fixture parameters and ensure re | 2 | 0 | 2026-04-12 |
@@ -135,3 +134,9 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | UNKNOWN:hta-eviden | no tests ran in 2.35s | Manual investigation needed | 1 | 0 | 2026-04-09 |
 | UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 1 | 1 | 2026-11-18 |
 | UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 1 | 1 | 2026-11-18 |
+
+## Anti-Recipes (never worked — do NOT retry)
+
+| Recipe | Pattern | Seen | Resolved | Last Seen |
+|--------|---------|------|----------|-----------|
+| CONFIGURATION:overmind-d | py:mkpayload:             outp | 3 | 0 | 2026-12-14 |
