@@ -1,5 +1,15 @@
 # Overmind Wiki Changelog
 
+## 2026-12-16
+
+**Verified:** 42 | **Certified:** 7 | **Rejected:** 7 | **Failed:** 7
+
+### Changes from last night
+- allmeta-work: UNVERIFIED -> FAIL
+- int: UNVERIFIED -> FAIL
+- E156: FAIL -> REJECT
+
+
 ## 2026-12-15
 
 **Verified:** 33 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 2
@@ -305,63 +315,4 @@
 - s1
 - s2
 - Sentinel
-
-
-## 2026-11-09
-
-**Verified:** 50 | **Certified:** 0 | **Rejected:** 1 | **Failed:** 49
-
-### Changes from last night
-- advanced-nma-pooling: CERTIFIED -> FAIL
-- allmeta: UNVERIFIED -> FAIL
-- esc-acs-living-meta: CERTIFIED -> FAIL
-- Finrenone: REJECT -> FAIL
-- idea12: CERTIFIED -> FAIL
-- ipd-meta-pro-link: CERTIFIED -> FAIL
-- KMcurve: CERTIFIED -> FAIL
-- overmind: CERTIFIED -> REJECT
-- prognostic-meta: CERTIFIED -> FAIL
-- superapp: CERTIFIED -> FAIL
-- Dataextractor: CERTIFIED -> FAIL
-- rmstnma: CERTIFIED -> FAIL
-- DTA70: CERTIFIED -> FAIL
-- SheafNMA: UNVERIFIED -> FAIL
-- lec_phase0_project: CERTIFIED -> FAIL
-- metasprint-autopilot: CERTIFIED -> FAIL
-- ipd_qma_project: CERTIFIED -> FAIL
-- EvidenceForecast: CERTIFIED -> FAIL
-- EvidenceOracle: CERTIFIED -> FAIL
-- globalst: CERTIFIED -> FAIL
-- hfpef_registry_synth: CERTIFIED -> FAIL
-- mupirocin-decolonization: UNVERIFIED -> FAIL
-- repo300-ENMA-SNMA: CERTIFIED -> FAIL
-- BayesianMA: CERTIFIED -> FAIL
-- asreview_5star: CERTIFIED -> FAIL
-- metasprint-dose-response: CERTIFIED -> FAIL
-- new-app: CERTIFIED -> FAIL
-- experimental-meta-analysis: CERTIFIED -> FAIL
-- FATIHA_Project: CERTIFIED -> FAIL
-- moonshot-evidence-lab: CERTIFIED -> FAIL
-- NMA: CERTIFIED -> FAIL
-- Transcendent-Meta-Analysis-Lab: CERTIFIED -> FAIL
-- ubcma: CERTIFIED -> FAIL
-- allmeta-pilot: REJECT -> FAIL
-- cardio-ctgov-living-meta-portfolio: CERTIFIED -> FAIL
-- HTA_Evidence_Integrity_Suite: CERTIFIED -> FAIL
-- llm-meta-analysis: CERTIFIED -> FAIL
-- MetaAudit: CERTIFIED -> FAIL
-- metasprintnma: CERTIFIED -> FAIL
-- truthcert-denominator-phase1: CERTIFIED -> FAIL
-- africa-tb-atlas: CERTIFIED -> FAIL
-- metasprint-cardio-universe: CERTIFIED -> FAIL
-- Denominator_Calibrated_Living_NMA: CERTIFIED -> FAIL
-- truthcert-meta2-prototype: CERTIFIED -> FAIL
-- arac: CERTIFIED -> FAIL
-- cora: CERTIFIED -> FAIL
-- ctgov-search-strategies: CERTIFIED -> FAIL
-- GRMA_paper: CERTIFIED -> FAIL
-- GuidelineLag: CERTIFIED -> FAIL
-
-### New projects verified
-- CardioOracle
 

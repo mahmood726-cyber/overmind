@@ -1,13 +1,13 @@
 # NMABayesianalltypes-
 
-**Last verified:** 2026-12-15 03:21 UTC | **Verdict:** FAIL (Single witness: test_suite FAIL)
-**Bundle hash:** 8eb03593709c3abc | **Risk:** high | **Math:** 11
+**Last verified:** 2026-12-16 04:34 UTC | **Verdict:** FAIL (Single witness: test_suite FAIL)
+**Bundle hash:** e7f46f0f404bc40e | **Risk:** high | **Math:** 11
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | FAIL | 6.9s | Error: package 'meta' could not be loaded |
+| test_suite | FAIL | 8.7s | Error: package 'meta' could not be loaded |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
@@ -25,7 +25,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-04 | PASS | 1/6 | 13.7s | 297d22d89790b530 |
 | 2026-12-07 | PASS | 1/6 | 24.4s | f0a2959b761eb3c5 |
 | 2026-12-08 | PASS | 1/6 | 20.8s | 36b6195951f0b31b |
 | 2026-12-09 | PASS | 1/6 | 7.0s | 54269a8ff68f27cf |
@@ -35,6 +34,7 @@
 | 2026-12-13 | PASS | 1/6 | 18.1s | f08bdccd33795c77 |
 | 2026-12-14 | PASS | 1/6 | 7.5s | 349bb99e2108711b |
 | 2026-12-15 | FAIL | 1/6 | 7.0s | 8eb03593709c3abc |
+| 2026-12-16 | FAIL | 1/6 | 8.8s | e7f46f0f404bc40e |
 
 ## Notes
 

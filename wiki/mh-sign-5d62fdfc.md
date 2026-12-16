@@ -1,15 +1,15 @@
 # mh-sign
 
-**Last verified:** 2026-12-08 04:07 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 7114681181d8363e | **Risk:** high | **Math:** 7
+**Last verified:** 2026-12-16 04:34 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 131bcdae088122fa | **Risk:** high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 5.4s | ....................                                                     [100%]
+| test_suite | PASS | 3.4s | ....................                                                     [100%]
  |
-| smoke | FAIL | 43.9s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
+| smoke | FAIL | 25.4s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -32,6 +32,7 @@
 | 2026-11-22 | REJECT | 2/4 | 126.0s | d3435966ada86604 |
 | 2026-11-30 | REJECT | 2/4 | 21.7s | b5b4809c57c8ad02 |
 | 2026-12-08 | REJECT | 2/4 | 49.3s | 7114681181d8363e |
+| 2026-12-16 | REJECT | 2/4 | 28.9s | 131bcdae088122fa |
 
 ## Notes
 

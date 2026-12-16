@@ -7,7 +7,7 @@ Automatically discovered fix recipes from nightly verification outcomes.
 | Recipe | Pattern | Fix | Seen | Resolved | Confidence | Last Seen |
 |--------|---------|-----|------|----------|------------|-----------|
 | UNKNOWN:finrenone- | s\user\AppData\Local\Programs\ | Manual investigation needed | 6 | 1 | 17% | 2026-05-17 |
-| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 73 | 10 | 14% | 2026-12-08 |
+| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 74 | 10 | 14% | 2026-12-15 |
 
 ## Candidates (unproven)
 
@@ -38,6 +38,8 @@ ImportErro | Check if shared is installed: pip install shared | 1 | 0 | 2026-04-
 | DEPENDENCY_ROT:io | io.loaders | Check if io.loaders is installed: pip install io.loaders | 1 | 0 | 2026-04-28 |
 | DEPENDENCY_ROT:kmcurve-68 | import process_pdf
 ImportErro | Check if the missing module is installed: pip install the mi | 1 | 0 | 2026-04-25 |
+| DEPENDENCY_ROT:nmabayesia | Error: package 'meta' could no | Reinstall 'meta' and its dependencies with install.packages( | 1 | 0 | 2026-12-15 |
+| DEPENDENCY_ROT:nmafreq-fd | Error: package or namespace lo | Reinstall readr and its compiled deps (install.packages(c('r | 1 | 0 | 2026-12-15 |
 | DEPENDENCY_ROT:pairwise70 | ============================= | Rerun with 'pytest tests/selenium_comprehensive_test.py' to | 1 | 0 | 2026-12-12 |
 | DEPENDENCY_ROT:selenium_12_user_advanced_journal_review | selenium_12_user_advanced_journal_review | Check if selenium_12_user_advanced_journal_review is install | 1 | 0 | 2026-05-04 |
 | DEPENDENCY_ROT:user-ecc0a | <module>
@@ -134,9 +136,3 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | UNKNOWN:hta-eviden | no tests ran in 2.35s | Manual investigation needed | 1 | 0 | 2026-04-09 |
 | UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 1 | 1 | 2026-11-18 |
 | UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 1 | 1 | 2026-11-18 |
-
-## Anti-Recipes (never worked — do NOT retry)
-
-| Recipe | Pattern | Seen | Resolved | Last Seen |
-|--------|---------|------|----------|-----------|
-| CONFIGURATION:overmind-d | py:mkpayload:             outp | 3 | 0 | 2026-12-14 |
