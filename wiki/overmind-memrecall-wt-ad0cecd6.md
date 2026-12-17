@@ -1,15 +1,15 @@
 # overmind-memrecall-wt
 
-**Last verified:** 2026-12-16 04:34 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
-**Bundle hash:** 3dfbd6e7ee13231e | **Risk:** high | **Math:** 13
+**Last verified:** 2026-12-17 03:08 UTC | **Verdict:** UNVERIFIED (2/2 witnesses PASS but numerical witness SKIPPED (baseline missing) — NOT a release pass)
+**Bundle hash:** 58559e95da792932 | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 11.4s | .....                                                                    [100%]
+| test_suite | PASS | 11.0s | .....                                                                    [100%]
  |
-| smoke | PASS | 15.5s | 40 modules imported OK |
+| smoke | PASS | 11.0s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-07 | UNVERIFIED | 2/6 | 55.0s | 966a5730cf54c1a4 |
 | 2026-12-08 | UNVERIFIED | 2/6 | 38.3s | 074b72674e9a46ce |
 | 2026-12-09 | UNVERIFIED | 2/6 | 43.1s | 79f69d2c56ce7018 |
 | 2026-12-10 | UNVERIFIED | 2/6 | 24.4s | fdc9af94d04985ae |
@@ -36,3 +35,4 @@
 | 2026-12-14 | UNVERIFIED | 2/6 | 21.5s | 9f4f97511a9540c0 |
 | 2026-12-15 | UNVERIFIED | 2/6 | 25.9s | 217f335635692152 |
 | 2026-12-16 | UNVERIFIED | 2/6 | 26.9s | 3dfbd6e7ee13231e |
+| 2026-12-17 | UNVERIFIED | 2/6 | 22.0s | 58559e95da792932 |

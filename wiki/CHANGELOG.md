@@ -1,5 +1,15 @@
 # Overmind Wiki Changelog
 
+## 2026-12-17
+
+**Verified:** 31 | **Certified:** 8 | **Rejected:** 0 | **Failed:** 0
+
+### Changes from last night
+- NMABayesianalltypes-: FAIL -> PASS
+- NMAfreq: FAIL -> PASS
+- FragilityAtlas: REJECT -> CERTIFIED
+
+
 ## 2026-12-16
 
 **Verified:** 42 | **Certified:** 7 | **Rejected:** 7 | **Failed:** 7
@@ -256,63 +266,4 @@
 - NICECardiology
 - PredictionGap
 - trial-transportability-atlas
-
-
-## 2026-11-09
-
-**Verified:** 50 | **Certified:** 7 | **Rejected:** 13 | **Failed:** 11
-
-### Changes from last night
-- allmeta: FAIL -> REJECT
-- nma: FAIL -> REJECT
-- llm-meta-analysis: FAIL -> REJECT
-- MetaAudit: FAIL -> REJECT
-
-### New projects verified
-- advanced-evidence-lab
-- allmeta-work
-- int
-- overmind
-- PrognosticMeta
-- rapidmeta-finerenone
-- _rmf-live-fix
-- clone-verify
-- allmeta-est-v3
-- E156
-- e156-ecosystem-starter
-- e1b
-- verify-089
-- 786-MIII-Meta-analysis
-- c1
-- c2
-- cardiosynth
-- gate-overmind
-- overmind-hardening-wt
-- overmind-memrecall-wt
-- overmind-quorum-wt
-- overmind-treekill-wt
-- _premerge-verify
-- e84
-- RMSTmeta
-- NMABayesianalltypes-
-- captain3
-- forest
-- meta-harness
-- mh210
-- Pairwise70
-- e1a
-- e1c
-- e156-student-starter
-- Fatiha
-- MissionCritical
-- captain2
-- Living metas
-- Metadta
-- mh-sign
-- AlBurhan
-- fix-eol
-- gate-sentinel
-- s1
-- s2
-- Sentinel
 

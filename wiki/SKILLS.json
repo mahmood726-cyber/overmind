@@ -16,7 +16,10 @@
       "tags": [
         "TIMEOUT",
         "timed out"
-      ]
+      ],
+      "trusted": false,
+      "promoted_ts": 0.0,
+      "verified_in_manual_run": false
     },
     {
       "skill_id": "UNKNOWN:finrenone-",
@@ -34,7 +37,52 @@
       "tags": [
         "UNKNOWN",
         "s\\user\\AppData\\Local"
-      ]
+      ],
+      "trusted": false,
+      "promoted_ts": 0.0,
+      "verified_in_manual_run": false
+    },
+    {
+      "skill_id": "UNKNOWN:nmabayesia",
+      "failure_type": "UNKNOWN",
+      "pattern": "Error: package 'meta' could no",
+      "description": "Fix UNKNOWN: Manual investigation needed",
+      "fix_script": "Manual investigation needed",
+      "abstract_strategy": "UNKNOWN \u2192 Manual investigation needed",
+      "confidence": 0.5,
+      "durability": 1.0,
+      "contrastive_diff": "",
+      "times_used": 0,
+      "times_succeeded": 0,
+      "created_from_recipe": "UNKNOWN:nmabayesia",
+      "tags": [
+        "UNKNOWN",
+        "Error: package 'meta"
+      ],
+      "trusted": false,
+      "promoted_ts": 0.0,
+      "verified_in_manual_run": false
+    },
+    {
+      "skill_id": "UNKNOWN:nmafreq-fd",
+      "failure_type": "UNKNOWN",
+      "pattern": "Error: package or namespace lo",
+      "description": "Fix UNKNOWN: Manual investigation needed",
+      "fix_script": "Manual investigation needed",
+      "abstract_strategy": "UNKNOWN \u2192 Manual investigation needed",
+      "confidence": 0.5,
+      "durability": 1.0,
+      "contrastive_diff": "",
+      "times_used": 0,
+      "times_succeeded": 0,
+      "created_from_recipe": "UNKNOWN:nmafreq-fd",
+      "tags": [
+        "UNKNOWN",
+        "Error: package or na"
+      ],
+      "trusted": false,
+      "promoted_ts": 0.0,
+      "verified_in_manual_run": false
     }
   ]
 }
