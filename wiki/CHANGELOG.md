@@ -1,5 +1,13 @@
 # Overmind Wiki Changelog
 
+## 2026-12-18
+
+**Verified:** 31 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
+
+### Changes from last night
+- FragilityAtlas: CERTIFIED -> REJECT
+
+
 ## 2026-12-17
 
 **Verified:** 31 | **Certified:** 8 | **Rejected:** 0 | **Failed:** 0
@@ -239,31 +247,4 @@
 ### Changes from last night
 - E156: FAIL -> REJECT
 - retraction-gravity: REJECT -> CERTIFIED
-
-
-## 2026-11-10
-
-**Verified:** 50 | **Certified:** 6 | **Rejected:** 13 | **Failed:** 6
-
-### Changes from last night
-- E156: REJECT -> FAIL
-
-### New projects verified
-- shahzaib-icu-landscape
-- Tower
-- e156-ecosystem-starter
-- 786-NMA
-- LivingNMA
-- NMAfreq
-- 786-MIII-Mean-single-group
-- MendelianMR
-- retraction-gravity
-- SafetyMA
-- KMextract
-- PredModelMA
-- Bayesian-LLM
-- FragilityAtlas
-- NICECardiology
-- PredictionGap
-- trial-transportability-atlas
 

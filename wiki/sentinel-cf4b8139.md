@@ -1,15 +1,15 @@
 # Sentinel
 
-**Last verified:** 2026-12-17 03:08 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
-**Bundle hash:** 7d92151d287dafe3 | **Risk:** high | **Math:** 3
+**Last verified:** 2026-12-18 03:08 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS)
+**Bundle hash:** 91628163323f9fb3 | **Risk:** high | **Math:** 3
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 11.2s | ============================= test session starts =============================
+| test_suite | PASS | 12.1s | ============================= test session starts =============================
  |
-| smoke | PASS | 7.2s | 40 modules imported OK |
+| smoke | PASS | 5.8s | 40 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-08 | CERTIFIED | 2/4 | 42.1s | 4c468e995112c7b4 |
 | 2026-12-09 | CERTIFIED | 2/4 | 18.7s | 90914ff8538813c2 |
 | 2026-12-10 | CERTIFIED | 2/4 | 15.6s | 98862b9862982039 |
 | 2026-12-11 | CERTIFIED | 2/4 | 16.1s | 46deb28fecdfcf85 |
@@ -34,3 +33,4 @@
 | 2026-12-15 | CERTIFIED | 2/4 | 25.7s | 70deb800e9587062 |
 | 2026-12-16 | CERTIFIED | 2/4 | 30.9s | bf8c9ae824a9963c |
 | 2026-12-17 | CERTIFIED | 2/4 | 18.5s | 7d92151d287dafe3 |
+| 2026-12-18 | CERTIFIED | 2/4 | 17.9s | 91628163323f9fb3 |
