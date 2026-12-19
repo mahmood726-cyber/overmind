@@ -1,15 +1,15 @@
 # FragilityAtlas
 
-**Last verified:** 2026-12-18 03:08 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** 3f1935847e862a93 | **Risk:** medium_high | **Math:** 4
+**Last verified:** 2026-12-19 03:07 UTC | **Verdict:** CERTIFIED (2/2 witnesses agree PASS (upgraded after retry))
+**Bundle hash:** 49ca14ca195ad082 | **Risk:** medium_high | **Math:** 4
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 3.4s | ...............                                                          [100%]
+| test_suite | PASS | 3.0s | ...............                                                          [100%]
  |
-| smoke | FAIL | 38.5s | py:generate_figures: import timed out |
+| smoke | PASS | 33.5s | 20 modules imported OK |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-02 | REJECT | 2/4 | 59.4s | 59855699be06a19f |
 | 2026-12-03 | REJECT | 2/4 | 52.6s | 661aea2fbb97f20a |
 | 2026-12-04 | REJECT | 2/4 | 92.1s | 1ef3af66f11031b4 |
 | 2026-12-12 | CERTIFIED | 2/4 | 34.4s | 439f25934f4b7974 |
@@ -34,9 +33,4 @@
 | 2026-12-16 | REJECT | 2/4 | 46.1s | fd98571741f0dbac |
 | 2026-12-17 | CERTIFIED | 2/4 | 36.6s | 4ce6b3b8cc2924f3 |
 | 2026-12-18 | REJECT | 2/4 | 41.8s | 3f1935847e862a93 |
-
-## Notes
-
-Witnesses disagree: test_suite PASS vs smoke FAIL
-
-**smoke:** py:generate_figures: import timed out
+| 2026-12-19 | CERTIFIED | 2/4 | 36.4s | 49ca14ca195ad082 |
