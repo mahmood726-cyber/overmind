@@ -1,5 +1,13 @@
 # Overmind Wiki Changelog
 
+## 2026-12-20
+
+**Verified:** 38 | **Certified:** 7 | **Rejected:** 6 | **Failed:** 2
+
+### Changes from last night
+- FragilityAtlas: CERTIFIED -> REJECT
+
+
 ## 2026-12-19
 
 **Verified:** 31 | **Certified:** 8 | **Rejected:** 0 | **Failed:** 0
@@ -241,9 +249,4 @@
 
 ### Changes from last night
 - E156: REJECT -> FAIL
-
-
-## 2026-11-14
-
-**Verified:** 37 | **Certified:** 7 | **Rejected:** 5 | **Failed:** 0
 

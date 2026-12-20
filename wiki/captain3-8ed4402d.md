@@ -1,15 +1,15 @@
 # captain3
 
-**Last verified:** 2026-12-12 03:12 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** c31f04d70f74b271 | **Risk:** high | **Math:** 10
+**Last verified:** 2026-12-20 03:21 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 7357dc753f140a1c | **Risk:** high | **Math:** 10
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 3.4s | ....................                                                     [100%]
+| test_suite | PASS | 14.4s | ....................                                                     [100%]
  |
-| smoke | FAIL | 31.0s | py:evidence.glp1_adjudication.build_decisions: import timed out |
+| smoke | FAIL | 38.3s | py:evidence.glp1_adjudication.build_decisions: import timed out |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 | numerical | SKIP | 0.0s | skipped |
@@ -33,6 +33,7 @@
 | 2026-11-27 | REJECT | 2/6 | 71.4s | 3381820d75bcc44d |
 | 2026-12-04 | REJECT | 2/6 | 46.5s | 80ff1c054e6bff00 |
 | 2026-12-12 | REJECT | 2/6 | 34.5s | c31f04d70f74b271 |
+| 2026-12-20 | REJECT | 2/6 | 52.8s | 7357dc753f140a1c |
 
 ## Notes
 

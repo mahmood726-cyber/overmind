@@ -1,13 +1,13 @@
 # KMextract
 
-**Last verified:** 2026-12-19 03:07 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 9a566199f5a5d6cb | **Risk:** medium_high | **Math:** 5
+**Last verified:** 2026-12-20 03:21 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** fbf0e06ffbef3d9b | **Risk:** medium_high | **Math:** 5
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.4s | ...                                                                      [100%]
+| test_suite | PASS | 3.2s | ...                                                                      [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-10 | PASS | 1/4 | 1.4s | fd1e54e13a02ef94 |
 | 2026-12-11 | PASS | 1/4 | 1.4s | 01f14c9cf45738f3 |
 | 2026-12-12 | PASS | 1/4 | 1.4s | cdd5432d79d70e8c |
 | 2026-12-13 | PASS | 1/4 | 1.4s | 9b0b2da1d15b498f |
@@ -34,3 +33,4 @@
 | 2026-12-17 | PASS | 1/4 | 1.4s | e367fe288a498334 |
 | 2026-12-18 | PASS | 1/4 | 1.6s | 1f6cd7ede0236f9e |
 | 2026-12-19 | PASS | 1/4 | 1.4s | 9a566199f5a5d6cb |
+| 2026-12-20 | PASS | 1/4 | 3.2s | fbf0e06ffbef3d9b |
