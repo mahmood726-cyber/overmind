@@ -1,5 +1,14 @@
 # Overmind Wiki Changelog
 
+## 2026-12-23
+
+**Verified:** 31 | **Certified:** 8 | **Rejected:** 0 | **Failed:** 0
+
+### Changes from last night
+- FragilityAtlas: REJECT -> CERTIFIED
+- trial-transportability-atlas: REJECT -> CERTIFIED
+
+
 ## 2026-12-22
 
 **Verified:** 31 | **Certified:** 6 | **Rejected:** 2 | **Failed:** 0
@@ -241,12 +250,4 @@
 ## 2026-11-17
 
 **Verified:** 33 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
-
-
-## 2026-11-16
-
-**Verified:** 33 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
-
-### Changes from last night
-- E156: FAIL -> REJECT
 
