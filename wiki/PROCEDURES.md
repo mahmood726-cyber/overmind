@@ -8,8 +8,8 @@ Automatically discovered fix recipes from nightly verification outcomes.
 |--------|---------|-----|------|----------|------------|-----------|
 | UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 2 | 2 | 100% | 2026-12-16 |
 | UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 2 | 2 | 100% | 2026-12-16 |
+| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 83 | 14 | 17% | 2026-12-22 |
 | UNKNOWN:finrenone- | s\user\AppData\Local\Programs\ | Manual investigation needed | 6 | 1 | 17% | 2026-05-17 |
-| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 83 | 12 | 15% | 2026-12-22 |
 
 ## Candidates (unproven)
 
