@@ -1,13 +1,13 @@
 # MendelianMR
 
-**Last verified:** 2026-12-24 03:54 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 5d158e86a25fc69b | **Risk:** medium_high | **Math:** 6
+**Last verified:** 2026-12-25 03:09 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 8b2d2fa242682d2c | **Risk:** medium_high | **Math:** 6
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.5s | ...                                                                      [100%]
+| test_suite | PASS | 1.9s | ...                                                                      [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-14 | PASS | 1/4 | 1.5s | eb01a4cf5f117c5d |
 | 2026-12-15 | PASS | 1/4 | 1.9s | d3a2e1b24024d7f0 |
 | 2026-12-16 | PASS | 1/4 | 1.5s | a43b2e6e8c1d453a |
 | 2026-12-17 | PASS | 1/4 | 1.4s | 9aa46eb731b5127e |
@@ -34,3 +33,4 @@
 | 2026-12-22 | PASS | 1/4 | 5.6s | edebff1a59719f4c |
 | 2026-12-23 | PASS | 1/4 | 1.6s | 9952b830b5bfa5b9 |
 | 2026-12-24 | PASS | 1/4 | 2.5s | 5d158e86a25fc69b |
+| 2026-12-25 | PASS | 1/4 | 1.9s | 8b2d2fa242682d2c |

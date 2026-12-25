@@ -1,5 +1,10 @@
 # Overmind Wiki Changelog
 
+## 2026-12-25
+
+**Verified:** 33 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
+
+
 ## 2026-12-24
 
 **Verified:** 42 | **Certified:** 7 | **Rejected:** 6 | **Failed:** 4
@@ -245,15 +250,4 @@
 - allmeta-work: REJECT -> UNVERIFIED
 - NMABayesianalltypes-: FAIL -> PASS
 - NMAfreq: FAIL -> PASS
-
-
-## 2026-11-18
-
-**Verified:** 33 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 3
-
-### Changes from last night
-- allmeta-work: UNVERIFIED -> REJECT
-- E156: REJECT -> FAIL
-- NMABayesianalltypes-: PASS -> FAIL
-- NMAfreq: PASS -> FAIL
 
