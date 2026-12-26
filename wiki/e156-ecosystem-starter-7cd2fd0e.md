@@ -1,13 +1,13 @@
 # e156-ecosystem-starter
 
-**Last verified:** 2026-12-25 03:09 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** e654b17688dcdce8 | **Risk:** medium_high | **Math:** 8
+**Last verified:** 2026-12-26 03:08 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** f018dc6fe63a43c7 | **Risk:** medium_high | **Math:** 8
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 4.4s | ........................................................................ [ 69%]
+| test_suite | PASS | 2.5s | ........................................................................ [ 69%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-15 | PASS | 1/4 | 3.1s | 47404bf9651ffefd |
 | 2026-12-16 | PASS | 1/4 | 5.5s | eecab034c821b260 |
 | 2026-12-17 | PASS | 1/4 | 2.6s | c9c11acf67a25737 |
 | 2026-12-18 | PASS | 1/4 | 3.0s | b4a5e7697f34ad39 |
@@ -34,3 +33,4 @@
 | 2026-12-23 | PASS | 1/4 | 3.4s | b24c46900c81ba2d |
 | 2026-12-24 | PASS | 1/4 | 4.8s | abdeb08db7f6af69 |
 | 2026-12-25 | PASS | 1/4 | 4.4s | e654b17688dcdce8 |
+| 2026-12-26 | PASS | 1/4 | 2.6s | f018dc6fe63a43c7 |

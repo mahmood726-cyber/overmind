@@ -1,13 +1,13 @@
 # 786-MIII-Meta-analysis
 
-**Last verified:** 2026-12-25 03:09 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 6b853a1a1ef2cac9 | **Risk:** high | **Math:** 13
+**Last verified:** 2026-12-26 03:08 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** 30fd96586886e076 | **Risk:** high | **Math:** 13
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 1.9s | ..                                                                       [100%]
+| test_suite | PASS | 1.4s | ..                                                                       [100%]
  |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-15 | PASS | 1/6 | 1.6s | 9f4799ac4c7a9514 |
 | 2026-12-16 | PASS | 1/6 | 1.6s | e1a6a16bc6fc4170 |
 | 2026-12-17 | PASS | 1/6 | 1.4s | ed42c1a537555a73 |
 | 2026-12-18 | PASS | 1/6 | 1.4s | fa808022e0f3135c |
@@ -36,3 +35,4 @@
 | 2026-12-23 | PASS | 1/6 | 1.6s | 46bd75ec33207984 |
 | 2026-12-24 | PASS | 1/6 | 3.0s | 45ec6f8216ef88ea |
 | 2026-12-25 | PASS | 1/6 | 1.9s | 6b853a1a1ef2cac9 |
+| 2026-12-26 | PASS | 1/6 | 1.4s | 30fd96586886e076 |

@@ -1,15 +1,13 @@
 # NMABayesianalltypes-
 
-**Last verified:** 2026-12-25 03:09 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 60e1f02084664499 | **Risk:** high | **Math:** 11
+**Last verified:** 2026-12-26 03:08 UTC | **Verdict:** FAIL (Single witness: test_suite FAIL)
+**Bundle hash:** 157e25241f3edf58 | **Risk:** high | **Math:** 11
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 9.1s | test_nma.R: all netmeta smoke-test checks PASSED
-  treatments=3 comparisons=6
-   |
+| test_suite | FAIL | 8.5s | Error: package 'meta' could not be loaded |
 | smoke | SKIP | 0.0s | skipped |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
@@ -27,7 +25,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-15 | FAIL | 1/6 | 7.0s | 8eb03593709c3abc |
 | 2026-12-16 | FAIL | 1/6 | 8.8s | e7f46f0f404bc40e |
 | 2026-12-17 | PASS | 1/6 | 13.7s | a0cbe8fc85046841 |
 | 2026-12-18 | PASS | 1/6 | 9.6s | b220f722c8362048 |
@@ -37,3 +34,15 @@
 | 2026-12-23 | PASS | 1/6 | 21.8s | c9bb859a6fae3d5d |
 | 2026-12-24 | PASS | 1/6 | 15.2s | 825de35ed6a4b46f |
 | 2026-12-25 | PASS | 1/6 | 9.1s | 60e1f02084664499 |
+| 2026-12-26 | FAIL | 1/6 | 8.5s | 157e25241f3edf58 |
+
+## Notes
+
+Single witness: test_suite FAIL
+
+**test_suite:** Error: package 'meta' could not be loaded
+In addition: Warning messages:
+1: package 'netmeta' was built under R version 4.6.2 
+2: package 'meta' was built under R version 4.6.2 
+Execution halted
+

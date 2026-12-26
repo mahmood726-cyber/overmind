@@ -8,8 +8,8 @@ Automatically discovered fix recipes from nightly verification outcomes.
 |--------|---------|-----|------|----------|------------|-----------|
 | UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 2 | 2 | 100% | 2026-12-16 |
 | UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 2 | 2 | 100% | 2026-12-16 |
-| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 86 | 14 | 17% | 2026-12-24 |
 | UNKNOWN:finrenone- | s\user\AppData\Local\Programs\ | Manual investigation needed | 6 | 1 | 17% | 2026-05-17 |
+| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 87 | 14 | 16% | 2026-12-25 |
 
 ## Candidates (unproven)
 
@@ -97,7 +97,6 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | TIMEOUT:dta70-4451 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
 | TIMEOUT:dta70-4b17 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-08 |
 | TIMEOUT:e156-7d864 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-10 |
-| TIMEOUT:e156-7d864 | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-12-24 |
 | TIMEOUT:esc-acs-li | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:evidence-i | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-15 |
 | TIMEOUT:evidencefo | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-11-09 |
