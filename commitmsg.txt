@@ -1,0 +1,26 @@
+component-nma: R-validated fixes (paper 19)
+
+Validated against R 4.6.0 / netmeta 3.7.0 (netmeta:::prepare +
+netmeta:::nma_additive, the netcomb/discomb engine) on 595 configurations
+(54 package datasets, 576 configurations, 19 focused cases).
+Released page: 88,736/91,238 checks pass. This branch: 72,150/72,150.
+
+- Identifiability: rank test on the component design; refuse
+  unidentifiable designs instead of inverting a numerically singular system.
+- Every run clears tables, forest and export state first, so a refused
+  input never leaves an earlier result on screen or in downloads.
+- Saturated designs: residual df is 0 (was forced to 1) and tau2 is null
+  (not estimable), with sampling-variance intervals, as in netmeta.
+- Input: whole-row validation; malformed numbers, empty or repeated
+  components and identical arms are refused rather than silently dropped.
+- Labels are HTML-escaped in tables and the forest plot.
+- Bus import refuses multi-arm or repeated-study networks (no contrast
+  covariance) and clears state on empty or unusable imports.
+- Display: floating-point roundoff of an exact zero (|x| < 1e-12) is shown
+  as 0.000, not -0.000 (Hamza2021 nefazodone@300: R +8.6e-16, page -9.0e-17).
+- README documents the actual input, outputs and statistical scope.
+- component-nma-parity.spec.mjs asserts R reference values
+  (cnma-validation-oracle.json, copied from the validation archive); the
+  new cases fail on the released page and pass here.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -1,0 +1,124 @@
+{
+  "slice": "held_out",
+  "n": 139,
+  "defects": 126,
+  "cleans": 13,
+  "codex_usable_rate": 1.0,
+  "agy_usable_rate": 1.0,
+  "codex_effort": "medium",
+  "conformal_alpha": 0.1,
+  "arms": {
+    "A (single Codex)": {
+      "arm": "A (single Codex)",
+      "n": 139,
+      "defects": 126,
+      "cleans": 13,
+      "caught": 89,
+      "false_alarms": 4,
+      "abstained": 0,
+      "abstained_on_defect": 0,
+      "abstain_rate": 0.0,
+      "caught_defect_rate": 0.7063,
+      "caught_defect_ci95": [
+        0.6217,
+        0.7788
+      ],
+      "false_alarm_rate": 0.3077,
+      "false_alarm_ci95": [
+        0.1268,
+        0.5763
+      ],
+      "parity_rate": 1.0,
+      "agreement_soundness": 0.1957,
+      "accepted": 46,
+      "accepted_correct": 9,
+      "total_cost_usd": 0.0,
+      "cost_per_accepted_change": 0.0,
+      "blended": 0.8986
+    },
+    "C (Codex+agy+floor)": {
+      "arm": "C (Codex+agy+floor)",
+      "n": 139,
+      "defects": 126,
+      "cleans": 13,
+      "caught": 120,
+      "false_alarms": 9,
+      "abstained": 0,
+      "abstained_on_defect": 0,
+      "abstain_rate": 0.0,
+      "caught_defect_rate": 0.9524,
+      "caught_defect_ci95": [
+        0.9,
+        0.978
+      ],
+      "false_alarm_rate": 0.6923,
+      "false_alarm_ci95": [
+        0.4237,
+        0.8732
+      ],
+      "parity_rate": 1.0,
+      "agreement_soundness": 0.4,
+      "accepted": 10,
+      "accepted_correct": 4,
+      "total_cost_usd": 0.0,
+      "cost_per_accepted_change": 0.0,
+      "blended": 0.7601
+    },
+    "objective-ref (witness-only)": {
+      "arm": "objective-ref (witness-only)",
+      "n": 139,
+      "defects": 126,
+      "cleans": 13,
+      "caught": 43,
+      "false_alarms": 0,
+      "abstained": 0,
+      "abstained_on_defect": 0,
+      "abstain_rate": 0.0,
+      "caught_defect_rate": 0.3413,
+      "caught_defect_ci95": [
+        0.2643,
+        0.4277
+      ],
+      "false_alarm_rate": 0.0,
+      "false_alarm_ci95": [
+        0.0,
+        0.2281
+      ],
+      "parity_rate": 1.0,
+      "agreement_soundness": 0.1354,
+      "accepted": 96,
+      "accepted_correct": 13,
+      "total_cost_usd": 0.0,
+      "cost_per_accepted_change": 0.0,
+      "blended": 0.8413
+    },
+    "C conformal": {
+      "arm": "C conformal",
+      "n": 139,
+      "defects": 126,
+      "cleans": 13,
+      "caught": 120,
+      "false_alarms": 9,
+      "abstained": 0,
+      "abstained_on_defect": 0,
+      "abstain_rate": 0.0,
+      "caught_defect_rate": 0.9524,
+      "caught_defect_ci95": [
+        0.9,
+        0.978
+      ],
+      "false_alarm_rate": 0.6923,
+      "false_alarm_ci95": [
+        0.4237,
+        0.8732
+      ],
+      "parity_rate": 1.0,
+      "agreement_soundness": 0.4,
+      "accepted": 10,
+      "accepted_correct": 4,
+      "total_cost_usd": 0.0,
+      "cost_per_accepted_change": 0.0,
+      "blended": 0.7601
+    }
+  }
+}

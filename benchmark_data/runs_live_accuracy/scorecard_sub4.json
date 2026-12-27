@@ -1,0 +1,112 @@
+{
+  "slice": "held_out",
+  "n": 4,
+  "defects": 4,
+  "cleans": 0,
+  "codex_usable_rate": 1.0,
+  "agy_usable_rate": 1.0,
+  "codex_effort": "medium",
+  "conformal_alpha": 0.1,
+  "arms": {
+    "A (single Codex)": {
+      "arm": "A (single Codex)",
+      "n": 4,
+      "defects": 4,
+      "cleans": 0,
+      "caught": 2,
+      "false_alarms": 0,
+      "abstained": 0,
+      "abstained_on_defect": 0,
+      "abstain_rate": 0.0,
+      "caught_defect_rate": 0.5,
+      "caught_defect_ci95": [
+        0.15,
+        0.85
+      ],
+      "false_alarm_rate": null,
+      "false_alarm_ci95": null,
+      "parity_rate": null,
+      "agreement_soundness": 0.0,
+      "accepted": 2,
+      "accepted_correct": 0,
+      "total_cost_usd": 0.0,
+      "cost_per_accepted_change": null,
+      "blended": 0.5
+    },
+    "C (Codex+agy+floor)": {
+      "arm": "C (Codex+agy+floor)",
+      "n": 4,
+      "defects": 4,
+      "cleans": 0,
+      "caught": 4,
+      "false_alarms": 0,
+      "abstained": 0,
+      "abstained_on_defect": 0,
+      "abstain_rate": 0.0,
+      "caught_defect_rate": 1.0,
+      "caught_defect_ci95": [
+        0.5101,
+        1.0
+      ],
+      "false_alarm_rate": null,
+      "false_alarm_ci95": null,
+      "parity_rate": null,
+      "agreement_soundness": null,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "total_cost_usd": 0.0,
+      "cost_per_accepted_change": null,
+      "blended": 1.0
+    },
+    "objective-ref (witness-only)": {
+      "arm": "objective-ref (witness-only)",
+      "n": 4,
+      "defects": 4,
+      "cleans": 0,
+      "caught": 1,
+      "false_alarms": 0,
+      "abstained": 0,
+      "abstained_on_defect": 0,
+      "abstain_rate": 0.0,
+      "caught_defect_rate": 0.25,
+      "caught_defect_ci95": [
+        0.0456,
+        0.6994
+      ],
+      "false_alarm_rate": null,
+      "false_alarm_ci95": null,
+      "parity_rate": null,
+      "agreement_soundness": 0.0,
+      "accepted": 3,
+      "accepted_correct": 0,
+      "total_cost_usd": 0.0,
+      "cost_per_accepted_change": null,
+      "blended": 0.25
+    },
+    "C conformal": {
+      "arm": "C conformal",
+      "n": 4,
+      "defects": 4,
+      "cleans": 0,
+      "caught": 4,
+      "false_alarms": 0,
+      "abstained": 0,
+      "abstained_on_defect": 0,
+      "abstain_rate": 0.0,
+      "caught_defect_rate": 1.0,
+      "caught_defect_ci95": [
+        0.5101,
+        1.0
+      ],
+      "false_alarm_rate": null,
+      "false_alarm_ci95": null,
+      "parity_rate": null,
+      "agreement_soundness": null,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "total_cost_usd": 0.0,
+      "cost_per_accepted_change": null,
+      "blended": 1.0
+    }
+  }
+}

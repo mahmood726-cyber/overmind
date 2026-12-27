@@ -1,0 +1,765 @@
+{
+  "advanced-nma-pooling-6e3c8bdb": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794176681.4551551
+  },
+  "allmeta-cd17b621": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "import_error",
+    "opened_at": 1798081597.312145,
+    "last_attempt": 1798081597.312149
+  },
+  "cardiooracle-16b533b0": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794178372.144776
+  },
+  "esc-acs-living-meta-dab41ea9": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794179617.9253895
+  },
+  "finrenone-6ecf3ec7": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794180832.432329
+  },
+  "idea12-59249342": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794181348.792227
+  },
+  "ipd-meta-pro-link-40520491": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794181824.1699204
+  },
+  "kmcurve-6819402d": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794181919.226195
+  },
+  "overmind-b3047661": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_executable",
+    "opened_at": 0.0,
+    "last_attempt": 1794182196.3345947
+  },
+  "prognostic-meta-5028c26a": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182226.790328
+  },
+  "superapp-3b1c175f": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182232.1372209
+  },
+  "dataextractor-9c5488b5": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182238.7009737
+  },
+  "rmstnma-13acbe1e": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182245.0710275
+  },
+  "dta70-4451dfb5": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182250.9553728
+  },
+  "sheafnma-610202bc": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182257.0001588
+  },
+  "lec-phase0-project-b7f5a7f7": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182263.6049998
+  },
+  "metasprint-autopilot-747b492b": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182270.7457054
+  },
+  "ipd-qma-project-b5694da4": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182276.9306612
+  },
+  "evidenceforecast-970b7b59": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182282.9657943
+  },
+  "evidenceoracle-b78b3965": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182287.3783383
+  },
+  "globalst-5d1477cf": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182296.045491
+  },
+  "hfpef-registry-synth-65970c56": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182304.1541078
+  },
+  "mupirocin-decolonization-1b19d1d8": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182313.9895117
+  },
+  "repo300-enma-snma-a0216745": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182345.5607548
+  },
+  "bayesianma-240f4a74": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182349.873167
+  },
+  "asreview-5star-8400d8d7": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182353.762608
+  },
+  "metasprint-dose-response-1819ced5": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182357.8837876
+  },
+  "new-app-a051eaea": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182362.8048584
+  },
+  "experimental-meta-analysis-37d6e8a1": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182367.4959626
+  },
+  "fatiha-project-a8ec1065": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182373.4454281
+  },
+  "moonshot-evidence-lab-84ef000a": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182379.7654645
+  },
+  "nma-a6e8ac00": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "timeout",
+    "opened_at": 1798081662.0728545,
+    "last_attempt": 1798081662.0728557
+  },
+  "transcendent-meta-analysis-lab-dda9f9d3": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182395.135358
+  },
+  "ubcma-42306ffe": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182399.9222934
+  },
+  "allmeta-pilot-9dbb995c": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182413.4790154
+  },
+  "cardio-ctgov-living-meta-portfolio-10874f1d": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182428.2373335
+  },
+  "hta-evidence-integrity-suite-dc1fe6c7": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182433.66502
+  },
+  "llm-meta-analysis-8e261d9f": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "timeout",
+    "opened_at": 0.0,
+    "last_attempt": 1794194672.9618292
+  },
+  "metaaudit-b111c205": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "missing_executable",
+    "opened_at": 1797736274.6621115,
+    "last_attempt": 1797736274.6621122
+  },
+  "metasprintnma-e8770e5e": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182452.8780766
+  },
+  "truthcert-denominator-phase1-9b039a8d": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182462.1006968
+  },
+  "africa-tb-atlas-0b748b0b": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182469.8458836
+  },
+  "metasprint-cardio-universe-c652825d": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182475.9541016
+  },
+  "denominator-calibrated-living-nma-c76e28d9": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182481.6402502
+  },
+  "truthcert-meta2-prototype-eec7d00d": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182489.6959248
+  },
+  "arac-2b2bdcce": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182496.4364033
+  },
+  "cora-bee5b9ac": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182502.0570073
+  },
+  "ctgov-search-strategies-b6ea3be1": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182507.3795333
+  },
+  "grma-paper-c4737385": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182514.8444731
+  },
+  "guidelinelag-f1281699": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_path",
+    "opened_at": 0.0,
+    "last_attempt": 1794182527.277938
+  },
+  "advanced-evidence-lab-e9d53cc8": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "allmeta-work-49947ce0": {
+    "state": "HALF_OPEN",
+    "consecutive_fails": 6,
+    "failure_class": "timeout",
+    "opened_at": 1797391290.1646993,
+    "last_attempt": 1797391290.1647153
+  },
+  "int-8037cb84": {
+    "state": "HALF_OPEN",
+    "consecutive_fails": 5,
+    "failure_class": "timeout",
+    "opened_at": 1797393337.039551,
+    "last_attempt": 1797393337.0395525
+  },
+  "overmind-d047881d": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "missing_baseline",
+    "opened_at": 1797829230.0996125,
+    "last_attempt": 1797829230.0996218
+  },
+  "prognosticmeta-127ff3ec": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "FAIL",
+    "opened_at": 0.0,
+    "last_attempt": 1795926654.4877846
+  },
+  "rapidmeta-finerenone-564d8613": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "timeout",
+    "opened_at": 1798081333.1356041,
+    "last_attempt": 1798081333.1356056
+  },
+  "rmf-live-fix-95930a8d": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "timeout",
+    "opened_at": 1798081374.1272821,
+    "last_attempt": 1798081374.127286
+  },
+  "clone-verify-375e78ee": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "import_error",
+    "opened_at": 1798081723.5325718,
+    "last_attempt": 1798081723.5325735
+  },
+  "allmeta-est-v3-19042f62": {
+    "state": "HALF_OPEN",
+    "consecutive_fails": 3,
+    "failure_class": "timeout",
+    "opened_at": 1796612485.1619315,
+    "last_attempt": 1796612485.1619287
+  },
+  "e156-7d864d7d": {
+    "state": "OPEN",
+    "consecutive_fails": 7,
+    "failure_class": "FAIL",
+    "opened_at": 1798083591.0305035,
+    "last_attempt": 1798083591.0305047
+  },
+  "e156-ecosystem-starter-fcfa3917": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_module",
+    "opened_at": 0.0,
+    "last_attempt": 1794193917.1066506
+  },
+  "e1b-29b2ad01": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_module",
+    "opened_at": 0.0,
+    "last_attempt": 1794193953.14403
+  },
+  "verify-089-31719d47": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_module",
+    "opened_at": 0.0,
+    "last_attempt": 1794193986.1968443
+  },
+  "786-miii-meta-analysis-ad0bc1ed": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 1795322730.6102958
+  },
+  "c1-96ca63f0": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "c2-63f93bbb": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "cardiosynth-bef4cec1": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 1795322981.2255328
+  },
+  "gate-overmind-59505135": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "overmind-hardening-wt-4378c835": {
+    "state": "HALF_OPEN",
+    "consecutive_fails": 3,
+    "failure_class": "timeout",
+    "opened_at": 1796543314.676546,
+    "last_attempt": 1796543314.676543
+  },
+  "overmind-memrecall-wt-ad0cecd6": {
+    "state": "CLOSED",
+    "consecutive_fails": 2,
+    "failure_class": "timeout",
+    "opened_at": 0.0,
+    "last_attempt": 1796543638.2652428
+  },
+  "overmind-quorum-wt-1b3ee746": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "timeout",
+    "opened_at": 0.0,
+    "last_attempt": 1795325930.5357733
+  },
+  "overmind-treekill-wt-99ab4f7b": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "timeout",
+    "opened_at": 0.0,
+    "last_attempt": 1795326702.9370143
+  },
+  "premerge-verify-cb29e8cf": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "timeout",
+    "opened_at": 0.0,
+    "last_attempt": 1795327766.2352815
+  },
+  "e84-9ac25a60": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_module",
+    "opened_at": 0.0,
+    "last_attempt": 1794194245.1852117
+  },
+  "rmstmeta-0909ab30": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "nmabayesianalltypes-e0fc1121": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_module",
+    "opened_at": 0.0,
+    "last_attempt": 1798254197.581383
+  },
+  "captain3-8ed4402d": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "timeout",
+    "opened_at": 1797736060.7297723,
+    "last_attempt": 1797736060.7297733
+  },
+  "forest-ca1ee314": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "timeout",
+    "opened_at": 1797736228.7302895,
+    "last_attempt": 1797736228.730291
+  },
+  "meta-harness-4cf955de": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "import_error",
+    "opened_at": 0.0,
+    "last_attempt": 1794194746.4745853
+  },
+  "mh210-0f4b2b64": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "import_error",
+    "opened_at": 0.0,
+    "last_attempt": 1794194884.4144619
+  },
+  "pairwise70-caba86eb": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "import_error",
+    "opened_at": 1797736279.8521018,
+    "last_attempt": 1797736279.8521037
+  },
+  "e1a-868685ac": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_module",
+    "opened_at": 0.0,
+    "last_attempt": 1794194944.2521312
+  },
+  "e1c-37eec03d": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_module",
+    "opened_at": 0.0,
+    "last_attempt": 1794194969.1525984
+  },
+  "e156-student-starter-d29c5dcf": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 1795328396.8700497
+  },
+  "fatiha-39f8da3e": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "missing_module",
+    "opened_at": 1797736293.492501,
+    "last_attempt": 1797736293.492502
+  },
+  "missioncritical-5be9d62a": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "captain2-c2649ce8": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "import_error",
+    "opened_at": 1797736382.4258335,
+    "last_attempt": 1797736382.4258354
+  },
+  "living-metas-76ece8ee": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "metadta-1eb29dcd": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "mh-sign-5d62fdfc": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "import_error",
+    "opened_at": 1798083951.098243,
+    "last_attempt": 1798083951.0982442
+  },
+  "alburhan-0345c582": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "import_error",
+    "opened_at": 1797736487.7813091,
+    "last_attempt": 1797736487.7813103
+  },
+  "sentinel-cf4b8139": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 1795329316.0960398
+  },
+  "shahzaib-icu-landscape-325fc1b6": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "missing_executable",
+    "opened_at": 1798084014.755817,
+    "last_attempt": 1798084014.7558181
+  },
+  "tower-f2cd59fa": {
+    "state": "OPEN",
+    "consecutive_fails": 8,
+    "failure_class": "unknown",
+    "opened_at": 1798084057.8716521,
+    "last_attempt": 1798084057.8716528
+  },
+  "e156-ecosystem-starter-7cd2fd0e": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "786-nma-c15f578c": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "livingnma-7dfc0397": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "nmafreq-fd2aa088": {
+    "state": "CLOSED",
+    "consecutive_fails": 1,
+    "failure_class": "missing_module",
+    "opened_at": 0.0,
+    "last_attempt": 1798254273.4430108
+  },
+  "786-miii-mean-single-group-7b0b0eba": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "mendelianmr-e971a761": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "retraction-gravity-8dbac119": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 1794283971.6194167
+  },
+  "safetyma-4d2d8752": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "kmextract-4bb74c7f": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "predmodelma-7b4893aa": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "bayesian-llm-166549da": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "fragilityatlas-7779f784": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 1798168039.2538207
+  },
+  "nicecardiology-d5f6dea6": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 0.0
+  },
+  "predictiongap-141d2b96": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 1796359997.6420598
+  },
+  "trial-transportability-atlas-4d4a7abc": {
+    "state": "CLOSED",
+    "consecutive_fails": 0,
+    "failure_class": "",
+    "opened_at": 0.0,
+    "last_attempt": 1797909383.3923926
+  }
+}
