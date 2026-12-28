@@ -1,5 +1,15 @@
 # Overmind Wiki Changelog
 
+## 2026-12-28
+
+**Verified:** 30 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
+
+### Changes from last night
+- NMABayesianalltypes-: FAIL -> PASS
+- NMAfreq: FAIL -> PASS
+- FragilityAtlas: CERTIFIED -> REJECT
+
+
 ## 2026-12-26
 
 **Verified:** 33 | **Certified:** 8 | **Rejected:** 0 | **Failed:** 2
@@ -245,9 +255,4 @@
 - _premerge-verify: UNVERIFIED -> FAIL
 - e156-student-starter: PASS -> FAIL
 - Sentinel: CERTIFIED -> FAIL
-
-
-## 2026-11-21
-
-**Verified:** 41 | **Certified:** 7 | **Rejected:** 6 | **Failed:** 4
 

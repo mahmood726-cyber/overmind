@@ -6,10 +6,10 @@ Automatically discovered fix recipes from nightly verification outcomes.
 
 | Recipe | Pattern | Fix | Seen | Resolved | Confidence | Last Seen |
 |--------|---------|-----|------|----------|------------|-----------|
-| UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 2 | 2 | 100% | 2026-12-16 |
-| UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 2 | 2 | 100% | 2026-12-16 |
+| UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 3 | 2 | 100% | 2026-12-26 |
+| UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 3 | 2 | 100% | 2026-12-26 |
+| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 87 | 15 | 17% | 2026-12-25 |
 | UNKNOWN:finrenone- | s\user\AppData\Local\Programs\ | Manual investigation needed | 6 | 1 | 17% | 2026-05-17 |
-| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 87 | 14 | 16% | 2026-12-25 |
 
 ## Candidates (unproven)
 
