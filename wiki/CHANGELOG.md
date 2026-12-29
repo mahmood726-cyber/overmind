@@ -1,5 +1,10 @@
 # Overmind Wiki Changelog
 
+## 2026-12-29
+
+**Verified:** 31 | **Certified:** 7 | **Rejected:** 2 | **Failed:** 0
+
+
 ## 2026-12-28
 
 **Verified:** 30 | **Certified:** 7 | **Rejected:** 1 | **Failed:** 0
@@ -236,23 +241,4 @@
 - e156-student-starter: FAIL -> PASS
 - Sentinel: FAIL -> CERTIFIED
 - trial-transportability-atlas: CERTIFIED -> REJECT
-
-
-## 2026-11-22
-
-**Verified:** 32 | **Certified:** 6 | **Rejected:** 1 | **Failed:** 12
-
-### Changes from last night
-- int: UNVERIFIED -> FAIL
-- PrognosticMeta: UNVERIFIED -> FAIL
-- allmeta-est-v3: UNVERIFIED -> FAIL
-- 786-MIII-Meta-analysis: PASS -> FAIL
-- cardiosynth: PASS -> FAIL
-- overmind-hardening-wt: UNVERIFIED -> FAIL
-- overmind-memrecall-wt: UNVERIFIED -> FAIL
-- overmind-quorum-wt: UNVERIFIED -> FAIL
-- overmind-treekill-wt: UNVERIFIED -> FAIL
-- _premerge-verify: UNVERIFIED -> FAIL
-- e156-student-starter: PASS -> FAIL
-- Sentinel: CERTIFIED -> FAIL
 
