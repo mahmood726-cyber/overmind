@@ -8,7 +8,7 @@ Automatically discovered fix recipes from nightly verification outcomes.
 |--------|---------|-----|------|----------|------------|-----------|
 | UNKNOWN:nmabayesia | Error: package 'meta' could no | Manual investigation needed | 3 | 2 | 67% | 2026-12-26 |
 | UNKNOWN:nmafreq-fd | Error: package or namespace lo | Manual investigation needed | 3 | 2 | 67% | 2026-12-26 |
-| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 88 | 16 | 18% | 2026-12-28 |
+| TIMEOUT:advanced-n | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 89 | 16 | 18% | 2026-12-29 |
 | UNKNOWN:finrenone- | s\user\AppData\Local\Programs\ | Manual investigation needed | 6 | 1 | 17% | 2026-05-17 |
 
 ## Candidates (unproven)
@@ -144,3 +144,4 @@ Execution | Re-run the R test suite with verbose/traceback enabled to ca | 1 | 0
 | TIMEOUT:user-ecc0a | timed out | Check for WMI deadlock (Python 3.13), infinite loop, or slow | 1 | 0 | 2026-04-17 |
 | UNKNOWN:denominato | py:src.dclnma.witnesses.base: | Manual investigation needed | 1 | 1 | 2026-04-25 |
 | UNKNOWN:hta-eviden | no tests ran in 2.35s | Manual investigation needed | 1 | 0 | 2026-04-09 |
+| UNKNOWN:overmind-d | py:mkpayload:             outp | Manual investigation needed | 1 | 0 | 2026-12-29 |
