@@ -1,13 +1,13 @@
 # NMAfreq
 
-**Last verified:** 2026-12-31 03:05 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
-**Bundle hash:** 766cace3e9eed41e | **Risk:** medium_high | **Math:** 7
+**Last verified:** 2027-01-01 06:53 UTC | **Verdict:** PASS (Single witness: test_suite PASS)
+**Bundle hash:** f323af8f1bc6ea85 | **Risk:** medium_high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 11.9s | NMA SMOKE TEST PASSED
+| test_suite | PASS | 6.6s | NMA SMOKE TEST PASSED
   treatments: A, B, C
   studies:    6
   A vs B (common): 0 |
@@ -26,7 +26,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-12-20 | PASS | 1/4 | 10.2s | 20b46bed32188592 |
 | 2026-12-22 | PASS | 1/4 | 8.1s | 927157ddacb719b7 |
 | 2026-12-23 | PASS | 1/4 | 8.9s | 5002e08792d920e6 |
 | 2026-12-24 | PASS | 1/4 | 13.0s | e85a431be21ca063 |
@@ -36,3 +35,4 @@
 | 2026-12-29 | PASS | 1/4 | 8.4s | 00cbca36d2b9d176 |
 | 2026-12-30 | PASS | 1/4 | 8.3s | 8be55ae82fb8c686 |
 | 2026-12-31 | PASS | 1/4 | 11.9s | 766cace3e9eed41e |
+| 2027-01-01 | PASS | 1/4 | 6.6s | f323af8f1bc6ea85 |

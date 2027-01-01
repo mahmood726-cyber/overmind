@@ -1,5 +1,16 @@
 # Overmind Wiki Changelog
 
+## 2027-01-01
+
+**Verified:** 38 | **Certified:** 7 | **Rejected:** 7 | **Failed:** 4
+
+### Changes from last night
+- allmeta-work: UNVERIFIED -> REJECT
+- PrognosticMeta: UNVERIFIED -> REJECT
+- allmeta: REJECT -> FAIL
+- E156: FAIL -> REJECT
+
+
 ## 2026-12-31
 
 **Verified:** 29 | **Certified:** 7 | **Rejected:** 0 | **Failed:** 0
@@ -217,9 +228,4 @@
 ## 2026-11-27
 
 **Verified:** 37 | **Certified:** 7 | **Rejected:** 5 | **Failed:** 2
-
-
-## 2026-11-26
-
-**Verified:** 30 | **Certified:** 7 | **Rejected:** 0 | **Failed:** 0
 

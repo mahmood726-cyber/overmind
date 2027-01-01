@@ -1,15 +1,15 @@
 # Tower
 
-**Last verified:** 2026-12-24 03:54 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** bb9f8459a341b3cb | **Risk:** high | **Math:** 3
+**Last verified:** 2027-01-01 06:53 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 43b97677a3daca13 | **Risk:** high | **Math:** 3
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 2.6s | .                                                                        [100%]
+| test_suite | PASS | 1.4s | .                                                                        [100%]
  |
-| smoke | FAIL | 18.4s | py:addons.dagster.definitions: led. Activate tower/.venv_addons and install requ |
+| smoke | FAIL | 9.5s | py:addons.dagster.definitions: led. Activate tower/.venv_addons and install requ |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -32,6 +32,7 @@
 | 2026-12-08 | REJECT | 2/4 | 24.3s | 7d6e4dcca7602665 |
 | 2026-12-16 | REJECT | 2/4 | 24.2s | 40a597fe9aac3925 |
 | 2026-12-24 | REJECT | 2/4 | 20.9s | bb9f8459a341b3cb |
+| 2027-01-01 | REJECT | 2/4 | 10.8s | 43b97677a3daca13 |
 
 ## Notes
 

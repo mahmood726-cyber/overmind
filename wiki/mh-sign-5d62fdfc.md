@@ -1,15 +1,15 @@
 # mh-sign
 
-**Last verified:** 2026-12-24 03:54 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
-**Bundle hash:** bd4935021590d26d | **Risk:** high | **Math:** 7
+**Last verified:** 2027-01-01 06:53 UTC | **Verdict:** REJECT (Witnesses disagree: test_suite PASS vs smoke FAIL)
+**Bundle hash:** 23a21514303ec375 | **Risk:** high | **Math:** 7
 
 ## Health
 
 | Witness | Verdict | Time | Detail |
 |---------|---------|------|--------|
-| test_suite | PASS | 5.4s | ....................                                                     [100%]
+| test_suite | PASS | 3.3s | ....................                                                     [100%]
  |
-| smoke | FAIL | 33.4s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
+| smoke | FAIL | 19.0s | py:evidence.ordered_contrast.blind_reading.orient_compare: dered_contrast\blind_ |
 | semgrep | SKIP | 0.0s | skipped |
 | pip_audit | SKIP | 0.0s | skipped |
 
@@ -24,7 +24,6 @@
 
 | Date | Verdict | Witnesses | Time | Hash |
 |------|---------|-----------|------|------|
-| 2026-11-09 | REJECT | 2/4 | 30.2s | 93ef9a0afea9fdc8 |
 | 2026-11-10 | REJECT | 2/4 | 35.6s | c4b73db21f8048b6 |
 | 2026-11-12 | REJECT | 2/4 | 25.1s | cf6ba9e895b29784 |
 | 2026-11-14 | REJECT | 2/4 | 27.4s | 008b9c4fa432829b |
@@ -34,6 +33,7 @@
 | 2026-12-08 | REJECT | 2/4 | 49.3s | 7114681181d8363e |
 | 2026-12-16 | REJECT | 2/4 | 28.9s | 131bcdae088122fa |
 | 2026-12-24 | REJECT | 2/4 | 38.8s | bd4935021590d26d |
+| 2027-01-01 | REJECT | 2/4 | 22.3s | 23a21514303ec375 |
 
 ## Notes
 
